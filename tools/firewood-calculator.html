@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firewood Calculator: How Many Cords Do I Need?</title>
+<meta name="description" content="How many cords of firewood you need for winter, from last year&#x27;s propane, oil, gas or electric use, plus a cord and face cord stack and price calculator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Homestead Guides" href="/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homestead Guides">
+<meta property="og:title" content="Firewood Calculator: How Many Cords Do I Need?">
+<meta property="og:description" content="How many cords of firewood you need for winter, from last year&#x27;s propane, oil, gas or electric use, plus a cord and face cord stack and price calculator.">
+<meta property="og:url" content="https://thehomesteadsops.com/tools/firewood-calculator.html">
+<meta property="og:image" content="https://thehomesteadsops.com/images/articles/firewood-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thehomesteadsops.com/images/heroes/buying-firewood-cord-vs-face-cord-beginners-guide.jpg">
+<link rel="canonical" href="https://thehomesteadsops.com/tools/firewood-calculator.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thehomesteadsops.com/"}, {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://thehomesteadsops.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Firewood Calculator", "item": "https://thehomesteadsops.com/tools/firewood-calculator.html"}]}, {"@type": "WebApplication", "name": "Firewood Calculator", "url": "https://thehomesteadsops.com/tools/firewood-calculator.html", "description": "How many cords of firewood you need for winter, from last year's propane, oil, gas or electric use, plus a cord and face cord stack and price calculator.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many cords of firewood do I need for winter?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your house, your climate, the wood and the stove. The most reliable estimate starts from the heat your home already uses: take last winter's propane, oil, gas or electric heating use, convert it to heat, and divide by the usable heat in a cord of your wood in your stove. As rough rules of thumb, Oklahoma State University Extension says one or two cords per 1,000 square feet may be all you need in Oklahoma's mild winters, and a University of Idaho guide puts a fireplace used three or four nights a week at about 2 cords a winter, and a fire kept going all day, every day at up to 10 cords."}}, {"@type": "Question", "name": "How much wood is in a face cord?", "acceptedAnswer": {"@type": "Answer", "text": "A face cord (also called a rick or stove cord) is a stack 4 feet high and 8 feet long but only one piece deep, so its size depends on piece length. With 16-inch pieces it is one third of a full 128-cubic-foot cord; 12-inch pieces make a quarter cord and 24-inch pieces half a cord. Utah State University Extension gives face cords as 32 to 48 cubic feet."}}, {"@type": "Question", "name": "Is firewood cheaper than propane or heating oil?", "acceptedAnswer": {"@type": "Answer", "text": "Compare the cost of the heat you actually get. Divide each fuel's price by its heat content, then by the efficiency of the appliance that burns it. University of Missouri Extension calculates that one cord of hardwood burned at 50% efficiency gives about the same usable heat as 165 gallons of propane, 108 gallons of heating oil, 150 therms of natural gas or 3,341 kWh of electric heat. The calculator above does this with your own prices."}}, {"@type": "Question", "name": "Does the type of wood stove matter?", "acceptedAnswer": {"@type": "Answer", "text": "A lot. University of Missouri Extension puts an open fireplace at about 10% efficient, an older airtight stove at about 55%, and new advanced-combustion stoves at an advertised 60 to 72%. The same cord of wood can heat a house five or six times longer in a modern stove than in an open fireplace."}}]}]}</script>
+<style>
+.calc h2.calc-h{margin-top:0;font-size:1.25rem}
+.calc .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 16px}
+.calc .row3 > *{min-width:0}
+.calc details{margin-top:12px}
+.calc summary{cursor:pointer;font-weight:600;color:var(--terracotta-dk)}
+.result small{display:block;color:#7a6a55;font-size:.85rem;line-height:1.35;margin-top:4px}
+.result .cmp td,.result .cmp th{padding:6px 8px}
+.result .cmp{min-width:0}
+.table-scroll{overflow-x:auto}
+.sp-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media (max-width:600px){.result .cmp td,.result .cmp th{font-size:.85rem;padding:5px 5px} .calc .row3{grid-template-columns:1fr 1fr} .sp-cols{grid-template-columns:1fr} .result .big{font-size:1.45rem}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-inner">
+    <img src="/images/farmer-avatar.png" alt="" class="brand-avatar">
+    <div class="brand-text">
+      <a class="brand" href="/">Homestead Guides</a>
+      <div class="tagline">Free, research-backed how-tos for real backyard homesteaders</div>
+    </div>
+  </div>
+</header>
+<nav class="topnav" aria-label="Topics"><div class="wrap topnav-inner"><a href="/topics/chickens-and-poultry.html">Chickens</a><a href="/topics/goats-sheep-pigs-and-cows.html">Livestock</a><a href="/topics/beekeeping.html">Bees</a><a href="/topics/vegetable-gardening-and-orchard.html">Garden</a><a href="/topics/food-preservation-and-kitchen.html">Preserving</a><a href="/topics/building-and-off-grid.html">Building</a><a href="/tools/" class="on tools">Free Tools</a></div></nav>
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/tools/">Free Tools</a> <span class="sep">&rsaquo;</span> <span>Firewood Calculator</span></nav>
+  <h1>Firewood Calculator: How Many Cords Do I Need?</h1>
+  <p class="dek">Two free calculators. The first estimates how many cords of firewood will heat your home this winter, starting from the propane, oil, gas or electricity you used last winter. The second measures a stack, turns it into full cords and face cords, and works out the real price per cord. Heat values come from Utah State University Extension; fuel and stove figures from University of Missouri Extension.</p>
+
+  <form class="calc" id="need" onsubmit="return false">
+    <h2 class="calc-h">1. How many cords for winter?</h2>
+    <div class="row">
+      <label>What heats your home now<select id="fuel"><option value="propane">Propane (gallons)</option><option value="oil">Heating oil (gallons)</option><option value="gas">Natural gas (therms (or ccf))</option><option value="elec">Electric baseboard or furnace (kWh)</option></select></label>
+      <label><span id="amtlab">Gallons used for heat last winter</span><input id="amt" type="number" min="0" step="any" inputmode="decimal" value="700"><span class="hint">From your bills or delivery slips. Leave out what went to cooking, hot water or a dryer if you can.</span></label>
+      <label>Share of that heat wood will replace<select id="share"><option value="1">All of it (wood is the main heat)</option><option value="0.75">About three quarters</option><option value="0.5">About half</option><option value="0.25">About a quarter (evenings and weekends)</option></select></label>
+      <label>Wood you will burn<select id="sp"><option value="mixed" selected>Mixed hardwood (22.8 million BTU, University of Missouri)</option><option value="0">Osage-orange (32.9)</option><option value="1">White oak (29.1)</option><option value="2">Black locust (27.9)</option><option value="3">Beech (27.5)</option><option value="4">Pinyon pine (27.1)</option><option value="5">Apple (27.0)</option><option value="6">Honeylocust (26.7)</option><option value="7">Hickory, shagbark (26.5)</option><option value="8">Bur oak (26.2)</option><option value="9">Mulberry (25.8)</option><option value="10">Sugar (hard) maple (25.5)</option><option value="11">Red oak (24.6)</option><option value="12">White ash (24.2)</option><option value="13">Black walnut (22.2)</option><option value="14">Rocky Mountain juniper (21.8)</option><option value="15">Tamarack (larch) (21.8)</option><option value="16">Hackberry (21.2)</option><option value="17">Lodgepole pine (21.1)</option><option value="18">Siberian elm (20.9)</option><option value="19">Birch (20.8)</option><option value="20">Douglas-fir (20.7)</option><option value="21">Cherry (20.4)</option><option value="22">Green ash (20.0)</option><option value="23">American elm (20.0)</option><option value="24">Sycamore (19.5)</option><option value="25">Hemlock (19.3)</option><option value="26">Silver maple (19.0)</option><option value="27">Boxelder (18.3)</option><option value="28">Aspen (18.2)</option><option value="29">Western redcedar (18.2)</option><option value="30">Willow (17.6)</option><option value="31">Alder (17.5)</option><option value="32">Ponderosa pine (16.2)</option><option value="33">White pine (15.9)</option><option value="34">Cottonwood (15.8)</option><option value="35">Spruce (15.5)</option><option value="36">White fir (14.6)</option><option value="37">Basswood (13.8)</option><option value="38">Eastern redcedar (13.0)</option></select><span class="hint">Million BTU per dry cord. Not sure? Keep mixed hardwood.</span></label>
+      <label>Wood stove or fireplace<select id="ap"><option value="epa" selected>Advanced-combustion (EPA-certified) wood stove (60%)</option><option value="airtight">Older airtight wood stove (55%)</option><option value="insert">Fireplace insert (40%)</option><option value="franklin">Non-airtight stove (Franklin, parlor, potbelly) (25%)</option><option value="fireplace">Open fireplace (10%)</option><option value="masonry">Masonry heater (90%)</option><option value="gasif">Wood gasification boiler / central furnace (80%)</option></select></label>
+      <label>Piece length (for face cords)<select id="len"><option value="12">12 inches</option><option value="16" selected>16 inches</option><option value="18">18 inches</option><option value="24">24 inches</option></select></label>
+    </div>
+    <details><summary>Fine-tune efficiencies and compare costs (optional)</summary>
+      <div class="row3" style="margin-top:10px">
+        <label>Current furnace or boiler efficiency (%)<input id="eff0" type="number" min="1" max="100" step="1" value="75"><span class="hint">Missouri assumes 75%; new high-efficiency units reach 95%.</span></label>
+        <label>Wood appliance efficiency (%)<input id="eff1" type="number" min="1" max="100" step="1" value="60"></label>
+        <label>Price per full cord ($)<input id="pcord" type="number" min="0" step="any" placeholder="e.g. 300"></label>
+        <label><span id="pfuellab">Price per gallon ($)</span><input id="pfuel" type="number" min="0" step="any" placeholder="e.g. 2.80"></label>
+      </div>
+    </details>
+  </form>
+  <div id="out1" aria-live="polite"><noscript><p>Turn on JavaScript to use the calculator. The tables below give every number it uses.</p></noscript></div>
+
+  <form class="calc" id="stack" onsubmit="return false">
+    <h2 class="calc-h">2. How much wood is in this stack?</h2>
+    <div class="row3">
+      <label>Stack length<input id="sl" type="number" min="0" step="any" inputmode="decimal" value="16"></label>
+      <label>Stack height<input id="sh" type="number" min="0" step="any" inputmode="decimal" value="4"></label>
+      <label>Units<select id="su"><option value="ft">feet</option><option value="m">metres</option></select></label>
+      <label>Piece length (depth of one row)<input id="sd" type="number" min="0" step="any" inputmode="decimal" value="16"><span class="hint" id="sdu">inches</span></label>
+      <label>Rows side by side<input id="sr" type="number" min="1" step="1" value="1"></label>
+      <label>Price paid for it ($, optional)<input id="sp2" type="number" min="0" step="any" placeholder="e.g. 120"></label>
+    </div>
+  </form>
+  <div id="out2" aria-live="polite"></div>
+
+  <h2>How the estimate works</h2>
+  <p>Your furnace bill already measures how much heat your house needs. The calculator turns last winter's fuel into the heat it actually delivered (fuel &times; heat content &times; furnace efficiency), then divides by the heat a cord of your wood delivers in your stove (million BTU per cord &times; stove efficiency). That is the same equivalence University of Missouri Extension uses to compare wood with other fuels.</p>
+  <div class="callout"><strong>A worked example.</strong> 700 gallons of propane in a 75% furnace delivered 700 &times; 92,000 &times; 0.75 = 48.3 million BTU of heat. A cord of mixed hardwood holds about 22.8 million BTU; an EPA-certified stove at 60% gets 13.7 million of it into the house. 48.3 &divide; 13.7 = about <strong>3.5 cords</strong>, or about 10.6 face cords of 16-inch wood. In an open fireplace (10%) the same winter would take over 21 cords.</div>
+  <p>Treat the answer as a starting point. Wood that isn't fully dry gives less heat, a cold winter burns more, and stove efficiency depends on how you run it. Round up, buy or cut early so the wood has time to season, and keep a log of what you burn so next year's number is your own. Our <a href="/articles/buying-firewood-cord-vs-face-cord-beginners-guide.html">firewood buying guide</a> covers checking that wood is seasoned.</p>
+
+  <h2>Rules of thumb if you have no fuel bills</h2>
+  <ul>
+    <li><strong>By house size:</strong> Oklahoma State University Extension says one or two cords per 1,000 square feet may be all you need in Oklahoma. Colder climates need more.</li>
+    <li><strong>By how often you burn:</strong> a University of Idaho Extension guide (Hanley) puts a traditional fireplace used three or four nights a week at about 2 cords a winter, and a fire going all day, every day at up to 10 cords. It adds that efficient, slow-combustion stoves cut those figures by more than half.</li>
+  </ul>
+
+  <h2>Reference: heat per cord by species</h2>
+  <p>Million BTU in a full cord of dry wood, from Utah State University Extension's firewood table (Kuhns &amp; Schmidt). Denser wood holds more heat in the same stack.</p>
+  <div class="sp-cols">
+    <div class="table-scroll"><table><tr><th>Species</th><th class="num">Million BTU / cord</th></tr><tr><td>Osage-orange</td><td class="num">32.9</td></tr><tr><td>White oak</td><td class="num">29.1</td></tr><tr><td>Black locust</td><td class="num">27.9</td></tr><tr><td>Beech</td><td class="num">27.5</td></tr><tr><td>Pinyon pine</td><td class="num">27.1</td></tr><tr><td>Apple</td><td class="num">27.0</td></tr><tr><td>Honeylocust</td><td class="num">26.7</td></tr><tr><td>Hickory, shagbark*</td><td class="num">26.5</td></tr><tr><td>Bur oak</td><td class="num">26.2</td></tr><tr><td>Mulberry</td><td class="num">25.8</td></tr><tr><td>Sugar (hard) maple</td><td class="num">25.5</td></tr><tr><td>Red oak</td><td class="num">24.6</td></tr><tr><td>White ash</td><td class="num">24.2</td></tr><tr><td>Black walnut</td><td class="num">22.2</td></tr><tr><td>Rocky Mountain juniper</td><td class="num">21.8</td></tr><tr><td>Tamarack (larch)</td><td class="num">21.8</td></tr><tr><td>Hackberry</td><td class="num">21.2</td></tr><tr><td>Lodgepole pine</td><td class="num">21.1</td></tr><tr><td>Siberian elm</td><td class="num">20.9</td></tr><tr><td>Birch</td><td class="num">20.8</td></tr></table></div>
+    <div class="table-scroll"><table><tr><th>Species</th><th class="num">Million BTU / cord</th></tr><tr><td>Douglas-fir</td><td class="num">20.7</td></tr><tr><td>Cherry</td><td class="num">20.4</td></tr><tr><td>Green ash</td><td class="num">20.0</td></tr><tr><td>American elm</td><td class="num">20.0</td></tr><tr><td>Sycamore</td><td class="num">19.5</td></tr><tr><td>Hemlock</td><td class="num">19.3</td></tr><tr><td>Silver maple</td><td class="num">19.0</td></tr><tr><td>Boxelder</td><td class="num">18.3</td></tr><tr><td>Aspen</td><td class="num">18.2</td></tr><tr><td>Western redcedar</td><td class="num">18.2</td></tr><tr><td>Willow</td><td class="num">17.6</td></tr><tr><td>Alder</td><td class="num">17.5</td></tr><tr><td>Ponderosa pine</td><td class="num">16.2</td></tr><tr><td>White pine</td><td class="num">15.9</td></tr><tr><td>Cottonwood</td><td class="num">15.8</td></tr><tr><td>Spruce</td><td class="num">15.5</td></tr><tr><td>White fir</td><td class="num">14.6</td></tr><tr><td>Basswood</td><td class="num">13.8</td></tr><tr><td>Eastern redcedar</td><td class="num">13.0</td></tr></table></div>
+  </div>
+  <p>*Shagbark hickory is not in the Utah State table; 26.5 is the middle of Oklahoma State University Extension's 25.3 to 27.7 range. Other states' tables differ by a few million BTU (Oklahoma State gives white oak 24.0 to 29.1), so use the numbers to rank woods, not as exact figures.</p>
+
+  <h2>Reference: other fuels and wood heaters</h2>
+  <div class="table-scroll"><table><tr><th>Fuel</th><th class="num">Heat content</th><th class="num">Efficiency used</th></tr><tr><td>Propane</td><td class="num">92,000 BTU per gallon</td><td class="num">75%</td></tr><tr><td>Heating oil</td><td class="num">140,000 BTU per gallon</td><td class="num">75%</td></tr><tr><td>Natural gas</td><td class="num">100,000 BTU per therm</td><td class="num">75%</td></tr><tr><td>Electric baseboard or furnace</td><td class="num">3,400 BTU per kWh</td><td class="num">100%</td></tr></table></div>
+  <div class="table-scroll"><table><tr><th>Wood heater</th><th>Operating efficiency (University of Missouri Extension)</th></tr><tr><td>Advanced-combustion (EPA-certified) wood stove</td><td>advertised 60-72%; the low end is used so you don&#x27;t run short</td></tr><tr><td>Older airtight wood stove</td><td>about 55% on average</td></tr><tr><td>Fireplace insert</td><td>up to 40%</td></tr><tr><td>Non-airtight stove (Franklin, parlor, potbelly)</td><td>about 25%</td></tr><tr><td>Open fireplace</td><td>about 10%</td></tr><tr><td>Masonry heater</td><td>about 90%</td></tr><tr><td>Wood gasification boiler / central furnace</td><td>up to 80%</td></tr></table></div>
+  <p>Heat pumps deliver more heat per kWh than electric baseboard or furnaces, so this method would overestimate the wood needed to replace one. A full cord is 128 cubic feet of stacked wood and air (4 &times; 4 &times; 8 feet); only about 65 to 90 cubic feet of it is solid wood, depending on how straight and tightly stacked the pieces are.</p>
+
+  <div class="cta-box">
+    <h3>Keep the numbers by the wood stove</h3>
+    <p>The <a href="https://www.etsy.com/listing/4609263332" target="_blank" rel="noopener">Firewood BTU Chart</a> ranks 24 firewoods by heat per cord on one printable page, with a full cord and face cord guide, seasoning and stove safety steps, and a wood heat log to track every cord you burn this winter. Getting the whole homestead ready for the cold? See the <a href="https://www.etsy.com/listing/4590459781" target="_blank" rel="noopener">Winterizing Checklist Binder</a> and the <a href="https://www.etsy.com/listing/4585017480" target="_blank" rel="noopener">Homestead Emergency Preparedness Binder</a> for power outages and storms.</p>
+    <a class="btn" href="https://www.etsy.com/listing/4609263332" target="_blank" rel="noopener">See the Firewood BTU Chart &rarr;</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>How many cords of firewood do I need for winter?</h3>
+  <p>It depends on your house, your climate, the wood and the stove. The most reliable estimate starts from the heat your home already uses: take last winter&#x27;s propane, oil, gas or electric heating use, convert it to heat, and divide by the usable heat in a cord of your wood in your stove. As rough rules of thumb, Oklahoma State University Extension says one or two cords per 1,000 square feet may be all you need in Oklahoma&#x27;s mild winters, and a University of Idaho guide puts a fireplace used three or four nights a week at about 2 cords a winter, and a fire kept going all day, every day at up to 10 cords.</p>
+  <h3>How much wood is in a face cord?</h3>
+  <p>A face cord (also called a rick or stove cord) is a stack 4 feet high and 8 feet long but only one piece deep, so its size depends on piece length. With 16-inch pieces it is one third of a full 128-cubic-foot cord; 12-inch pieces make a quarter cord and 24-inch pieces half a cord. Utah State University Extension gives face cords as 32 to 48 cubic feet.</p>
+  <h3>Is firewood cheaper than propane or heating oil?</h3>
+  <p>Compare the cost of the heat you actually get. Divide each fuel&#x27;s price by its heat content, then by the efficiency of the appliance that burns it. University of Missouri Extension calculates that one cord of hardwood burned at 50% efficiency gives about the same usable heat as 165 gallons of propane, 108 gallons of heating oil, 150 therms of natural gas or 3,341 kWh of electric heat. The calculator above does this with your own prices.</p>
+  <h3>Does the type of wood stove matter?</h3>
+  <p>A lot. University of Missouri Extension puts an open fireplace at about 10% efficient, an older airtight stove at about 55%, and new advanced-combustion stoves at an advertised 60 to 72%. The same cord of wood can heat a house five or six times longer in a modern stove than in an open fireplace.</p>
+  <p>Read the full guides: <a href="/articles/buying-firewood-cord-vs-face-cord-beginners-guide.html">Buying Firewood: Cords, Face Cords, Seasoned Wood &amp; the Best Species</a> and <a href="/articles/firewood-wood-heat-for-the-homestead-beginners-guide.html">Firewood &amp; Wood Heat for the Homestead: Seasoning, Stacking &amp; Chimney Safety</a>.</p>
+  <ul class="sources"><li><strong>Sources:</strong></li><li><a href="https://extension.usu.edu/forestry/resources/forest-products/wood-heating.php" target="_blank" rel="noopener">Utah State University Extension Forestry, Wood Heating (Kuhns &amp; Schmidt), Table 1</a></li><li><a href="https://extension.missouri.edu/G5450" target="_blank" rel="noopener">University of Missouri Extension, Wood Fuel for Heating (G5450, Stelzer; reviewed 2025)</a></li><li><a href="https://extension.okstate.edu/fact-sheets/firewood-recommendations-for-using-firewood-as-an-indoor-heating-source-in-oklahoma-nrem-5154.html" target="_blank" rel="noopener">Oklahoma State University Extension, Firewood: Recommendations for Using Firewood as an Indoor Heating Source in Oklahoma (NREM-5154)</a></li><li><a href="https://objects.lib.uidaho.edu/uiext/uiext28849.pdf" target="_blank" rel="noopener">University of Idaho Cooperative Extension, Firewood Selection (Hanley, rev. 1981)</a></li><li><a href="https://www.eia.gov/tools/faqs/faq.php?id=987&amp;t=5" target="_blank" rel="noopener">U.S. Energy Information Administration, How do I compare the cost of heating fuels?</a></li></ul>
+</main>
+<div id="signup-slot" class="wrap"></div>
+<footer class="site">
+  <div class="wrap">
+    <p class="foot-links"><a href="/">All guides</a> &middot; <a href="/tools/">Free tools</a> &middot; <a href="/free-printable.html">Free printable</a> &middot; <a href="https://www.etsy.com/shop/TheHomesteadSOPs" target="_blank" rel="noopener">Etsy shop</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    <p>Homestead Guides is an independent resource. Reference data is drawn from university Cooperative Extension and other public sources, linked on each page. Always confirm details for your own climate and animals with your local extension office.</p>
+  </div>
+</footer>
+<script>
+const D = {"sp": [{"n": "Osage-orange", "b": 32.9}, {"n": "White oak", "b": 29.1}, {"n": "Black locust", "b": 27.9}, {"n": "Beech", "b": 27.5}, {"n": "Pinyon pine", "b": 27.1}, {"n": "Apple", "b": 27.0}, {"n": "Honeylocust", "b": 26.7}, {"n": "Hickory, shagbark", "b": 26.5}, {"n": "Bur oak", "b": 26.2}, {"n": "Mulberry", "b": 25.8}, {"n": "Sugar (hard) maple", "b": 25.5}, {"n": "Red oak", "b": 24.6}, {"n": "White ash", "b": 24.2}, {"n": "Black walnut", "b": 22.2}, {"n": "Rocky Mountain juniper", "b": 21.8}, {"n": "Tamarack (larch)", "b": 21.8}, {"n": "Hackberry", "b": 21.2}, {"n": "Lodgepole pine", "b": 21.1}, {"n": "Siberian elm", "b": 20.9}, {"n": "Birch", "b": 20.8}, {"n": "Douglas-fir", "b": 20.7}, {"n": "Cherry", "b": 20.4}, {"n": "Green ash", "b": 20.0}, {"n": "American elm", "b": 20.0}, {"n": "Sycamore", "b": 19.5}, {"n": "Hemlock", "b": 19.3}, {"n": "Silver maple", "b": 19.0}, {"n": "Boxelder", "b": 18.3}, {"n": "Aspen", "b": 18.2}, {"n": "Western redcedar", "b": 18.2}, {"n": "Willow", "b": 17.6}, {"n": "Alder", "b": 17.5}, {"n": "Ponderosa pine", "b": 16.2}, {"n": "White pine", "b": 15.9}, {"n": "Cottonwood", "b": 15.8}, {"n": "Spruce", "b": 15.5}, {"n": "White fir", "b": 14.6}, {"n": "Basswood", "b": 13.8}, {"n": "Eastern redcedar", "b": 13.0}], "mixed": 22.8, "fu": [{"k": "propane", "n": "Propane", "s": "propane", "u": "gallons", "btu": 92000, "eff": 75}, {"k": "oil", "n": "Heating oil", "s": "heating oil", "u": "gallons", "btu": 140000, "eff": 75}, {"k": "gas", "n": "Natural gas", "s": "natural gas", "u": "therms (or ccf)", "btu": 100000, "eff": 75}, {"k": "elec", "n": "Electric baseboard or furnace", "s": "electricity", "u": "kWh", "btu": 3400, "eff": 100}], "ap": [{"k": "epa", "n": "Advanced-combustion (EPA-certified) wood stove", "e": 60, "x": "advertised 60-72%; the low end is used so you don't run short"}, {"k": "airtight", "n": "Older airtight wood stove", "e": 55, "x": "about 55% on average"}, {"k": "insert", "n": "Fireplace insert", "e": 40, "x": "up to 40%"}, {"k": "franklin", "n": "Non-airtight stove (Franklin, parlor, potbelly)", "e": 25, "x": "about 25%"}, {"k": "fireplace", "n": "Open fireplace", "e": 10, "x": "about 10%"}, {"k": "masonry", "n": "Masonry heater", "e": 90, "x": "about 90%"}, {"k": "gasif", "n": "Wood gasification boiler / central furnace", "e": 80, "x": "up to 80%"}]};
+const $ = id => document.getElementById(id);
+const num = id => { const v = parseFloat($(id).value); return isFinite(v) ? v : NaN; };
+const f1 = x => x.toLocaleString('en-US', {maximumFractionDigits: 1, minimumFractionDigits: 1});
+const f2 = x => x < 1 ? x.toLocaleString('en-US', {maximumFractionDigits: 2, minimumFractionDigits: 2}) : f1(x);
+const f0 = x => Math.round(x).toLocaleString('en-US');
+const money = x => '$' + x.toLocaleString('en-US', {maximumFractionDigits: 2, minimumFractionDigits: 2});
+function fuel() { return D.fu.find(f => f.k === $('fuel').value); }
+function appl() { return D.ap.find(a => a.k === $('ap').value); }
+function sp() { const v = $('sp').value; return v === 'mixed' ? {n: 'mixed hardwood', b: D.mixed} : D.sp[+v]; }
+function frac(len) { return ({12: '1/4', 16: '1/3', 18: '3/8', 24: '1/2'})[len] || ''; }
+function onFuel() {
+  const f = fuel(), unit = f.u.split(' ')[0];
+  $('amtlab').textContent = (unit === 'kWh' ? 'kWh' : unit.charAt(0).toUpperCase() + unit.slice(1)) + ' used for heat last winter';
+  $('pfuellab').textContent = 'Price per ' + unit.replace(/s$/, '') + ' ($)';
+  $('eff0').value = f.eff;
+  if ($('amt').dataset.touched !== '1') $('amt').value = ({propane: 700, oil: 600, gas: 700, elec: 15000})[f.k];
+  calc1();
+}
+function onAppl() { $('eff1').value = appl().e; calc1(); }
+function calc1() {
+  const f = fuel(), a = appl(), s = sp(), amt = num('amt'), share = parseFloat($('share').value);
+  const e0 = num('eff0') / 100, e1 = num('eff1') / 100, len = +$('len').value;
+  if (!(amt > 0) || !(e0 > 0) || !(e1 > 0)) { $('out1').innerHTML = '<div class="result"><p>Enter how much fuel you used and both efficiencies.</p></div>'; return; }
+  const heat = amt * f.btu * e0 * share;            // BTU delivered last winter that wood must replace
+  const perCord = s.b * 1e6 * e1;                   // BTU a cord delivers in this stove
+  const cords = heat / perCord, faces = cords * 48 / len;
+  let h = '<div class="result"><p class="big">About ' + f1(cords) + ' cords of ' + s.n.toLowerCase() + '</p>';
+  h += '<p>That is about ' + f1(faces) + ' face cords of ' + len + '-inch wood (each one is ' + frac(len) + ' of a cord), or ' + f0(cords * 128) + ' cubic feet stacked. Round up, and buy or cut it early enough to season.</p>';
+  h += '<small>' + f0(amt) + ' ' + f.u.split(' ')[0] + ' of ' + f.s + ' &times; ' + f0(f.btu) + ' BTU &times; ' + Math.round(e0 * 100) + '% = ' + f1(amt * f.btu * e0 / 1e6) + ' million BTU of heat' + (share < 1 ? ', &times; ' + Math.round(share * 100) + '% replaced by wood = ' + f1(heat / 1e6) : '') + '. One cord of ' + s.n.toLowerCase() + ' (' + f1(s.b) + ' million BTU) at ' + Math.round(e1 * 100) + '% stove efficiency gives ' + f1(perCord / 1e6) + ' million BTU.</small>';
+  const pc = num('pcord'), pf = num('pfuel');
+  if (pc > 0 || pf > 0) {
+    h += '<div class="table-scroll"><table class="cmp"><tr><th>Heat source</th><th class="num">Per million BTU of heat</th><th class="num">This winter</th></tr>';
+    if (pc > 0) h += '<tr><td>Firewood at ' + money(pc) + ' a cord</td><td class="num">' + money(pc / (perCord / 1e6)) + '</td><td class="num">' + money(pc * cords) + '</td></tr>';
+    if (pf > 0) h += '<tr><td>' + f.s.charAt(0).toUpperCase() + f.s.slice(1) + ' at ' + money(pf) + ' per ' + f.u.split(' ')[0].replace(/s$/, '') + '</td><td class="num">' + money(pf / (f.btu * e0 / 1e6)) + '</td><td class="num">' + money(pf * amt * share) + '</td></tr>';
+    h += '</table></div><small>Price &divide; heat content &times; 1,000,000, adjusted for efficiency (EIA method). Doesn\'t count your own time, chainsaw fuel, chimney sweeping or the stove itself.</small>';
+  }
+  h += '</div>';
+  $('out1').innerHTML = h;
+}
+function calc2() {
+  const m = $('su').value === 'm';
+  $('sdu').textContent = m ? 'centimetres' : 'inches';
+  const L = num('sl'), H = num('sh'), d = num('sd'), r = Math.max(1, Math.round(num('sr') || 1)), price = num('sp2');
+  if (!(L > 0 && H > 0 && d > 0)) { $('out2').innerHTML = '<div class="result"><p>Enter the stack length, height and piece length.</p></div>'; return; }
+  const cuft = m ? L * H * (d / 100) * r * 35.3147 : L * H * (d / 12) * r;
+  const cords = cuft / 128, dIn = m ? d / 2.54 : d;
+  let h = '<div class="result"><p class="big">' + f2(cords) + ' cord' + (Math.abs(cords - 1) < 0.05 ? '' : 's') + '</p>';
+  h += '<p>' + f0(cuft) + ' cubic feet (' + f1(cuft / 35.3147) + ' m&sup3;) of stacked wood. A full cord is 128 cubic feet.';
+  const fr = Math.abs(dIn - Math.round(dIn)) < 0.01 ? frac(Math.round(dIn)) : '';
+  h += ' With ' + (m ? Math.round(d) + ' cm' : d + '-inch') + ' pieces, one face cord (a single row 4 ft high and 8 ft long) is ' + (fr || f2(dIn / 48)) + ' of a full cord.';
+  h += '</p>';
+  if (price > 0) h += '<p><strong>' + money(price / cords) + ' per full cord.</strong> Compare sellers on this number, not on the price of a "face cord" or a "load".</p>';
+  h += '<small>Measure a neat, tight stack. Loose or crooked piles hold less wood than their outside size suggests.</small></div>';
+  $('out2').innerHTML = h;
+}
+(function init() {
+  $('fuel').addEventListener('input', onFuel); $('ap').addEventListener('input', onAppl);
+  $('amt').addEventListener('input', () => { $('amt').dataset.touched = '1'; calc1(); });
+  ['share', 'sp', 'len', 'eff0', 'eff1', 'pcord', 'pfuel'].forEach(id => $(id).addEventListener('input', calc1));
+  ['sl', 'sh', 'su', 'sd', 'sr', 'sp2'].forEach(id => $(id).addEventListener('input', calc2));
+  calc1(); calc2();
+})();
+</script>
+<script src="/signup.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "75e7aeb0c8584f6683b40a43ce9f6621"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
