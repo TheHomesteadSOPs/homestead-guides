@@ -8,6 +8,17 @@
   c.setAttribute("data-cf-beacon", '{"token": "75e7aeb0c8584f6683b40a43ce9f6621"}');
   document.body.appendChild(c);
 })();
+/* Printables nav link fallback: every page's top menu should end with
+   "Printables" (/printables.html); this adds it to any page that lacks it. */
+(function () {
+  var nav = document.querySelector(".topnav-inner");
+  if (!nav || nav.querySelector('a[href="/printables.html"]')) return;
+  var a = document.createElement("a");
+  a.href = "/printables.html";
+  a.className = "tools";
+  a.textContent = "Printables";
+  nav.appendChild(a);
+})();
 /* Homestead Guides - email signup block.
    Modes (first one filled in wins):
      mlAccount + mlForm : MailerLite embedded form (current)

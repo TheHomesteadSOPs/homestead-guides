@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goat &amp; Sheep Due Date Calculator (Kidding &amp; Lambing)</title>
+<meta name="description" content="Free goat and sheep due date calculator: kidding and lambing dates from the breeding date, a dated pregnancy countdown, and dates for a whole group.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Homestead Guides" href="/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homestead Guides">
+<meta property="og:title" content="Goat &amp; Sheep Due Date Calculator (Kidding &amp; Lambing)">
+<meta property="og:description" content="Free goat and sheep due date calculator: kidding and lambing dates from the breeding date, a dated pregnancy countdown, and dates for a whole group.">
+<meta property="og:url" content="https://thehomesteadsops.com/tools/goat-sheep-due-date-calculator.html">
+<meta property="og:image" content="https://thehomesteadsops.com/images/articles/goat-sheep-due-date-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thehomesteadsops.com/images/heroes/preparing-for-goat-kidding-season-beginners-guide.jpg">
+<link rel="canonical" href="https://thehomesteadsops.com/tools/goat-sheep-due-date-calculator.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thehomesteadsops.com/"}, {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://thehomesteadsops.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Goat & Sheep Due Date Calculator", "item": "https://thehomesteadsops.com/tools/goat-sheep-due-date-calculator.html"}]}, {"@type": "WebApplication", "name": "Goat & Sheep Due Date Calculator", "url": "https://thehomesteadsops.com/tools/goat-sheep-due-date-calculator.html", "description": "Free goat and sheep due date calculator: kidding and lambing dates from the breeding date, a dated pregnancy countdown, and dates for a whole group.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long are goats pregnant?", "acceptedAnswer": {"@type": "Answer", "text": "About 150 days, or five months. Oklahoma State University Extension gives a normal range of 146 to 155 days, so a doe bred on October 15 is due around March 14 and could kid any time from about March 10 to March 19."}}, {"@type": "Question", "name": "How long are sheep pregnant?", "acceptedAnswer": {"@type": "Answer", "text": "About 147 days. Montana State University Extension gives 144 to 151 days for most ewes; meat breeds and Finnsheep tend to run shorter (144 to 145 days) and fine-wool breeds such as Rambouillet longer (150 to 151). A ewe bred on October 15 is due around March 11."}}, {"@type": "Question", "name": "How do I know when my goat or ewe is about to give birth?", "acceptedAnswer": {"@type": "Answer", "text": "Kentucky State University lists an udder that fills with milk and goes tight, a mucus string from the vulva, nesting, standing up and lying down again and again, and hips that look relaxed. The Merck Veterinary Manual adds going off alone and calling. Start regular checks at the beginning of the normal range, not on the due date."}}, {"@type": "Question", "name": "When should I help a doe or ewe in labour?", "acceptedAnswer": {"@type": "Answer", "text": "The Merck Veterinary Manual says the first kid or lamb should be born within about an hour of strong contractions starting. Oklahoma State University Extension advises not letting a doe strain hard for more than 30 minutes, and getting professional help if 30 minutes of trying to reposition or deliver a kid does not work. Call your vet early if you are unsure."}}]}]}</script>
+<style>
+.calc h2.calc-h{margin-top:0;font-size:1.25rem}
+.calc .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 16px}
+.calc .row3 > *{min-width:0}
+.calc details{margin-top:12px}
+.calc summary{cursor:pointer;font-weight:600;color:var(--terracotta-dk)}
+.result small{display:block;color:#7a6a55;font-size:.85rem;line-height:1.35;margin-top:4px}
+.result .tl td,.result .tl th{padding:6px 8px;vertical-align:top}
+.result .tl td.d{white-space:nowrap;font-weight:600}
+.result .tl tr.key td{background:#f8e9df}
+.result .tl .day{display:block;font-weight:400;color:#7a6a55;font-size:.85rem}
+.result .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.result .acts button{font:inherit;font-size:.9rem;padding:7px 12px;border:1px solid var(--terracotta-dk);background:#fff;color:var(--terracotta-dk);border-radius:6px;cursor:pointer}
+.result .acts button:hover{background:#f8e9df}
+.result .status{font-weight:600}
+.table-scroll{overflow-x:auto}
+.gc td,.gc th{padding:5px 8px}
+.gc-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media (max-width:600px){.result .tl td,.result .tl th{font-size:.88rem;padding:5px 5px} .result .tl td.d{white-space:normal} .calc .row3{grid-template-columns:1fr 1fr} .gc-cols{grid-template-columns:1fr} .result .big{font-size:1.45rem}}
+@media print{header.site,nav,footer.site,#signup-slot,.no-print,.crumbs,.dek,main > :not(#out1){display:none !important} #out1 .acts{display:none} body{background:#fff}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-inner">
+    <img src="/images/farmer-avatar.png" alt="" class="brand-avatar">
+    <div class="brand-text">
+      <a class="brand" href="/">Homestead Guides</a>
+      <div class="tagline">Free, research-backed how-tos for real backyard homesteaders</div>
+    </div>
+  </div>
+</header>
+<nav class="topnav" aria-label="Topics"><div class="wrap topnav-inner"><a href="/topics/chickens-and-poultry.html">Chickens</a><a href="/topics/goats-sheep-pigs-and-cows.html">Livestock</a><a href="/topics/beekeeping.html">Bees</a><a href="/topics/vegetable-gardening-and-orchard.html">Garden</a><a href="/topics/food-preservation-and-kitchen.html">Preserving</a><a href="/topics/building-and-off-grid.html">Building</a><a href="/tools/" class="on tools">Free Tools</a><a href="/printables.html" class="tools">Printables</a></div></nav>
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/tools/">Free Tools</a> <span class="sep">&rsaquo;</span> <span>Goat &amp; Sheep Due Date Calculator</span></nav>
+  <h1>Goat &amp; Sheep Due Date Calculator (Kidding &amp; Lambing)</h1>
+  <p class="dek">Enter the day your doe or ewe was bred and get her due date, the normal range around it, and a dated countdown: when to watch for a return to heat, when an ultrasound can confirm the pregnancy, when to step up feed, the booster window, and when to have the pens and kit ready. Two more calculators work out a whole group's kidding or lambing season from the buck or ram dates, and when to put the buck or ram in for births on a date you choose. Gestation figures from Oklahoma State, Montana State and New Mexico State Extension and the Merck Veterinary Manual.</p>
+
+  <form class="calc" id="one" onsubmit="return false">
+    <h2 class="calc-h">1. When is she due?</h2>
+    <div class="row">
+      <label>Animal<select id="sp1"><option value="goat">Goat (150 days)</option><option value="sheep">Sheep, most breeds (147 days)</option><option value="sheep-meat">Sheep, meat breeds or Finnsheep (145 days)</option><option value="sheep-fine">Sheep, fine-wool such as Rambouillet (150 days)</option></select></label>
+      <label>Date she was bred<input id="bd" type="date" required><span class="hint">The day the buck or ram covered her (or the middle of her heat if you only saw that).</span></label>
+    </div>
+    <details><summary>Use your own gestation length (optional)</summary>
+      <div class="row3" style="margin-top:10px">
+        <label>Gestation (days)<input id="gd" type="number" min="100" max="200" step="1" placeholder="e.g. 148"><span class="hint">Leave blank to use the average above. Handy if your own records show your herd or breed runs early or late.</span></label>
+      </div>
+    </details>
+  </form>
+  <div id="out1" aria-live="polite"><noscript><p>Turn on JavaScript to use the calculator. The gestation chart below gives due dates for the 1st and 15th of every month.</p></noscript></div>
+
+  <form class="calc" id="grp" onsubmit="return false">
+    <h2 class="calc-h">2. Buck or ram in with a group? Find the whole season</h2>
+    <div class="row3">
+      <label>Animal<select id="sp2"><option value="goat">Goat (150 days)</option><option value="sheep">Sheep, most breeds (147 days)</option><option value="sheep-meat">Sheep, meat breeds or Finnsheep (145 days)</option><option value="sheep-fine">Sheep, fine-wool such as Rambouillet (150 days)</option></select></label>
+      <label>Buck or ram went in<input id="gin" type="date"></label>
+      <label>Buck or ram came out<input id="gout" type="date"></label>
+    </div>
+  </form>
+  <div id="out2" aria-live="polite"></div>
+
+  <form class="calc" id="back" onsubmit="return false">
+    <h2 class="calc-h">3. Plan backwards: when should the buck or ram go in?</h2>
+    <div class="row">
+      <label>Animal<select id="sp3"><option value="goat">Goat (150 days)</option><option value="sheep">Sheep, most breeds (147 days)</option><option value="sheep-meat">Sheep, meat breeds or Finnsheep (145 days)</option><option value="sheep-fine">Sheep, fine-wool such as Rambouillet (150 days)</option></select></label>
+      <label>When do you want the first births?<input id="tgt" type="date"><span class="hint">Most homesteads aim for spring, when grass is growing and the weather is kinder to newborns.</span></label>
+    </div>
+  </form>
+  <div id="out3" aria-live="polite"></div>
+
+  <h2>How the dates are worked out</h2>
+  <p>Every date counts forward from breeding. Goats carry their kids for about 150 days (Oklahoma State University Extension gives a normal range of 146 to 155 days; the Merck Veterinary Manual and Michigan State University Extension both give 150). Ewes average 147 days (Montana State, New Mexico State, Merck), with a normal range of about 144 to 151. Breed matters in sheep: Montana State puts meat breeds and Finnsheep at 144 to 145 days and fine-wool breeds such as Rambouillet at 150 to 151, and says individual ewes within a breed vary by 3 to 5 days.</p>
+  <div class="callout"><strong>A worked example.</strong> A doe bred on October 15 is due about 150 days later, on <strong>March 14</strong>, and could kid anywhere from March 10 (day 146) to March 19 (day 155). A ewe bred the same day is due about <strong>March 11</strong> (day 147). If the doe comes back into heat around November 2 to 6 (day 18 to 22), she did not settle and the count starts again. These are the same dates our printable kidding chart shows.</div>
+  <p>The countdown items are general guidance from extension and veterinary sources, not a vet's plan for your herd. Vaccines and medicines in particular are your vet's call. A due date is an average: kids and lambs often come a few days early or late, so start watching at the beginning of the range, not on the due date.</p>
+
+  <h2>Reference: pregnancy and heat cycles</h2>
+  <div class="table-scroll"><table><tr><th></th><th>Goats</th><th>Sheep</th></tr>
+    <tr><td>Average gestation</td><td>150 days (Oklahoma State, Merck, Michigan State)</td><td>147 days (Montana State, NMSU, Merck)</td></tr>
+    <tr><td>Normal range</td><td>146 to 155 days (Oklahoma State)</td><td>144 to 151 days (Montana State); NMSU says 144 to 152</td></tr>
+    <tr><td>Heat (estrous) cycle</td><td>18 to 22 days (Oklahoma State); averages 21 (Merck)</td><td>14 to 19 days, about 17 (NMSU, Montana State, Merck)</td></tr>
+    <tr><td>How long heat lasts</td><td>12 to 36 hours (Oklahoma State)</td><td>usually 30 to 35 hours, range 20 to 42 (NMSU)</td></tr>
+    <tr><td>Main breeding season</td><td>August to January, peak October to December (Oklahoma State)</td><td>September to November is most fertile (NMSU)</td></tr>
+  </table></div>
+  <p>Leaving the buck or ram in for two full heat cycles gives every female two chances to settle: Montana State notes that a 35-day breeding period lets a ewe cycle and be bred twice, and a 60-day period three times. For goats, two cycles is about 42 days. A short breeding period means a short, busy kidding or lambing season you can plan around.</p>
+
+  <h2>Gestation chart: bred on this date, due on that date</h2>
+  <p>Due dates at 150 days for goats and 147 days for ewes, for breedings on the 1st and 15th of each month. Dates are for a breeding in a non-leap year (in a year where the pregnancy runs through February 29, the due date is one day earlier). Use calculator 1 above for any other day.</p>
+  <div class="gc-cols"><div class="table-scroll"><table class="gc"><tr><th>Bred</th><th>Goat due</th><th>Ewe due</th></tr><tr><td>Jan 1</td><td>May 31</td><td>May 28</td></tr><tr><td>Jan 15</td><td>Jun 14</td><td>Jun 11</td></tr><tr><td>Feb 1</td><td>Jul 1</td><td>Jun 28</td></tr><tr><td>Feb 15</td><td>Jul 15</td><td>Jul 12</td></tr><tr><td>Mar 1</td><td>Jul 29</td><td>Jul 26</td></tr><tr><td>Mar 15</td><td>Aug 12</td><td>Aug 9</td></tr><tr><td>Apr 1</td><td>Aug 29</td><td>Aug 26</td></tr><tr><td>Apr 15</td><td>Sep 12</td><td>Sep 9</td></tr><tr><td>May 1</td><td>Sep 28</td><td>Sep 25</td></tr><tr><td>May 15</td><td>Oct 12</td><td>Oct 9</td></tr><tr><td>Jun 1</td><td>Oct 29</td><td>Oct 26</td></tr><tr><td>Jun 15</td><td>Nov 12</td><td>Nov 9</td></tr></table></div><div class="table-scroll"><table class="gc"><tr><th>Bred</th><th>Goat due</th><th>Ewe due</th></tr><tr><td>Jul 1</td><td>Nov 28</td><td>Nov 25</td></tr><tr><td>Jul 15</td><td>Dec 12</td><td>Dec 9</td></tr><tr><td>Aug 1</td><td>Dec 29</td><td>Dec 26</td></tr><tr><td>Aug 15</td><td>Jan 12</td><td>Jan 9</td></tr><tr><td>Sep 1</td><td>Jan 29</td><td>Jan 26</td></tr><tr><td>Sep 15</td><td>Feb 12</td><td>Feb 9</td></tr><tr><td>Oct 1</td><td>Feb 28</td><td>Feb 25</td></tr><tr><td>Oct 15</td><td>Mar 14</td><td>Mar 11</td></tr><tr><td>Nov 1</td><td>Mar 31</td><td>Mar 28</td></tr><tr><td>Nov 15</td><td>Apr 14</td><td>Apr 11</td></tr><tr><td>Dec 1</td><td>Apr 30</td><td>Apr 27</td></tr><tr><td>Dec 15</td><td>May 14</td><td>May 11</td></tr></table></div></div>
+
+  <div class="cta-box">
+    <h3>Pin the whole kidding season on the barn wall</h3>
+    <p>The <a href="https://www.etsy.com/listing/4620382826" target="_blank" rel="noopener">Goat Kidding &amp; Lambing Chart</a> is a 6-page printable: goat and sheep gestation charts for any breeding date, the signs that birth is near from weeks to minutes, the stages of labour and when to step in, a kidding kit checklist, newborn kid and lamb care with a colostrum table, and a kidding and lambing record. To keep breeding dates, births and milk or wool in one binder, see the <a href="https://www.etsy.com/listing/4579979556" target="_blank" rel="noopener">Goat Herd Record Book</a> and the <a href="https://www.etsy.com/listing/4579983367" target="_blank" rel="noopener">Sheep Flock Record Book</a>, or browse every <a href="https://www.etsy.com/shop/TheHomesteadSOPs?section_id=61627060" target="_blank" rel="noopener">livestock printable</a>.</p>
+    <a class="btn" href="https://www.etsy.com/listing/4620382826" target="_blank" rel="noopener">See the Kidding &amp; Lambing Chart &rarr;</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>How long are goats pregnant?</h3>
+  <p>About 150 days, or five months. Oklahoma State University Extension gives a normal range of 146 to 155 days, so a doe bred on October 15 is due around March 14 and could kid any time from about March 10 to March 19.</p>
+  <h3>How long are sheep pregnant?</h3>
+  <p>About 147 days. Montana State University Extension gives 144 to 151 days for most ewes; meat breeds and Finnsheep tend to run shorter (144 to 145 days) and fine-wool breeds such as Rambouillet longer (150 to 151). A ewe bred on October 15 is due around March 11.</p>
+  <h3>How do I know when my goat or ewe is about to give birth?</h3>
+  <p>Kentucky State University lists an udder that fills with milk and goes tight, a mucus string from the vulva, nesting, standing up and lying down again and again, and hips that look relaxed. The Merck Veterinary Manual adds going off alone and calling. Start regular checks at the beginning of the normal range, not on the due date.</p>
+  <h3>When should I help a doe or ewe in labour?</h3>
+  <p>The Merck Veterinary Manual says the first kid or lamb should be born within about an hour of strong contractions starting. Oklahoma State University Extension advises not letting a doe strain hard for more than 30 minutes, and getting professional help if 30 minutes of trying to reposition or deliver a kid does not work. Call your vet early if you are unsure.</p>
+  <p>Read the full guides: <a href="/articles/preparing-for-goat-kidding-season-beginners-guide.html">Preparing for Goat Kidding Season</a>, <a href="/articles/raising-sheep-beginners-guide.html">How to Start Raising Sheep</a>, <a href="/articles/body-condition-scoring-goats-and-sheep-beginners-guide.html">Body Condition Scoring Goats and Sheep</a> and <a href="/articles/bottle-feeding-goat-kids-beginners-guide.html">Bottle-Feeding Goat Kids</a>.</p>
+  <ul class="sources"><li><strong>Sources:</strong></li><li><a href="https://extension.okstate.edu/programs/meat-goat-production/site-files/docs/chapter-8-kidding.pdf" target="_blank" rel="noopener">Oklahoma State University Extension, Meat Goat Production, Chapter 8: Kidding (M. Montague)</a></li><li><a href="https://extension.okstate.edu/programs/meat-goat-production/site-files/docs/chapter-7-bucks-and-breeding.pdf" target="_blank" rel="noopener">Oklahoma State University Extension, Meat Goat Production, Chapter 7: Bucks and Breeding (B. Freking, A. Keesee)</a></li><li><a href="https://animalrangeextension.montana.edu/sheep/reproduction.html" target="_blank" rel="noopener">Montana State University Extension, Sheep Reproduction (Montana Farm Flock handbook)</a></li><li><a href="https://aces-newmexicosheep.nmsu.edu/breeding/reproduction.html" target="_blank" rel="noopener">New Mexico State University, Reproduction in Sheep</a></li><li><a href="https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-of-goats/breeding-and-parturition-of-goats" target="_blank" rel="noopener">Merck Veterinary Manual, Breeding and Parturition of Goats</a></li><li><a href="https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-of-sheep/breeding,-parturition,-and-common-lamb-diseases-of-sheep" target="_blank" rel="noopener">Merck Veterinary Manual, Breeding, Parturition, and Common Lamb Diseases of Sheep</a></li><li><a href="https://www.kysu.edu/academics/college-ahnr/school-of-anr/co-op/publications-goat-management-kidding-season.php" target="_blank" rel="noopener">Kentucky State University Cooperative Extension, Goat Management: Kidding Season</a></li><li><a href="https://www.canr.msu.edu/news/preventing-metabolic-diseases-in-pregnant-goats" target="_blank" rel="noopener">Michigan State University Extension, Preventing metabolic diseases in pregnant goats (2024)</a></li><li><a href="https://www.aces.edu/blog/topics/sheep-goats/reproductive-management-dairy-goats-and-sheep/" target="_blank" rel="noopener">Alabama Cooperative Extension System, Reproductive Management of Dairy Goats and Sheep</a></li></ul>
+</main>
+<div id="signup-slot" class="wrap"></div>
+<footer class="site">
+  <div class="wrap">
+    <p class="foot-links"><a href="/">All guides</a> &middot; <a href="/tools/">Free tools</a> &middot; <a href="/free-printable.html">Free printable</a> &middot; <a href="/printables.html">All printables</a> &middot; <a href="https://www.etsy.com/shop/TheHomesteadSOPs" target="_blank" rel="noopener">Etsy shop</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    <p>Homestead Guides is an independent resource. Reference data is drawn from university Cooperative Extension and other public sources, linked on each page. Always confirm details for your own climate and animals with your local extension office.</p>
+  </div>
+</footer>
+<script>
+const SP = [{"k": "goat", "n": "Goat (150 days)", "goat": 1, "g": 150, "lo": 146, "hi": 155, "cyc": 21, "c0": 18, "c1": 22, "src": "Oklahoma State"}, {"k": "sheep", "n": "Sheep, most breeds (147 days)", "goat": 0, "g": 147, "lo": 144, "hi": 151, "cyc": 17, "c0": 14, "c1": 19, "src": "Montana State"}, {"k": "sheep-meat", "n": "Sheep, meat breeds or Finnsheep (145 days)", "goat": 0, "g": 145, "lo": 141, "hi": 149, "cyc": 17, "c0": 14, "c1": 19, "band": "Montana State gives 144 to 145 days for these breeds"}, {"k": "sheep-fine", "n": "Sheep, fine-wool such as Rambouillet (150 days)", "goat": 0, "g": 150, "lo": 146, "hi": 154, "cyc": 17, "c0": 14, "c1": 19, "band": "Montana State gives 150 to 151 days for these breeds"}];
+const $ = id => document.getElementById(id);
+const DAY = 864e5;
+function parse(v) { if (!v) return null; const p = v.split('-').map(Number); if (p.length !== 3 || !p[0]) return null; return new Date(Date.UTC(p[0], p[1] - 1, p[2])); }
+function add(d, n) { return new Date(d.getTime() + n * DAY); }
+function iso(d) { return d.toISOString().slice(0, 10); }
+function fmt(d, y) { return d.toLocaleDateString('en-US', {timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric', year: y === false ? undefined : 'numeric'}); }
+function md(d) { return d.toLocaleDateString('en-US', {timeZone: 'UTC', month: 'short', day: 'numeric'}); }
+function today() { const t = new Date(); return new Date(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())); }
+function spOf(id) { return SP.find(s => s.k === $(id).value) || SP[0]; }
+function rng(a, b, y) { return a.getTime() === b.getTime() ? fmt(a, y) : fmt(a, y) + ' to ' + fmt(b, y); }
+let EVENTS = [];
+function timeline(s, b, G, lo, hi) {
+  const due = add(b, G), x = s.goat ? 'kid' : 'lamb', she = s.goat ? 'doe' : 'ewe', male = s.goat ? 'buck' : 'ram';
+  const rows = [];
+  rows.push({d: [b], day: 'Day 0', t: '<strong>Bred.</strong> Write down the date and which ' + male + '.'});
+  rows.push({d: [add(b, s.c0), add(b, s.c1)], day: 'Day ' + s.c0 + ' to ' + s.c1, t: '<strong>Watch for a return to heat.</strong> ' + (s.goat ? 'A goat\'s heat cycle is 18 to 22 days (Oklahoma State)' : 'A ewe\'s heat cycle is 14 to 19 days, about 17 (NMSU)') + '. If she comes back into heat now, she did not settle: re-breed her and start the count again.', ev: 'Check for return to heat'});
+  rows.push({d: [add(b, 30)], day: 'From day 30', t: '<strong>Pregnancy can be confirmed by ultrasound</strong> from about day 30 to 32 (Merck; Alabama Extension). ' + (s.goat ? '' : 'For counting lambs, Merck says the best window is day 40 to 70.'), ev: 'Ultrasound pregnancy check possible'});
+  const tri = Math.round(G * 2 / 3);
+  rows.push({d: [add(b, tri)], day: 'Day ' + tri, t: '<strong>Last third of pregnancy begins.</strong> Most of the unborn ' + x + '\'s growth happens from here, so step up the ' + she + '\'s feed gradually; the Merck Veterinary Manual says her nutrition should increase in the last trimester. ' + (s.goat ? 'Michigan State suggests slowly adding concentrate in the last 50 days, and aiming for a body condition score of about 3.' : 'Underfeeding now can lead to pregnancy toxemia (Merck).'), ev: 'Last trimester: increase feed'});
+  rows.push({d: [add(due, -42), add(due, -28)], day: '4 to 6 weeks before', t: '<strong>Booster window.</strong> Merck says ' + she + 's should be vaccinated (CD&amp;T) 4 to 6 weeks before birth so the antibodies reach the ' + x + 's through colostrum' + (s.goat ? '; Kentucky State suggests about 4 weeks and Oklahoma State 2 to 4 weeks' : '') + '. Ask your vet what your herd needs.' + (s.goat ? ' Kentucky State: a doe\'s nutritional needs almost double in the last 4 to 6 weeks.' : ' Montana State calls the last month the time of nutritional stress.'), ev: 'Booster window opens (ask your vet)'});
+  rows.push({d: [add(due, -21)], day: s.goat ? '3 weeks before' : 'Late pregnancy', t: s.goat ? '<strong>Finish handling jobs.</strong> Kentucky State advises not working does in the last three weeks of pregnancy, and Oklahoma State says not to deworm does in the 2 to 3 weeks before kidding. Clip the hindquarters and udder if you plan to (Merck).' : '<strong>Crutch or shear.</strong> Merck notes ewes may be shorn, or just crutched around the hindquarters and udder, in late pregnancy.', ev: s.goat ? 'Finish hoof trims and handling' : 'Crutch or shear'});
+  rows.push({d: [add(due, -14)], day: '2 weeks before', t: '<strong>Pens, kit and phone numbers ready.</strong> Clean, bedded ' + (s.goat ? 'kidding pens' : 'lambing jugs (Merck suggests about 1.5 square metres each)') + ', a packed kit and your vet\'s number by the door.' + (s.goat ? ' Michigan State: two weeks before kidding is a good time to start moving dry does onto the feed they will get in milk.' : ''), ev: (s.goat ? 'Kidding' : 'Lambing') + ' pens and kit ready'});
+  rows.push({d: [add(b, lo)], day: 'Day ' + lo, key: 1, t: '<strong>Start of the normal range: begin barn checks.</strong> ' + (s.goat ? 'Signs kidding is near include an udder that fills with milk and goes stiff, a mucus string from the vulva, hips that look relaxed, and a doe that goes off alone, calls, makes a nest or keeps lying down and getting up (Kentucky State, Merck).' : 'Signs lambing is near include udder development, a loosening around the vulva, discharge, and a ewe that goes off alone, calls, makes a nest or keeps lying down and getting up (Merck; Alabama Extension). Merck notes ewes can hold off labour when stressed, so keep checks quiet.'), ev: 'Start ' + (s.goat ? 'kidding' : 'lambing') + ' watch'});
+  rows.push({d: [due], day: 'Day ' + G, key: 1, t: '<strong>Due date.</strong> Once strong contractions start, the first ' + x + ' should arrive within about an hour (Merck). ' + (s.goat ? 'Oklahoma State advises not letting a doe strain hard for more than 30 minutes before you check or get help.' : 'Lambs should stand and nurse within about 30 minutes of birth (Merck).'), ev: 'DUE DATE'});
+  rows.push({d: [add(b, hi)], day: 'Day ' + hi, t: '<strong>End of the normal range.</strong> If she goes past this, double-check the breeding date (did she come back into heat?) and talk to your vet.', ev: 'End of normal range'});
+  return {rows, due};
+}
+function calc1() {
+  const s = spOf('sp1'), b = parse($('bd').value);
+  const g = parseInt($('gd').value, 10), custom = g >= 100 && g <= 200;
+  if (!b) { $('out1').innerHTML = '<div class="result"><p>Pick the date she was bred.</p></div>'; return; }
+  const G = custom ? g : s.g, lo = custom ? G - 4 : s.lo, hi = custom ? G + 4 : s.hi;
+  const T = timeline(s, b, G, lo, hi), due = T.due, now = today();
+  let h = '<div class="result"><p class="big">Due ' + fmt(due) + '</p>';
+  h += '<p>Normal range: ' + fmt(add(b, lo)) + ' to ' + fmt(add(b, hi)) + ' (day ' + lo + ' to ' + hi + (custom ? ', a planning window of 4 days either side of your own gestation length' : (s.band ? ', a planning window of 4 days either side; ' + s.band : ', ' + s.src)) + ').</p>';
+  const dp = Math.round((now - b) / DAY);
+  let st = '';
+  if (dp < 0) st = 'That breeding date is in the future: these are the dates if she is bred then.';
+  else if (dp <= hi) st = 'Today she is on day ' + dp + ' of about ' + G + (dp < lo ? ', with about ' + Math.max(0, Math.round((G - dp) / 7)) + ' week' + (Math.round((G - dp) / 7) === 1 ? '' : 's') + ' to go.' : ': inside the normal range, so watch her closely.');
+  else st = 'That date is ' + dp + ' days ago, past the normal range.';
+  h += '<p class="status">' + st + '</p>';
+  h += '<div class="table-scroll"><table class="tl"><tr><th>When</th><th>What to do</th></tr>';
+  T.rows.forEach(r => { h += '<tr' + (r.key ? ' class="key"' : '') + '><td class="d">' + rng(r.d[0], r.d[r.d.length - 1]) + '<span class="day">' + r.day + '</span></td><td>' + r.t + '</td></tr>'; });
+  h += '</table></div>';
+  h += '<div class="acts"><button type="button" onclick="window.print()">Print this countdown</button><button type="button" onclick="ics()">Add dates to my calendar (.ics)</button><button type="button" onclick="share(this)">Copy a link to these dates</button></div>';
+  h += '<small>General guidance from the sources named, not veterinary advice. Due dates are averages.</small></div>';
+  $('out1').innerHTML = h;
+  EVENTS = T.rows.filter(r => r.ev).map(r => ({d: r.d[0], t: r.ev}));
+  EVENTS.label = s.goat ? 'Doe' : 'Ewe';
+  try { const u = new URL(location.href); u.searchParams.set('a', s.k); u.searchParams.set('bred', iso(b)); if (custom) u.searchParams.set('g', G); else u.searchParams.delete('g'); history.replaceState(null, '', u); } catch (e) {}
+}
+function ics() {
+  const st = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+  let L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Homestead Guides//Due Date Calculator//EN'];
+  EVENTS.forEach((e, i) => { const d = iso(e.d).replace(/-/g, ''), n = iso(add(e.d, 1)).replace(/-/g, '');
+    L.push('BEGIN:VEVENT', 'UID:' + d + '-' + i + '-' + Math.random().toString(36).slice(2) + '@thehomesteadsops.com', 'DTSTAMP:' + st, 'DTSTART;VALUE=DATE:' + d, 'DTEND;VALUE=DATE:' + n, 'SUMMARY:' + EVENTS.label + ': ' + e.t, 'END:VEVENT'); });
+  L.push('END:VCALENDAR');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([L.join('\r\n')], {type: 'text/calendar'})); a.download = 'due-date-countdown.ics'; document.body.appendChild(a); a.click(); a.remove();
+}
+function share(btn) {
+  const t = location.href;
+  const done = () => { btn.textContent = 'Link copied'; setTimeout(() => btn.textContent = 'Copy a link to these dates', 2000); };
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, () => prompt('Copy this link:', t)); else prompt('Copy this link:', t);
+}
+function calc2() {
+  const s = spOf('sp2'), a = parse($('gin').value), b = parse($('gout').value);
+  if (!a || !b) { $('out2').innerHTML = '<div class="result"><p>Enter the dates the ' + (s.goat ? 'buck' : 'ram') + ' went in and came out.</p></div>'; return; }
+  if (b < a) { $('out2').innerHTML = '<div class="result"><p>The "came out" date is before the "went in" date.</p></div>'; return; }
+  const days = Math.round((b - a) / DAY), cyc = days / s.cyc, x = s.goat ? 'kidding' : 'lambing';
+  let h = '<div class="result"><p class="big">' + (s.goat ? 'Kidding' : 'Lambing') + ' season: ' + fmt(add(a, s.g), false) + ' to ' + fmt(add(b, s.g)) + '</p>';
+  h += '<p>Those are the due dates for a ' + (s.goat ? 'doe' : 'ewe') + ' bred on the first day and one bred on the last day. Allowing for the normal range, births could start as early as <strong>' + fmt(add(a, s.lo)) + '</strong> and run as late as <strong>' + fmt(add(b, s.hi)) + '</strong>. Have pens and kit ready two weeks before the first date.</p>';
+  h += '<p>The ' + (s.goat ? 'buck' : 'ram') + ' was in for ' + days + ' day' + (days === 1 ? '' : 's') + ', about ' + (Math.round(cyc * 10) / 10) + ' heat cycle' + (Math.abs(cyc - 1) < 0.05 ? '' : 's') + ' of ' + s.cyc + ' days. ' + (cyc < 1 ? 'That is less than one full cycle, so some females may not have come into heat while he was there.' : cyc < 2 ? 'Every female had at least one chance to be bred; two full cycles gives a second chance to those that did not settle.' : 'Every female had at least two chances to be bred.') + '</p>';
+  h += '<small>If most females settled on their first heat, most births will come in the first ' + s.cyc + ' days or so of the season. Booster window for the group: from ' + fmt(add(a, s.g - 42), false) + ' (6 weeks before the first due date); ask your vet how to time it for a spread-out season.</small></div>';
+  $('out2').innerHTML = h;
+}
+function calc3() {
+  const s = spOf('sp3'), t = parse($('tgt').value);
+  if (!t) { $('out3').innerHTML = '<div class="result"><p>Pick the date you want the first births.</p></div>'; return; }
+  const inn = add(t, -s.g), out2 = add(inn, s.goat ? 42 : 35);
+  let h = '<div class="result"><p class="big">Put the ' + (s.goat ? 'buck' : 'ram') + ' in on ' + fmt(inn) + '</p>';
+  h += '<p>Females bred on their first heat with him are due from about ' + fmt(t) + '. Take him out around <strong>' + fmt(out2) + '</strong> (two heat cycles, ' + (s.goat ? '42' : '35') + ' days) and the last ' + (s.goat ? 'kids' : 'lambs') + ' are due about <strong>' + fmt(add(out2, s.g)) + '</strong>.</p>';
+  h += '<p><strong>Flushing (better feed before breeding):</strong> move her to lush pasture or start a supplement ' + fmt(add(inn, -28), false) + ' to ' + fmt(add(inn, -21)) + ', 3 to 4 weeks before he goes in (Oklahoma State for goats; New Mexico State says three weeks for ewes; Merck 2 to 4 weeks).</p>';
+  h += '<small>' + (s.goat ? 'Oklahoma State: does mostly cycle from August or September to January, with the peak October to December.' : 'New Mexico State: ewes are most fertile when bred in September, October or November. Breeding far outside that window works only with breeds that cycle out of season.') + '</small></div>';
+  $('out3').innerHTML = h;
+}
+(function init() {
+  const now = today(), y = now.getUTCFullYear();
+  let ex = new Date(Date.UTC(now.getUTCMonth() >= 9 && now.getUTCDate() >= 15 || now.getUTCMonth() > 9 ? y : y - 1, 9, 15));
+  let q = null; try { q = new URL(location.href).searchParams; } catch (e) {}
+  if (q && q.get('a') && SP.some(s => s.k === q.get('a'))) $('sp1').value = q.get('a');
+  $('bd').value = (q && parse(q.get('bred'))) ? q.get('bred') : iso(ex);
+  if (q && q.get('g')) $('gd').value = q.get('g');
+  $('gin').value = iso(ex); $('gout').value = iso(add(ex, 42));
+  $('tgt').value = iso(add(ex, 150 + 0));
+  ['sp1', 'bd', 'gd'].forEach(id => $(id).addEventListener('input', calc1));
+  ['sp2', 'gin', 'gout'].forEach(id => $(id).addEventListener('input', calc2));
+  ['sp3', 'tgt'].forEach(id => $(id).addEventListener('input', calc3));
+  $('sp2').addEventListener('change', () => { const s = spOf('sp2'); const a = parse($('gin').value); if (a) $('gout').value = iso(add(a, s.goat ? 42 : 35)); calc2(); });
+  calc1(); calc2(); calc3();
+})();
+</script>
+<script src="/signup.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "75e7aeb0c8584f6683b40a43ce9f6621"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
