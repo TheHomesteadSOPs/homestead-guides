@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cow Due Date Calculator: Calving Date &amp; Countdown</title>
+<meta name="description" content="Free cow due date calculator: calving date from the breeding date (283 days), a dated countdown to calving, and calving season dates for a whole herd.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Homestead Guides" href="/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homestead Guides">
+<meta property="og:title" content="Cow Due Date Calculator: Calving Date &amp; Countdown">
+<meta property="og:description" content="Free cow due date calculator: calving date from the breeding date (283 days), a dated countdown to calving, and calving season dates for a whole herd.">
+<meta property="og:url" content="https://thehomesteadsops.com/tools/cow-due-date-calculator.html">
+<meta property="og:image" content="https://thehomesteadsops.com/images/articles/cow-due-date-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thehomesteadsops.com/images/heroes/family-milk-cow-beginners-guide.jpg">
+<link rel="canonical" href="https://thehomesteadsops.com/tools/cow-due-date-calculator.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thehomesteadsops.com/"}, {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://thehomesteadsops.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Cow Due Date Calculator", "item": "https://thehomesteadsops.com/tools/cow-due-date-calculator.html"}]}, {"@type": "WebApplication", "name": "Cow Due Date Calculator", "url": "https://thehomesteadsops.com/tools/cow-due-date-calculator.html", "description": "Free cow due date calculator: calving date from the breeding date (283 days), a dated countdown to calving, and calving season dates for a whole herd.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long is a cow pregnant?", "acceptedAnswer": {"@type": "Answer", "text": "About 283 days, or roughly 9 months and 10 days, according to Mississippi State University Extension and New Mexico State University. A cow bred on June 1 is due around March 11. Calves often come a few days either side of the date, so start checking her two weeks early."}}, {"@type": "Question", "name": "How do I know when my cow is about to calve?", "acceptedAnswer": {"@type": "Answer", "text": "Oklahoma State University Extension lists udder development and a relaxed, swelling vulva in the last weeks, loss of the cervical plug in the last two weeks, relaxed pelvic ligaments and strutting teats within the last day or so, and in the last 12 hours a cow that stops coming up to eat or goes off on her own."}}, {"@type": "Question", "name": "How long should a cow be in labour before I help?", "acceptedAnswer": {"@type": "Answer", "text": "University of Minnesota Extension advises stepping in, or calling your vet, if a cow makes no clear progress for 30 minutes after the water bag or feet appear, a heifer for 60 minutes, or if early labour goes on more than 6 hours without moving on to pushing."}}, {"@type": "Question", "name": "How long a dry period does a milk cow need?", "acceptedAnswer": {"@type": "Answer", "text": "Alabama Cooperative Extension recommends a 45 to 65 day dry period before calving, the longer end for first-calf heifers. Cows milked right through to calving give only about 75% as much milk in the next lactation."}}]}]}</script>
+<style>
+.calc h2.calc-h{margin-top:0;font-size:1.25rem}
+.calc .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 16px}
+.calc .row3 > *{min-width:0}
+.calc details{margin-top:12px}
+.calc summary{cursor:pointer;font-weight:600;color:var(--terracotta-dk)}
+.result small{display:block;color:#7a6a55;font-size:.85rem;line-height:1.35;margin-top:4px}
+.result .tl td,.result .tl th{padding:6px 8px;vertical-align:top}
+.result .tl td.d{white-space:nowrap;font-weight:600}
+.result .tl tr.key td{background:#f8e9df}
+.result .tl .day{display:block;font-weight:400;color:#7a6a55;font-size:.85rem}
+.result .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.result .acts button{font:inherit;font-size:.9rem;padding:7px 12px;border:1px solid var(--terracotta-dk);background:#fff;color:var(--terracotta-dk);border-radius:6px;cursor:pointer}
+.result .acts button:hover{background:#f8e9df}
+.result .status{font-weight:600}
+.table-scroll{overflow-x:auto}
+.gc td,.gc th{padding:5px 8px}
+.gc-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media (max-width:600px){.result .tl td,.result .tl th{font-size:.88rem;padding:5px 5px} .result .tl td.d{white-space:normal} .calc .row3{grid-template-columns:1fr 1fr} .gc-cols{grid-template-columns:1fr} .result .big{font-size:1.45rem}}
+@media print{header.site,nav,footer.site,#signup-slot,.no-print,.crumbs,.dek,main > :not(#out1){display:none !important} #out1 .acts{display:none} body{background:#fff}}
+
+.result .tl tr.after td{background:#f3f6ef}
+.more-calcs{display:flex;flex-wrap:wrap;gap:8px 14px;margin:6px 0 0}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-inner">
+    <img src="/images/farmer-avatar.png" alt="" class="brand-avatar">
+    <div class="brand-text">
+      <a class="brand" href="/">Homestead Guides</a>
+      <div class="tagline">Free, research-backed how-tos for real backyard homesteaders</div>
+    </div>
+  </div>
+</header>
+<nav class="topnav" aria-label="Topics"><div class="wrap topnav-inner"><a href="/topics/chickens-and-poultry.html">Chickens</a><a href="/topics/goats-sheep-pigs-and-cows.html">Livestock</a><a href="/topics/beekeeping.html">Bees</a><a href="/topics/vegetable-gardening-and-orchard.html">Garden</a><a href="/topics/food-preservation-and-kitchen.html">Preserving</a><a href="/topics/building-and-off-grid.html">Building</a><a href="/tools/" class="on tools">Free Tools</a><a href="/printables.html" class="tools">Printables</a></div></nav>
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/tools/">Free Tools</a> <span class="sep">&rsaquo;</span> <span>Cow Due Date Calculator</span></nav>
+  <h1>Cow Due Date Calculator (Calving Date &amp; Countdown)</h1>
+  <p class="dek">Enter the day your cow or heifer was bred, by the bull or by AI, and get her calving date and a dated countdown: when to watch for a return to heat, the dry-off window for a milk cow, when to start calving checks, the signs that calving is hours away, and how long to let each stage of labour run before you step in. Two more calculators work out a whole herd's calving season from the bull dates, and when to turn the bull in for calves on a date you choose. Figures from Mississippi State, New Mexico State, Oklahoma State, Minnesota, South Dakota State and Alabama Extension.</p>
+
+  <form class="calc" id="one" onsubmit="return false">
+    <h2 class="calc-h">1. When is she due?</h2>
+    <div class="row">
+      <label>Date she was bred<input id="bd" type="date" required><span class="hint">The day the bull covered her or she was inseminated (or the middle of her heat if that is all you saw).</span></label>
+    </div>
+    <details><summary>Use your own gestation length (optional)</summary>
+      <div class="row3" style="margin-top:10px">
+        <label>Gestation (days)<input id="gd" type="number" min="250" max="310" step="1" placeholder="e.g. 284"><span class="hint">Leave blank to use 283 days. Handy if your own records show your herd or breed run early or late.</span></label>
+      </div>
+    </details>
+  </form>
+  <div id="out1" aria-live="polite"><noscript><p>Turn on JavaScript to use the calculator. The chart below gives due dates for the 1st and 15th of every month.</p></noscript></div>
+
+  <form class="calc" id="grp" onsubmit="return false">
+    <h2 class="calc-h">2. Bull in with a group? Find the whole calving season</h2>
+    <div class="row">
+      <label>Bull went in<input id="gin" type="date"></label>
+      <label>Bull came out<input id="gout" type="date"></label>
+    </div>
+  </form>
+  <div id="out2" aria-live="polite"></div>
+
+  <form class="calc" id="back" onsubmit="return false">
+    <h2 class="calc-h">3. Plan backwards: when should the bull go in?</h2>
+    <div class="row">
+      <label>When do you want the first calves?<input id="tgt" type="date"><span class="hint">Many small farms aim for spring, when grass is growing and the weather is kinder to newborn calves.</span></label>
+    </div>
+  </form>
+  <div id="out3" aria-live="polite"></div>
+
+  <h2>How the dates are worked out</h2>
+  <p>Every date counts forward from breeding. Cattle carry a calf for about <strong>283 days</strong> (Mississippi State University Extension, New Mexico State University's livestock calendar, and the 283-day gestation table in Oklahoma State's calving guide). That is about 9 months and 10 days. None of the guides we used gives a single normal range: individual cows calve days early or late, so the calculator starts your calving checks two weeks before the due date rather than on it.</p>
+  <div class="callout"><strong>A worked example.</strong> A cow bred on <strong>June 1</strong> is due about 283 days later, on <strong>March 11</strong>. Watch her for a return to heat around June 19 to 25 (day 18 to 24). If she is a milk cow, dry her off between January 5 and January 25, and start calving checks around February 25.</div>
+  <p>The countdown items are general guidance from extension and veterinary sources, not a vet's plan for your animals. Vaccines, medicines and anything that goes wrong at the birth are your vet's call. A due date is an average: calves often come a few days early or late, so start watching early, not on the due date.</p>
+
+  <h2>Reference: cow pregnancy at a glance</h2>
+  <div class="table-scroll"><table><tr><td><strong>Average gestation</strong></td><td>283 days, about 9 months 10 days (Mississippi State; New Mexico State)</td></tr><tr><td><strong>Heat (estrous) cycle</strong></td><td>21 days on average, typical range 18 to 24 (Mississippi State)</td></tr><tr><td><strong>How long heat lasts</strong></td><td>6 to 24 hours (0.25 to 1 day, New Mexico State)</td></tr><tr><td><strong>Sign of standing heat</strong></td><td>she stands to be mounted by another cow or by the bull (Mississippi State)</td></tr><tr><td><strong>Heifers</strong></td><td>to calve at 2 years old a heifer must reach puberty by 14 to 15 months and conceive (Mississippi State)</td></tr><tr><td><strong>Labour, stage 2</strong></td><td>about 30 minutes for cows, about 1 hour for heifers (Oklahoma State; Minnesota)</td></tr></table></div>
+  <p class="more-calcs"><strong>Other animals:</strong> <a href="/tools/goat-sheep-due-date-calculator.html">Goat &amp; sheep due date calculator</a> <a href="/tools/pig-due-date-calculator.html">Pig due date calculator</a> <a href="/tools/rabbit-due-date-calculator.html">Rabbit due date calculator</a></p>
+
+  <h2>Gestation chart: bred on this date, due on that date</h2>
+  <p>Due dates at 283 days for breedings on the 1st and 15th of each month, for a pregnancy that does not run through February 29 (in a leap year, a due date after February 28 is one day earlier). Use calculator 1 above for any other day.</p>
+  <div class="gc-cols"><div class="table-scroll"><table class="gc"><tr><th>Bred</th><th>Due</th></tr><tr><td>Jan 1</td><td>Oct 11</td></tr><tr><td>Jan 15</td><td>Oct 25</td></tr><tr><td>Feb 1</td><td>Nov 11</td></tr><tr><td>Feb 15</td><td>Nov 25</td></tr><tr><td>Mar 1</td><td>Dec 9</td></tr><tr><td>Mar 15</td><td>Dec 23</td></tr><tr><td>Apr 1</td><td>Jan 9</td></tr><tr><td>Apr 15</td><td>Jan 23</td></tr><tr><td>May 1</td><td>Feb 8</td></tr><tr><td>May 15</td><td>Feb 22</td></tr><tr><td>Jun 1</td><td>Mar 11</td></tr><tr><td>Jun 15</td><td>Mar 25</td></tr></table></div><div class="table-scroll"><table class="gc"><tr><th>Bred</th><th>Due</th></tr><tr><td>Jul 1</td><td>Apr 10</td></tr><tr><td>Jul 15</td><td>Apr 24</td></tr><tr><td>Aug 1</td><td>May 11</td></tr><tr><td>Aug 15</td><td>May 25</td></tr><tr><td>Sep 1</td><td>Jun 11</td></tr><tr><td>Sep 15</td><td>Jun 25</td></tr><tr><td>Oct 1</td><td>Jul 11</td></tr><tr><td>Oct 15</td><td>Jul 25</td></tr><tr><td>Nov 1</td><td>Aug 11</td></tr><tr><td>Nov 15</td><td>Aug 25</td></tr><tr><td>Dec 1</td><td>Sep 10</td></tr><tr><td>Dec 15</td><td>Sep 24</td></tr></table></div></div>
+
+  <div class="cta-box">
+    <h3>Keep calving dates for every animal on one wall chart</h3>
+    <p>Our <a href="https://www.etsy.com/listing/4633933425" target="_blank" rel="noopener">Livestock Gestation Chart &amp; Breeding Calendar</a> is a 5-page printable: a to-scale chart of days to birth for cattle, pigs, goats, sheep, rabbits and horses, a due date table for every month, a plan-backwards breed-by chart, heat cycle cards and a breeding log. For a family milk cow, the <a href="https://www.etsy.com/listing/4582428822" target="_blank" rel="noopener">Dairy Cow Record Book</a> keeps breeding, calving, health and milk records together, and the <a href="https://www.etsy.com/listing/4612787879" target="_blank" rel="noopener">Livestock Feeding Chart</a> covers hay and winter water. Or browse every <a href="https://www.etsy.com/shop/TheHomesteadSOPs?section_id=61627060" target="_blank" rel="noopener">livestock printable</a>.</p>
+    <a class="btn" href="https://www.etsy.com/listing/4633933425" target="_blank" rel="noopener">See the Livestock Gestation Chart &rarr;</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>How long is a cow pregnant?</h3>
+  <p>About 283 days, or roughly 9 months and 10 days, according to Mississippi State University Extension and New Mexico State University. A cow bred on June 1 is due around March 11. Calves often come a few days either side of the date, so start checking her two weeks early.</p>
+  <h3>How do I know when my cow is about to calve?</h3>
+  <p>Oklahoma State University Extension lists udder development and a relaxed, swelling vulva in the last weeks, loss of the cervical plug in the last two weeks, relaxed pelvic ligaments and strutting teats within the last day or so, and in the last 12 hours a cow that stops coming up to eat or goes off on her own.</p>
+  <h3>How long should a cow be in labour before I help?</h3>
+  <p>University of Minnesota Extension advises stepping in, or calling your vet, if a cow makes no clear progress for 30 minutes after the water bag or feet appear, a heifer for 60 minutes, or if early labour goes on more than 6 hours without moving on to pushing.</p>
+  <h3>How long a dry period does a milk cow need?</h3>
+  <p>Alabama Cooperative Extension recommends a 45 to 65 day dry period before calving, the longer end for first-calf heifers. Cows milked right through to calving give only about 75% as much milk in the next lactation.</p>
+  <p>Read the full guides: <a href="/articles/family-milk-cow-beginners-guide.html">Keeping a Family Milk Cow</a>, <a href="/articles/buying-a-side-of-beef-or-half-a-hog-beginners-guide.html">Buying a Side of Beef or Half a Hog</a>, <a href="/articles/keeping-livestock-water-from-freezing-beginners-guide.html">Keeping Livestock Water From Freezing</a> and <a href="/articles/choosing-livestock-fencing-beginners-guide.html">Choosing Livestock Fencing</a>.</p>
+  <ul class="sources"><li><strong>Sources:</strong></li><li><a href="https://extension.msstate.edu/publications/the-estrous-cycle-cattle" target="_blank" rel="noopener">Mississippi State University Extension P2616, The Estrous Cycle of Cattle (J. A. Parish, J. E. Larson, R. C. Vann)</a></li><li><a href="https://pubs.nmsu.edu/_b/B130/" target="_blank" rel="noopener">New Mexico State University Guide B-130, The Julian Date Calendar: A Helpful Tool for Livestock Management Decisions (J. L. Turner, C. Painter, rev. 2026)</a></li><li><a href="https://extension.okstate.edu/fact-sheets/calving-time-management-for-beef-cows-and-heifers.html" target="_blank" rel="noopener">Oklahoma State University Extension, Calving Time Management for Beef Cows and Heifers (G. Selk)</a></li><li><a href="https://extension.okstate.edu/programs/master-cattleman/site-files/docs/beef-cattle-manual/chapter-35.pdf" target="_blank" rel="noopener">Oklahoma State University, Beef Cattle Manual chapter 35: Calving Time Management (D. Stein, J. G. N. Moraes, G. Selk)</a></li><li><a href="https://extension.umn.edu/beef-cow-calf/when-help-cow-or-heifer-calving" target="_blank" rel="noopener">University of Minnesota Extension, When to help a cow or heifer that is calving (J. Armstrong, DVM)</a></li><li><a href="https://extension.sdstate.edu/sites/default/files/2021-05/S-0013-33.pdf" target="_blank" rel="noopener">South Dakota State University Extension, Understanding Calving and When Help Is Needed (R. Daly)</a></li><li><a href="https://www.aces.edu/blog/topics/dairy/managing-and-caring-for-the-dry-cow/" target="_blank" rel="noopener">Alabama Cooperative Extension System ANR-0289, Managing and Caring for the Dry Cow (B. Brady, L. Dillard, B. R. Moss)</a></li><li><a href="https://www.msdvetmanual.com/multimedia/table/approximate-gestation-periods" target="_blank" rel="noopener">MSD Veterinary Manual, table: Approximate Gestation Periods</a></li></ul>
+</main>
+<div id="signup-slot" class="wrap"></div>
+<footer class="site">
+  <div class="wrap">
+    <p class="foot-links"><a href="/">All guides</a> &middot; <a href="/tools/">Free tools</a> &middot; <a href="/free/">Free printables</a> &middot; <a href="/printables.html">All printables</a> &middot; <a href="https://www.etsy.com/shop/TheHomesteadSOPs" target="_blank" rel="noopener">Etsy shop</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    <p>Homestead Guides is an independent resource. Reference data is drawn from university Cooperative Extension and other public sources, linked on each page. Always confirm details for your own climate and animals with your local extension office.</p>
+  </div>
+</footer>
+<script>
+const S = {"k": "cow", "she": "cow", "male": "bull", "young": "calf", "youngs": "calves", "birth": "calving", "Birth": "Calving", "g": 283, "lo": null, "hi": null, "gmin": 250, "gmax": 310, "cyc": 21, "watch": 14, "grp": "bull", "back_out": 42, "sample": [2026, 6, 1], "rows": [{"a": "b", "o": [0], "day": "Day 0", "t": "<strong>Bred.<\/strong> Write down the date and the bull or AI sire.", "ev": null, "c": ""}, {"a": "b", "o": [18, 24], "day": "Day 18 to 24", "t": "<strong>Watch for a return to heat.<\/strong> A cow's heat cycle averages 21 days, with a typical range of 18 to 24 (Mississippi State). The sign to look for: she stands to be mounted by another cow. If she comes back into heat now, she did not settle: re-breed her and start the count again. Your vet can confirm the pregnancy later; ask when they like to check.", "ev": "Check for return to heat", "c": ""}, {"a": "d", "o": [-60], "day": "About 2 months before", "t": "<strong>Udder starts to develop.<\/strong> Udder growth and a relaxed, swelling vulva (\"springing\") show up in the last weeks; first-calf heifers of milking breeds can start bagging up two to three months before calving (Oklahoma State).", "ev": null, "c": ""}, {"a": "d", "o": [-65, -45], "day": "65 to 45 days before", "t": "<strong>Milk cow? Dry-off window.<\/strong> Alabama Extension recommends a 45 to 65 day dry period before calving, with first-calf heifers at the long end (60 to 65 days) and older cows needing fewer. A cow milked right through gives only about 75% as much milk the next time. Skip this for a beef cow.", "ev": "Milk cow: dry-off window opens", "c": ""}, {"a": "d", "o": [-21], "day": "3 weeks before", "t": "<strong>Milk cow: close-up feeding.<\/strong> Alabama Extension advises a lower-calcium ration and limiting alfalfa in the last 2 to 3 weeks of the dry period, which helps prevent milk fever, and then, in the final 10 days, slowly raising grain until she eats 1/2 to 1 pound per 100 pounds of body weight by calving.", "ev": "Milk cow: close-up ration", "c": ""}, {"a": "d", "o": [-14], "day": "2 weeks before", "t": "<strong>Calving area ready, start checks.<\/strong> The cervical plug may be seen in the two weeks before calving, sometimes earlier (Oklahoma State). South Dakota State suggests checking at least once every three hours during calving season. Alabama Extension: calve on a well-drained pasture in good weather, or in a well-bedded stall of about 120 square feet in bad weather. Have your vet's number by the door.", "ev": "Start calving checks", "c": ""}, {"a": "d", "o": [-1], "day": "The last day or so", "t": "<strong>Calving is close.<\/strong> In thin or moderate cows, relaxed pelvic ligaments around the tail head mean calving within about 12 to 24 hours (hard to see in fat cows); teats may strut a few days before in heavy milkers. In the last 12 hours she may stop coming up to eat or go off by herself (Oklahoma State).", "ev": null, "c": "key"}, {"a": "d", "o": [0], "day": "Day 283", "t": "<strong>Due date.<\/strong> Stage 1 (restless, tail up, mucus) normally runs 4 to 24 hours. Once the water bag or feet show, the calf comes in about 30 minutes for a cow and about an hour for a heifer (Oklahoma State, Minnesota). Minnesota's rule of thumb: step in, or call your vet, if a cow makes no clear progress for 30 minutes, a heifer for 60 minutes, or stage 1 goes on more than 6 hours without moving on.", "ev": "DUE DATE", "c": "key"}, {"a": "d", "o": [0], "day": "After calving", "t": "<strong>Calf nursing, afterbirth out.<\/strong> Make sure the calf nurses: Oklahoma State notes that calves that cannot nurse without help die within 12 to 24 hours. The afterbirth normally comes away within 8 to 12 hours and counts as retained after 24 (Oklahoma State, Minnesota). Do not pull it; call your vet.", "ev": null, "c": "after"}]};
+const $ = id => document.getElementById(id);
+const DAY = 864e5;
+function parse(v) { if (!v) return null; const p = v.split('-').map(Number); if (p.length !== 3 || !p[0]) return null; return new Date(Date.UTC(p[0], p[1] - 1, p[2])); }
+function add(d, n) { return new Date(d.getTime() + n * DAY); }
+function iso(d) { return d.toISOString().slice(0, 10); }
+function fmt(d, y) { return d.toLocaleDateString('en-US', {timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric', year: y === false ? undefined : 'numeric'}); }
+function today() { const t = new Date(); return new Date(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())); }
+function rng(a, b) { return a.getTime() === b.getTime() ? fmt(a) : fmt(a) + ' to ' + fmt(b); }
+function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+let EVENTS = [];
+function gestation() { const g = parseInt($('gd').value, 10); return (g >= S.gmin && g <= S.gmax) ? g : null; }
+function timeline(b, G) {
+  const due = add(b, G), shift = G - S.g;
+  const rows = S.rows.map(r => {
+    // rows anchored on breeding keep their day; rows anchored on the due date move with it.
+    // When a custom gestation is used, breeding-anchored rows at or after the start of the range move with the due date too.
+    let base = r.a === 'd' ? due : b, o = r.o;
+    if (r.a === 'b' && shift && S.lo !== null && o[0] >= S.lo) { base = add(b, shift); }
+    const d = o.map(n => add(base, n));
+    let day = r.day;
+    if (r.a === 'b' && shift && S.lo !== null && o[0] >= S.lo) day = 'Day ' + (o[0] + shift);
+    if (r.a === 'd' && r.o[0] === 0 && r.c === 'key') day = 'Day ' + G;
+    return {d, day, t: r.t, ev: r.ev, c: r.c};
+  });
+  rows.sort((x, y) => x.d[0] - y.d[0] || (x.c === 'after') - (y.c === 'after'));
+  return {rows, due};
+}
+function calc1() {
+  const b = parse($('bd').value), custom = gestation();
+  if (!b) { $('out1').innerHTML = '<div class="result"><p>Pick the date she was bred.</p></div>'; return; }
+  const G = custom || S.g, T = timeline(b, G), due = T.due, now = today();
+  const lo = S.lo === null ? null : S.lo + (G - S.g), hi = S.hi === null ? null : S.hi + (G - S.g);
+  let h = '<div class="result"><p class="big">Due ' + fmt(due) + '</p>';
+  if (lo !== null) h += '<p>Normal range: ' + fmt(add(b, lo)) + ' to ' + fmt(add(b, hi)) + ' (day ' + lo + ' to ' + hi + (custom ? ', shifted to your own gestation length' : '') + ').</p>';
+  else h += '<p>Start ' + S.birth + ' checks from ' + fmt(add(due, -S.watch)) + ', two weeks before the due date: cows often calve a few days early or late.</p>';
+  const dp = Math.round((now - b) / DAY), end = hi !== null ? hi : G + 14;
+  let st = '';
+  if (dp < 0) st = 'That breeding date is in the future: these are the dates if she is bred then.';
+  else if (dp <= end) {
+    const left = Math.max(0, Math.round((G - dp) / 7));
+    st = 'Today she is on day ' + dp + ' of about ' + G;
+    if (dp < (lo !== null ? lo : G - S.watch)) st += G - dp > 13 ? ', with about ' + left + ' week' + (left === 1 ? '' : 's') + ' to go.' : ', with ' + (G - dp) + ' day' + (G - dp === 1 ? '' : 's') + ' to go.';
+    else st += ': close to her date, so watch her closely.';
+  } else st = 'That date is ' + dp + ' days ago, well past the due date.';
+  h += '<p class="status">' + st + '</p>';
+  h += '<div class="table-scroll"><table class="tl"><tr><th>When</th><th>What to do</th></tr>';
+  T.rows.forEach(r => { h += '<tr' + (r.c ? ' class="' + r.c + '"' : '') + '><td class="d">' + rng(r.d[0], r.d[r.d.length - 1]) + '<span class="day">' + r.day + '</span></td><td>' + r.t + '</td></tr>'; });
+  h += '</table></div>';
+  h += '<div class="acts"><button type="button" onclick="window.print()">Print this countdown</button><button type="button" onclick="ics()">Add dates to my calendar (.ics)</button><button type="button" onclick="share(this)">Copy a link to these dates</button></div>';
+  h += '<small>General guidance from the sources named below, not veterinary advice. Due dates are averages.</small></div>';
+  $('out1').innerHTML = h;
+  EVENTS = T.rows.filter(r => r.ev).map(r => ({d: r.d[0], t: r.ev}));
+  try { const u = new URL(location.href); u.searchParams.set('bred', iso(b)); if (custom) u.searchParams.set('g', G); else u.searchParams.delete('g'); history.replaceState(null, '', u); } catch (e) {}
+}
+function ics() {
+  const st = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+  const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Homestead Guides//Due Date Calculator//EN'];
+  EVENTS.forEach((e, i) => { const d = iso(e.d).replace(/-/g, ''), n = iso(add(e.d, 1)).replace(/-/g, '');
+    L.push('BEGIN:VEVENT', 'UID:' + d + '-' + i + '-' + Math.random().toString(36).slice(2) + '@thehomesteadsops.com', 'DTSTAMP:' + st, 'DTSTART;VALUE=DATE:' + d, 'DTEND;VALUE=DATE:' + n, 'SUMMARY:' + cap(S.she) + ': ' + e.t, 'END:VEVENT'); });
+  L.push('END:VCALENDAR');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([L.join('\r\n')], {type: 'text/calendar'})); a.download = S.k + '-due-date-countdown.ics'; document.body.appendChild(a); a.click(); a.remove();
+}
+function share(btn) {
+  const t = location.href;
+  const done = () => { btn.textContent = 'Link copied'; setTimeout(() => btn.textContent = 'Copy a link to these dates', 2000); };
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, () => prompt('Copy this link:', t)); else prompt('Copy this link:', t);
+}
+function calc2() {
+  if (S.grp === 'rabbit') {
+    const k = parse($('kd').value), bb = parseInt($('bb').value, 10);
+    if (!k) { $('out2').innerHTML = '<div class="result"><p>Enter the date she kindled.</p></div>'; return; }
+    const br = add(k, bb), nd = add(br, S.g);
+    let h = '<div class="result"><p class="big">Breed her back on ' + fmt(br) + '</p>';
+    h += '<p>Her next litter is then due about <strong>' + fmt(nd) + '</strong> (normal range ' + fmt(add(br, S.lo), false) + ' to ' + fmt(add(br, S.hi)) + '), with the nest box in by <strong>' + fmt(add(br, S.lo), false) + '</strong>.</p>';
+    h += '<p>This litter: eyes open around ' + fmt(add(k, 10), false) + ', solid food by ' + fmt(add(k, 21), false) + ', and weaning between ' + fmt(add(k, 42), false) + ' and ' + fmt(add(k, 55)) + ' (Utah State). Kits should not leave the doe before ' + fmt(add(k, 28), false) + ' (4 weeks).</p>';
+    h += '<small>' + (bb < 35 ? 'A ' + bb + '-day breed-back is what commercial rabbitries use; Michigan State and Utah State recommend 35 days, and only for a doe in good condition.' : 'Michigan State and Utah State recommend a 35-day breed-back. Rebreed only a doe in good condition.') + '</small></div>';
+    $('out2').innerHTML = h; return;
+  }
+  const a = parse($('gin').value), b = parse($('gout').value), M = cap(S.male);
+  if (!a || !b) { $('out2').innerHTML = '<div class="result"><p>Enter the dates the ' + S.male + ' went in and came out.</p></div>'; return; }
+  if (b < a) { $('out2').innerHTML = '<div class="result"><p>The "came out" date is before the "went in" date.</p></div>'; return; }
+  const days = Math.round((b - a) / DAY), cyc = days / S.cyc;
+  let h = '<div class="result"><p class="big">' + S.Birth + ' season: ' + fmt(add(a, S.g), false) + ' to ' + fmt(add(b, S.g)) + '</p>';
+  h += '<p>Those are the due dates for a ' + S.she + ' bred on the first day and one bred on the last day. ';
+  if (S.lo !== null) h += 'Allowing for the normal range, ' + S.youngs + ' could arrive from <strong>' + fmt(add(a, S.lo)) + '</strong> to <strong>' + fmt(add(b, S.hi)) + '</strong>.';
+  else h += 'Start ' + S.birth + ' checks from <strong>' + fmt(add(a, S.g - S.watch)) + '</strong>, two weeks before the first due date, and keep going until the last ' + S.she + ' is done.';
+  h += '</p><p>The ' + S.male + ' was in for ' + days + ' day' + (days === 1 ? '' : 's') + ', about ' + (Math.round(cyc * 10) / 10) + ' heat cycle' + (Math.abs(cyc - 1) < 0.05 ? '' : 's') + ' of ' + S.cyc + ' days. ' + (cyc < 1 ? 'That is less than one full cycle, so some females may not have come into heat while he was there.' : cyc < 2 ? 'Every female had at least one chance to be bred; two full cycles (' + 2 * S.cyc + ' days) gives a second chance to those that did not settle.' : 'Every female had at least two chances to be bred.') + '</p>';
+  h += '<small>If most settled on their first heat, most ' + S.youngs + ' will come in the first ' + S.cyc + ' days or so of the season.</small></div>';
+  $('out2').innerHTML = h;
+}
+function calc3() {
+  const t = parse($('tgt').value);
+  if (!t) { $('out3').innerHTML = '<div class="result"><p>Pick the date you want the first ' + S.youngs + '.</p></div>'; return; }
+  const inn = add(t, -S.g);
+  let h;
+  if (S.grp === 'rabbit') {
+    h = '<div class="result"><p class="big">Breed her on ' + fmt(inn) + '</p><p>Kits are then due about ' + fmt(t) + ' (range ' + fmt(add(inn, S.lo), false) + ' to ' + fmt(add(inn, S.hi)) + '). Feel for kits around ' + fmt(add(inn, 14), false) + ' and put the nest box in by ' + fmt(add(inn, S.lo)) + '.</p><small>If she refuses the buck, Michigan State suggests trying again in 2 to 4 days; that moves every date along by the same number of days.</small></div>';
+  } else {
+    const out2 = add(inn, S.back_out);
+    h = '<div class="result"><p class="big">Put the ' + S.male + ' in on ' + fmt(inn) + '</p>';
+    h += '<p>Females bred on their first heat with him are due from about ' + fmt(t) + '. Take him out around <strong>' + fmt(out2) + '</strong> (two heat cycles, ' + S.back_out + ' days) and the last ' + S.youngs + ' are due about <strong>' + fmt(add(out2, S.g)) + '</strong>.</p>';
+    h += '<small>' + (S.k === 'cow' ? 'Heifers: Mississippi State notes a heifer must reach puberty by 14 to 15 months old and conceive to calve at 2 years.' : 'Gilts usually start cycling around 200 days old (West Virginia University); for AI, inseminate gilts 12 hours and sows 24 hours after heat is first seen, then again 12 hours later.') + '</small></div>';
+  }
+  $('out3').innerHTML = h;
+}
+(function init() {
+  const now = today(), sm = S.sample[1] - 1, sd = S.sample[2];
+  let y = now.getUTCFullYear(); if (Date.UTC(y, sm, sd) > now.getTime()) y -= 1;
+  const ex = S.k === 'rabbit' ? add(now, -7) : new Date(Date.UTC(y, sm, sd));
+  let q = null; try { q = new URL(location.href).searchParams; } catch (e) {}
+  $('bd').value = (q && parse(q.get('bred'))) ? q.get('bred') : iso(ex);
+  if (q && q.get('g')) $('gd').value = q.get('g');
+  ['bd', 'gd'].forEach(id => $(id).addEventListener('input', calc1));
+  if (S.grp === 'rabbit') { $('kd').value = iso(add(ex, S.g)); ['kd', 'bb'].forEach(id => $(id).addEventListener('input', calc2)); }
+  else { $('gin').value = iso(ex); $('gout').value = iso(add(ex, S.back_out)); ['gin', 'gout'].forEach(id => $(id).addEventListener('input', calc2)); }
+  $('tgt').value = iso(add(ex, S.g));
+  $('tgt').addEventListener('input', calc3);
+  calc1(); calc2(); calc3();
+})();
+
+</script>
+<script src="/signup.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "75e7aeb0c8584f6683b40a43ce9f6621"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

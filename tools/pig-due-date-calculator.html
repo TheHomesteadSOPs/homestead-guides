@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pig Due Date Calculator: Farrowing Date &amp; Countdown</title>
+<meta name="description" content="Free pig due date calculator: farrowing date from the breeding date (114 days), a dated countdown for the sow, and farrowing dates for a group.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Homestead Guides" href="/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homestead Guides">
+<meta property="og:title" content="Pig Due Date Calculator: Farrowing Date &amp; Countdown">
+<meta property="og:description" content="Free pig due date calculator: farrowing date from the breeding date (114 days), a dated countdown for the sow, and farrowing dates for a group.">
+<meta property="og:url" content="https://thehomesteadsops.com/tools/pig-due-date-calculator.html">
+<meta property="og:image" content="https://thehomesteadsops.com/images/articles/pig-due-date-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thehomesteadsops.com/images/heroes/raising-pigs-on-pasture-beginners-guide.jpg">
+<link rel="canonical" href="https://thehomesteadsops.com/tools/pig-due-date-calculator.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thehomesteadsops.com/"}, {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://thehomesteadsops.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Pig Due Date Calculator", "item": "https://thehomesteadsops.com/tools/pig-due-date-calculator.html"}]}, {"@type": "WebApplication", "name": "Pig Due Date Calculator", "url": "https://thehomesteadsops.com/tools/pig-due-date-calculator.html", "description": "Free pig due date calculator: farrowing date from the breeding date (114 days), a dated countdown for the sow, and farrowing dates for a group.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long are pigs pregnant?", "acceptedAnswer": {"@type": "Answer", "text": "About 114 days, the classic \"3 months, 3 weeks and 3 days\" (University of Missouri Extension). Purdue's Pork Industry Handbook gives a normal range of 111 to 115 days. A sow bred on September 1 is due around December 24."}}, {"@type": "Question", "name": "When should I move my sow into the farrowing pen?", "acceptedAnswer": {"@type": "Answer", "text": "Purdue's sow care guide washes the sow and moves her into the farrowing pen or crate at 110 days after breeding, and no later. Penn State moves sows up to 10 days before the due date. Wash her teats and belly with mild soap and warm water first."}}, {"@type": "Question", "name": "How do I know my sow is about to farrow?", "acceptedAnswer": {"@type": "Answer", "text": "Purdue says milk at the teats usually means farrowing within 24 hours. She becomes restless, chews, urinates often and builds a nest. Penn State notes many signs show up only a couple of hours to minutes before the first piglet."}}, {"@type": "Question", "name": "How long should a sow take between piglets?", "acceptedAnswer": {"@type": "Answer", "text": "About 15 minutes on average (Purdue), or every 15 to 30 minutes (Penn State). Farrowing can take from 30 minutes to more than 5 hours. Purdue treats 30 minutes with no piglet after the last one as the point where she needs help; call your vet."}}]}]}</script>
+<style>
+.calc h2.calc-h{margin-top:0;font-size:1.25rem}
+.calc .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 16px}
+.calc .row3 > *{min-width:0}
+.calc details{margin-top:12px}
+.calc summary{cursor:pointer;font-weight:600;color:var(--terracotta-dk)}
+.result small{display:block;color:#7a6a55;font-size:.85rem;line-height:1.35;margin-top:4px}
+.result .tl td,.result .tl th{padding:6px 8px;vertical-align:top}
+.result .tl td.d{white-space:nowrap;font-weight:600}
+.result .tl tr.key td{background:#f8e9df}
+.result .tl .day{display:block;font-weight:400;color:#7a6a55;font-size:.85rem}
+.result .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.result .acts button{font:inherit;font-size:.9rem;padding:7px 12px;border:1px solid var(--terracotta-dk);background:#fff;color:var(--terracotta-dk);border-radius:6px;cursor:pointer}
+.result .acts button:hover{background:#f8e9df}
+.result .status{font-weight:600}
+.table-scroll{overflow-x:auto}
+.gc td,.gc th{padding:5px 8px}
+.gc-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media (max-width:600px){.result .tl td,.result .tl th{font-size:.88rem;padding:5px 5px} .result .tl td.d{white-space:normal} .calc .row3{grid-template-columns:1fr 1fr} .gc-cols{grid-template-columns:1fr} .result .big{font-size:1.45rem}}
+@media print{header.site,nav,footer.site,#signup-slot,.no-print,.crumbs,.dek,main > :not(#out1){display:none !important} #out1 .acts{display:none} body{background:#fff}}
+
+.result .tl tr.after td{background:#f3f6ef}
+.more-calcs{display:flex;flex-wrap:wrap;gap:8px 14px;margin:6px 0 0}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-inner">
+    <img src="/images/farmer-avatar.png" alt="" class="brand-avatar">
+    <div class="brand-text">
+      <a class="brand" href="/">Homestead Guides</a>
+      <div class="tagline">Free, research-backed how-tos for real backyard homesteaders</div>
+    </div>
+  </div>
+</header>
+<nav class="topnav" aria-label="Topics"><div class="wrap topnav-inner"><a href="/topics/chickens-and-poultry.html">Chickens</a><a href="/topics/goats-sheep-pigs-and-cows.html">Livestock</a><a href="/topics/beekeeping.html">Bees</a><a href="/topics/vegetable-gardening-and-orchard.html">Garden</a><a href="/topics/food-preservation-and-kitchen.html">Preserving</a><a href="/topics/building-and-off-grid.html">Building</a><a href="/tools/" class="on tools">Free Tools</a><a href="/printables.html" class="tools">Printables</a></div></nav>
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/tools/">Free Tools</a> <span class="sep">&rsaquo;</span> <span>Pig Due Date Calculator</span></nav>
+  <h1>Pig Due Date Calculator (Farrowing Date &amp; Countdown)</h1>
+  <p class="dek">Enter the day your sow or gilt was bred, by the boar or by AI, and get her farrowing date, the normal range around it, and a dated countdown: when to watch for a return to heat, parasite treatment dates, when to clean the farrowing pen, the day to wash her and move her in, the signs that piglets are hours away, and the piglets' first jobs. Two more calculators work out a group's farrowing dates from the boar dates, and when to breed for litters on a date you choose. Figures from Missouri, Purdue (Pork Industry Handbook), Penn State, West Virginia and New Mexico State Extension.</p>
+
+  <form class="calc" id="one" onsubmit="return false">
+    <h2 class="calc-h">1. When is she due?</h2>
+    <div class="row">
+      <label>Date she was bred<input id="bd" type="date" required><span class="hint">The day the boar covered her or she was inseminated (or the middle of her heat if that is all you saw).</span></label>
+    </div>
+    <details><summary>Use your own gestation length (optional)</summary>
+      <div class="row3" style="margin-top:10px">
+        <label>Gestation (days)<input id="gd" type="number" min="105" max="125" step="1" placeholder="e.g. 115"><span class="hint">Leave blank to use 114 days. Handy if your own records show your herd or breed run early or late.</span></label>
+      </div>
+    </details>
+  </form>
+  <div id="out1" aria-live="polite"><noscript><p>Turn on JavaScript to use the calculator. The chart below gives due dates for the 1st and 15th of every month.</p></noscript></div>
+
+  <form class="calc" id="grp" onsubmit="return false">
+    <h2 class="calc-h">2. Boar in with a group? Find the whole farrowing season</h2>
+    <div class="row">
+      <label>Boar went in<input id="gin" type="date"></label>
+      <label>Boar came out<input id="gout" type="date"></label>
+    </div>
+  </form>
+  <div id="out2" aria-live="polite"></div>
+
+  <form class="calc" id="back" onsubmit="return false">
+    <h2 class="calc-h">3. Plan backwards: when should the boar go in?</h2>
+    <div class="row">
+      <label>When do you want the first piglets?<input id="tgt" type="date"><span class="hint">Pick a date you will be home to watch her, and plan the farrowing pen around it.</span></label>
+    </div>
+  </form>
+  <div id="out3" aria-live="polite"></div>
+
+  <h2>How the dates are worked out</h2>
+  <p>Every date counts forward from breeding. Sows carry their litters for an average of <strong>114 days</strong> (University of Missouri Extension; New Mexico State University; the MSD Veterinary Manual), the old "3 months, 3 weeks and 3 days". Purdue's Pork Industry Handbook gives a normal range of 111 to 115 days, and Penn State says most sows farrow between day 110 and 117, so plan to have her in the farrowing pen by day 110.</p>
+  <div class="callout"><strong>A worked example.</strong> A sow bred on <strong>September 1</strong> is due about 114 days later, on <strong>December 24</strong>, and could farrow any time from December 21 (day 111) to December 25 (day 115). Watch for a return to heat around September 22. Wash her and move her into the farrowing pen on December 20 (day 110).</div>
+  <p>The countdown items are general guidance from extension and veterinary sources, not a vet's plan for your animals. Vaccines, medicines and anything that goes wrong at the birth are your vet's call. A due date is an average: piglets often come a few days early or late, so start watching early, not on the due date.</p>
+
+  <h2>Reference: pig pregnancy at a glance</h2>
+  <div class="table-scroll"><table><tr><td><strong>Average gestation</strong></td><td>114 days, about 3 months 3 weeks 3 days (Missouri; New Mexico State; MSD Veterinary Manual)</td></tr><tr><td><strong>Normal range</strong></td><td>111 to 115 days (Purdue); most sows farrow on day 110 to 117 (Penn State)</td></tr><tr><td><strong>Heat (estrous) cycle</strong></td><td>about 21 days, range 16 to 25 (West Virginia University)</td></tr><tr><td><strong>How long heat lasts</strong></td><td>gilts about 38 hours, sows about 53 hours (West Virginia University)</td></tr><tr><td><strong>First breeding</strong></td><td>gilts usually start cycling around 200 days old (West Virginia University)</td></tr><tr><td><strong>Piglet interval</strong></td><td>about 15 minutes on average (Purdue); 15 to 30 minutes (Penn State)</td></tr></table></div>
+  <p class="more-calcs"><strong>Other animals:</strong> <a href="/tools/goat-sheep-due-date-calculator.html">Goat &amp; sheep due date calculator</a> <a href="/tools/cow-due-date-calculator.html">Cow due date calculator</a> <a href="/tools/rabbit-due-date-calculator.html">Rabbit due date calculator</a></p>
+
+  <h2>Gestation chart: bred on this date, due on that date</h2>
+  <p>Due dates at 114 days for breedings on the 1st and 15th of each month, for a pregnancy that does not run through February 29 (in a leap year, a due date after February 28 is one day earlier). Use calculator 1 above for any other day.</p>
+  <div class="gc-cols"><div class="table-scroll"><table class="gc"><tr><th>Bred</th><th>Due</th></tr><tr><td>Jan 1</td><td>Apr 25</td></tr><tr><td>Jan 15</td><td>May 9</td></tr><tr><td>Feb 1</td><td>May 26</td></tr><tr><td>Feb 15</td><td>Jun 9</td></tr><tr><td>Mar 1</td><td>Jun 23</td></tr><tr><td>Mar 15</td><td>Jul 7</td></tr><tr><td>Apr 1</td><td>Jul 24</td></tr><tr><td>Apr 15</td><td>Aug 7</td></tr><tr><td>May 1</td><td>Aug 23</td></tr><tr><td>May 15</td><td>Sep 6</td></tr><tr><td>Jun 1</td><td>Sep 23</td></tr><tr><td>Jun 15</td><td>Oct 7</td></tr></table></div><div class="table-scroll"><table class="gc"><tr><th>Bred</th><th>Due</th></tr><tr><td>Jul 1</td><td>Oct 23</td></tr><tr><td>Jul 15</td><td>Nov 6</td></tr><tr><td>Aug 1</td><td>Nov 23</td></tr><tr><td>Aug 15</td><td>Dec 7</td></tr><tr><td>Sep 1</td><td>Dec 24</td></tr><tr><td>Sep 15</td><td>Jan 7</td></tr><tr><td>Oct 1</td><td>Jan 23</td></tr><tr><td>Oct 15</td><td>Feb 6</td></tr><tr><td>Nov 1</td><td>Feb 23</td></tr><tr><td>Nov 15</td><td>Mar 9</td></tr><tr><td>Dec 1</td><td>Mar 25</td></tr><tr><td>Dec 15</td><td>Apr 8</td></tr></table></div></div>
+
+  <div class="cta-box">
+    <h3>Keep farrowing dates and litters on paper</h3>
+    <p>The <a href="https://www.etsy.com/listing/4579999854" target="_blank" rel="noopener">Pig &amp; Hog Record Book</a> keeps breeding, farrowing, growth and health records in one binder, and the <a href="https://www.etsy.com/listing/4629168042" target="_blank" rel="noopener">Raising Pigs for Meat Guide</a> covers pastured pigs with plans for a mobile shelter. Keep more than pigs? Our <a href="https://www.etsy.com/listing/4633933425" target="_blank" rel="noopener">Livestock Gestation Chart &amp; Breeding Calendar</a> puts days to birth for pigs, cattle, goats, sheep, rabbits and horses on one 5-page printable, with due date and breed-by tables and a breeding log. Or browse every <a href="https://www.etsy.com/shop/TheHomesteadSOPs?section_id=61627060" target="_blank" rel="noopener">livestock printable</a>.</p>
+    <a class="btn" href="https://www.etsy.com/listing/4633933425" target="_blank" rel="noopener">See the Livestock Gestation Chart &rarr;</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>How long are pigs pregnant?</h3>
+  <p>About 114 days, the classic &quot;3 months, 3 weeks and 3 days&quot; (University of Missouri Extension). Purdue&#x27;s Pork Industry Handbook gives a normal range of 111 to 115 days. A sow bred on September 1 is due around December 24.</p>
+  <h3>When should I move my sow into the farrowing pen?</h3>
+  <p>Purdue&#x27;s sow care guide washes the sow and moves her into the farrowing pen or crate at 110 days after breeding, and no later. Penn State moves sows up to 10 days before the due date. Wash her teats and belly with mild soap and warm water first.</p>
+  <h3>How do I know my sow is about to farrow?</h3>
+  <p>Purdue says milk at the teats usually means farrowing within 24 hours. She becomes restless, chews, urinates often and builds a nest. Penn State notes many signs show up only a couple of hours to minutes before the first piglet.</p>
+  <h3>How long should a sow take between piglets?</h3>
+  <p>About 15 minutes on average (Purdue), or every 15 to 30 minutes (Penn State). Farrowing can take from 30 minutes to more than 5 hours. Purdue treats 30 minutes with no piglet after the last one as the point where she needs help; call your vet.</p>
+  <p>Read the full guides: <a href="/articles/raising-pigs-for-meat-beginners-guide.html">Raising Pigs for Meat</a>, <a href="/articles/raising-pigs-on-pasture-beginners-guide.html">Raising Pigs on Pasture</a>, <a href="/articles/buying-a-side-of-beef-or-half-a-hog-beginners-guide.html">Buying a Side of Beef or Half a Hog</a> and <a href="/articles/choosing-livestock-fencing-beginners-guide.html">Choosing Livestock Fencing</a>.</p>
+  <ul class="sources"><li><strong>Sources:</strong></li><li><a href="https://extension.missouri.edu/publications/g2500" target="_blank" rel="noopener">University of Missouri Extension G2500, Care of Pigs From Farrowing to Weaning (J. C. Rea)</a></li><li><a href="https://swine.extension.org/care-of-the-sow-during-farrowing-and-lactation" target="_blank" rel="noopener">Pork Industry Handbook PIH-46, Care of the Sow During Farrowing and Lactation (D. C. England, H. W. Jones, S. Pollmann)</a></li><li><a href="https://extension.psu.edu/raising-pigs-1-farrowing" target="_blank" rel="noopener">Penn State Extension, Raising Pigs 1: Farrowing (E. Hines)</a></li><li><a href="https://extension.wvu.edu/agriculture/livestock/swine-ai-guidelines-for-beginners" target="_blank" rel="noopener">West Virginia University Extension, Swine AI Guidelines for Beginners (T. Harris, J. Streets)</a></li><li><a href="https://pubs.nmsu.edu/_b/B130/" target="_blank" rel="noopener">New Mexico State University Guide B-130, The Julian Date Calendar: A Helpful Tool for Livestock Management Decisions (J. L. Turner, C. Painter, rev. 2026)</a></li><li><a href="https://www.msdvetmanual.com/multimedia/table/approximate-gestation-periods" target="_blank" rel="noopener">MSD Veterinary Manual, table: Approximate Gestation Periods</a></li></ul>
+</main>
+<div id="signup-slot" class="wrap"></div>
+<footer class="site">
+  <div class="wrap">
+    <p class="foot-links"><a href="/">All guides</a> &middot; <a href="/tools/">Free tools</a> &middot; <a href="/free/">Free printables</a> &middot; <a href="/printables.html">All printables</a> &middot; <a href="https://www.etsy.com/shop/TheHomesteadSOPs" target="_blank" rel="noopener">Etsy shop</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    <p>Homestead Guides is an independent resource. Reference data is drawn from university Cooperative Extension and other public sources, linked on each page. Always confirm details for your own climate and animals with your local extension office.</p>
+  </div>
+</footer>
+<script>
+const S = {"k": "pig", "she": "sow", "male": "boar", "young": "piglet", "youngs": "piglets", "birth": "farrowing", "Birth": "Farrowing", "g": 114, "lo": 111, "hi": 115, "gmin": 105, "gmax": 125, "cyc": 21, "watch": null, "grp": "boar", "back_out": 42, "sample": [2026, 9, 1], "rows": [{"a": "b", "o": [0], "day": "Day 0", "t": "<strong>Bred.<\/strong> Write down the date and the boar. For AI, West Virginia University suggests inseminating gilts 12 hours after heat is first seen and sows 24 hours after, then again 12 hours later.", "ev": null, "c": ""}, {"a": "b", "o": [21], "day": "Day 21 (16 to 25)", "t": "<strong>Watch for a return to heat.<\/strong> Pigs cycle about every 21 days, and cycles can run 16 to 25 days (West Virginia University), so heat-check her on her next cycle dates. Signs: a red, swollen vulva, ears pinned, restless, off her feed, and she stands still and locks when pressed on the back. If she comes back into heat, she did not settle: re-breed her and start the count again.", "ev": "Check for return to heat", "c": ""}, {"a": "d", "o": [-21], "day": "3 weeks before", "t": "<strong>Parasite treatment, vaccine check.<\/strong> Purdue's sow care guide treats sows for internal and external parasites three weeks before farrowing and repeats it one week before. Ask your vet which vaccines your sows need before farrowing; the guide names erysipelas, leptospirosis and TGE as examples.", "ev": "Sow: parasite treatment", "c": ""}, {"a": "b", "o": [103], "day": "Day 103", "t": "<strong>Clean the farrowing pen.<\/strong> Purdue suggests cleaning the farrowing pen or crate and, where practical, leaving it empty for 5 to 7 days before the sow moves in. Plan a warm corner for the piglets: they need about 90 to 95 &deg;F for the first few days, while the sow is comfortable at 55 to 75 &deg;F (Purdue).", "ev": "Clean farrowing pen", "c": ""}, {"a": "d", "o": [-7], "day": "1 week before", "t": "<strong>Repeat the parasite treatment<\/strong> (Purdue).", "ev": "Sow: repeat parasite treatment", "c": ""}, {"a": "b", "o": [110], "day": "Day 110", "t": "<strong>Wash her and move her in.<\/strong> Purdue: at 110 days after breeding, wash the sow, especially her teats and belly, with mild soap and warm water, and move her to the farrowing pen or crate. Penn State moves sows up to 10 days before the due date. From now Purdue suggests a laxative ration, such as wheat bran or oats as 25% of the grain.", "ev": "Wash sow, move to farrowing pen", "c": ""}, {"a": "b", "o": [111], "day": "Day 111", "t": "<strong>Start of the normal range: watch her.<\/strong> Purdue gives a normal gestation of 111 to 115 days. Milk at the teats usually means farrowing within 24 hours (Purdue). She gets restless, chews, urinates often and builds a nest; Penn State notes many signs show up only a couple of hours to minutes before.", "ev": "Start farrowing watch", "c": "key"}, {"a": "b", "o": [114], "day": "Day 114", "t": "<strong>Due date.<\/strong> The average gestation is 114 days (Missouri). Piglets come about every 15 minutes on average (Purdue; Penn State says every 15 to 30), and farrowing can take from 30 minutes to more than 5 hours. Purdue treats 30 minutes with no piglet after the last one as the point where she needs help: call your vet.", "ev": "DUE DATE", "c": "key"}, {"a": "b", "o": [115], "day": "Day 115", "t": "<strong>End of the normal range.<\/strong> Penn State says most sows farrow between day 110 and 117. If she goes past that, double-check the breeding date and talk to your vet.", "ev": null, "c": ""}, {"a": "d", "o": [2, 3], "day": "2 to 3 days after", "t": "<strong>Piglets: colostrum, then iron.<\/strong> Make sure every piglet nurses and gets colostrum (Purdue). Piglets need iron in their first few days: Missouri gives 150 to 200 mg of iron dextran, usually in the first 2 to 3 days, in the neck rather than the ham. Ask your vet if you have not done it before.", "ev": "Piglets: iron", "c": "after"}]};
+const $ = id => document.getElementById(id);
+const DAY = 864e5;
+function parse(v) { if (!v) return null; const p = v.split('-').map(Number); if (p.length !== 3 || !p[0]) return null; return new Date(Date.UTC(p[0], p[1] - 1, p[2])); }
+function add(d, n) { return new Date(d.getTime() + n * DAY); }
+function iso(d) { return d.toISOString().slice(0, 10); }
+function fmt(d, y) { return d.toLocaleDateString('en-US', {timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric', year: y === false ? undefined : 'numeric'}); }
+function today() { const t = new Date(); return new Date(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())); }
+function rng(a, b) { return a.getTime() === b.getTime() ? fmt(a) : fmt(a) + ' to ' + fmt(b); }
+function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+let EVENTS = [];
+function gestation() { const g = parseInt($('gd').value, 10); return (g >= S.gmin && g <= S.gmax) ? g : null; }
+function timeline(b, G) {
+  const due = add(b, G), shift = G - S.g;
+  const rows = S.rows.map(r => {
+    // rows anchored on breeding keep their day; rows anchored on the due date move with it.
+    // When a custom gestation is used, breeding-anchored rows at or after the start of the range move with the due date too.
+    let base = r.a === 'd' ? due : b, o = r.o;
+    if (r.a === 'b' && shift && S.lo !== null && o[0] >= S.lo) { base = add(b, shift); }
+    const d = o.map(n => add(base, n));
+    let day = r.day;
+    if (r.a === 'b' && shift && S.lo !== null && o[0] >= S.lo) day = 'Day ' + (o[0] + shift);
+    if (r.a === 'd' && r.o[0] === 0 && r.c === 'key') day = 'Day ' + G;
+    return {d, day, t: r.t, ev: r.ev, c: r.c};
+  });
+  rows.sort((x, y) => x.d[0] - y.d[0] || (x.c === 'after') - (y.c === 'after'));
+  return {rows, due};
+}
+function calc1() {
+  const b = parse($('bd').value), custom = gestation();
+  if (!b) { $('out1').innerHTML = '<div class="result"><p>Pick the date she was bred.</p></div>'; return; }
+  const G = custom || S.g, T = timeline(b, G), due = T.due, now = today();
+  const lo = S.lo === null ? null : S.lo + (G - S.g), hi = S.hi === null ? null : S.hi + (G - S.g);
+  let h = '<div class="result"><p class="big">Due ' + fmt(due) + '</p>';
+  if (lo !== null) h += '<p>Normal range: ' + fmt(add(b, lo)) + ' to ' + fmt(add(b, hi)) + ' (day ' + lo + ' to ' + hi + (custom ? ', shifted to your own gestation length' : '') + ').</p>';
+  else h += '<p>Start ' + S.birth + ' checks from ' + fmt(add(due, -S.watch)) + ', two weeks before the due date: cows often calve a few days early or late.</p>';
+  const dp = Math.round((now - b) / DAY), end = hi !== null ? hi : G + 14;
+  let st = '';
+  if (dp < 0) st = 'That breeding date is in the future: these are the dates if she is bred then.';
+  else if (dp <= end) {
+    const left = Math.max(0, Math.round((G - dp) / 7));
+    st = 'Today she is on day ' + dp + ' of about ' + G;
+    if (dp < (lo !== null ? lo : G - S.watch)) st += G - dp > 13 ? ', with about ' + left + ' week' + (left === 1 ? '' : 's') + ' to go.' : ', with ' + (G - dp) + ' day' + (G - dp === 1 ? '' : 's') + ' to go.';
+    else st += ': close to her date, so watch her closely.';
+  } else st = 'That date is ' + dp + ' days ago, well past the due date.';
+  h += '<p class="status">' + st + '</p>';
+  h += '<div class="table-scroll"><table class="tl"><tr><th>When</th><th>What to do</th></tr>';
+  T.rows.forEach(r => { h += '<tr' + (r.c ? ' class="' + r.c + '"' : '') + '><td class="d">' + rng(r.d[0], r.d[r.d.length - 1]) + '<span class="day">' + r.day + '</span></td><td>' + r.t + '</td></tr>'; });
+  h += '</table></div>';
+  h += '<div class="acts"><button type="button" onclick="window.print()">Print this countdown</button><button type="button" onclick="ics()">Add dates to my calendar (.ics)</button><button type="button" onclick="share(this)">Copy a link to these dates</button></div>';
+  h += '<small>General guidance from the sources named below, not veterinary advice. Due dates are averages.</small></div>';
+  $('out1').innerHTML = h;
+  EVENTS = T.rows.filter(r => r.ev).map(r => ({d: r.d[0], t: r.ev}));
+  try { const u = new URL(location.href); u.searchParams.set('bred', iso(b)); if (custom) u.searchParams.set('g', G); else u.searchParams.delete('g'); history.replaceState(null, '', u); } catch (e) {}
+}
+function ics() {
+  const st = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+  const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Homestead Guides//Due Date Calculator//EN'];
+  EVENTS.forEach((e, i) => { const d = iso(e.d).replace(/-/g, ''), n = iso(add(e.d, 1)).replace(/-/g, '');
+    L.push('BEGIN:VEVENT', 'UID:' + d + '-' + i + '-' + Math.random().toString(36).slice(2) + '@thehomesteadsops.com', 'DTSTAMP:' + st, 'DTSTART;VALUE=DATE:' + d, 'DTEND;VALUE=DATE:' + n, 'SUMMARY:' + cap(S.she) + ': ' + e.t, 'END:VEVENT'); });
+  L.push('END:VCALENDAR');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([L.join('\r\n')], {type: 'text/calendar'})); a.download = S.k + '-due-date-countdown.ics'; document.body.appendChild(a); a.click(); a.remove();
+}
+function share(btn) {
+  const t = location.href;
+  const done = () => { btn.textContent = 'Link copied'; setTimeout(() => btn.textContent = 'Copy a link to these dates', 2000); };
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, () => prompt('Copy this link:', t)); else prompt('Copy this link:', t);
+}
+function calc2() {
+  if (S.grp === 'rabbit') {
+    const k = parse($('kd').value), bb = parseInt($('bb').value, 10);
+    if (!k) { $('out2').innerHTML = '<div class="result"><p>Enter the date she kindled.</p></div>'; return; }
+    const br = add(k, bb), nd = add(br, S.g);
+    let h = '<div class="result"><p class="big">Breed her back on ' + fmt(br) + '</p>';
+    h += '<p>Her next litter is then due about <strong>' + fmt(nd) + '</strong> (normal range ' + fmt(add(br, S.lo), false) + ' to ' + fmt(add(br, S.hi)) + '), with the nest box in by <strong>' + fmt(add(br, S.lo), false) + '</strong>.</p>';
+    h += '<p>This litter: eyes open around ' + fmt(add(k, 10), false) + ', solid food by ' + fmt(add(k, 21), false) + ', and weaning between ' + fmt(add(k, 42), false) + ' and ' + fmt(add(k, 55)) + ' (Utah State). Kits should not leave the doe before ' + fmt(add(k, 28), false) + ' (4 weeks).</p>';
+    h += '<small>' + (bb < 35 ? 'A ' + bb + '-day breed-back is what commercial rabbitries use; Michigan State and Utah State recommend 35 days, and only for a doe in good condition.' : 'Michigan State and Utah State recommend a 35-day breed-back. Rebreed only a doe in good condition.') + '</small></div>';
+    $('out2').innerHTML = h; return;
+  }
+  const a = parse($('gin').value), b = parse($('gout').value), M = cap(S.male);
+  if (!a || !b) { $('out2').innerHTML = '<div class="result"><p>Enter the dates the ' + S.male + ' went in and came out.</p></div>'; return; }
+  if (b < a) { $('out2').innerHTML = '<div class="result"><p>The "came out" date is before the "went in" date.</p></div>'; return; }
+  const days = Math.round((b - a) / DAY), cyc = days / S.cyc;
+  let h = '<div class="result"><p class="big">' + S.Birth + ' season: ' + fmt(add(a, S.g), false) + ' to ' + fmt(add(b, S.g)) + '</p>';
+  h += '<p>Those are the due dates for a ' + S.she + ' bred on the first day and one bred on the last day. ';
+  if (S.lo !== null) h += 'Allowing for the normal range, ' + S.youngs + ' could arrive from <strong>' + fmt(add(a, S.lo)) + '</strong> to <strong>' + fmt(add(b, S.hi)) + '</strong>.';
+  else h += 'Start ' + S.birth + ' checks from <strong>' + fmt(add(a, S.g - S.watch)) + '</strong>, two weeks before the first due date, and keep going until the last ' + S.she + ' is done.';
+  h += '</p><p>The ' + S.male + ' was in for ' + days + ' day' + (days === 1 ? '' : 's') + ', about ' + (Math.round(cyc * 10) / 10) + ' heat cycle' + (Math.abs(cyc - 1) < 0.05 ? '' : 's') + ' of ' + S.cyc + ' days. ' + (cyc < 1 ? 'That is less than one full cycle, so some females may not have come into heat while he was there.' : cyc < 2 ? 'Every female had at least one chance to be bred; two full cycles (' + 2 * S.cyc + ' days) gives a second chance to those that did not settle.' : 'Every female had at least two chances to be bred.') + '</p>';
+  h += '<small>If most settled on their first heat, most ' + S.youngs + ' will come in the first ' + S.cyc + ' days or so of the season.</small></div>';
+  $('out2').innerHTML = h;
+}
+function calc3() {
+  const t = parse($('tgt').value);
+  if (!t) { $('out3').innerHTML = '<div class="result"><p>Pick the date you want the first ' + S.youngs + '.</p></div>'; return; }
+  const inn = add(t, -S.g);
+  let h;
+  if (S.grp === 'rabbit') {
+    h = '<div class="result"><p class="big">Breed her on ' + fmt(inn) + '</p><p>Kits are then due about ' + fmt(t) + ' (range ' + fmt(add(inn, S.lo), false) + ' to ' + fmt(add(inn, S.hi)) + '). Feel for kits around ' + fmt(add(inn, 14), false) + ' and put the nest box in by ' + fmt(add(inn, S.lo)) + '.</p><small>If she refuses the buck, Michigan State suggests trying again in 2 to 4 days; that moves every date along by the same number of days.</small></div>';
+  } else {
+    const out2 = add(inn, S.back_out);
+    h = '<div class="result"><p class="big">Put the ' + S.male + ' in on ' + fmt(inn) + '</p>';
+    h += '<p>Females bred on their first heat with him are due from about ' + fmt(t) + '. Take him out around <strong>' + fmt(out2) + '</strong> (two heat cycles, ' + S.back_out + ' days) and the last ' + S.youngs + ' are due about <strong>' + fmt(add(out2, S.g)) + '</strong>.</p>';
+    h += '<small>' + (S.k === 'cow' ? 'Heifers: Mississippi State notes a heifer must reach puberty by 14 to 15 months old and conceive to calve at 2 years.' : 'Gilts usually start cycling around 200 days old (West Virginia University); for AI, inseminate gilts 12 hours and sows 24 hours after heat is first seen, then again 12 hours later.') + '</small></div>';
+  }
+  $('out3').innerHTML = h;
+}
+(function init() {
+  const now = today(), sm = S.sample[1] - 1, sd = S.sample[2];
+  let y = now.getUTCFullYear(); if (Date.UTC(y, sm, sd) > now.getTime()) y -= 1;
+  const ex = S.k === 'rabbit' ? add(now, -7) : new Date(Date.UTC(y, sm, sd));
+  let q = null; try { q = new URL(location.href).searchParams; } catch (e) {}
+  $('bd').value = (q && parse(q.get('bred'))) ? q.get('bred') : iso(ex);
+  if (q && q.get('g')) $('gd').value = q.get('g');
+  ['bd', 'gd'].forEach(id => $(id).addEventListener('input', calc1));
+  if (S.grp === 'rabbit') { $('kd').value = iso(add(ex, S.g)); ['kd', 'bb'].forEach(id => $(id).addEventListener('input', calc2)); }
+  else { $('gin').value = iso(ex); $('gout').value = iso(add(ex, S.back_out)); ['gin', 'gout'].forEach(id => $(id).addEventListener('input', calc2)); }
+  $('tgt').value = iso(add(ex, S.g));
+  $('tgt').addEventListener('input', calc3);
+  calc1(); calc2(); calc3();
+})();
+
+</script>
+<script src="/signup.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "75e7aeb0c8584f6683b40a43ce9f6621"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
