@@ -32,8 +32,9 @@
     formAction: "",
     signupUrl: "",
     emailField: "email",
-    heading: "Get the free Homestead Starter Pack",
-    text: "Five printable pages: a daily chore checklist, weekly planner, seasonal task prompts, and a shut-offs and emergency contacts card. Free when you join our email list."
+    heading: "Get our free homestead printables",
+    text: "The Homestead Starter Pack, a first hard freeze checklist, monthly homestead to-do checklists and printable gift cards. Free when you join our email list: you go straight to the download page.",
+    successUrl: "/thanks.html"
   };
   var useML = CONFIG.mlAccount && CONFIG.mlForm;
   if (!useML && !CONFIG.formAction && !CONFIG.signupUrl) return;
@@ -48,15 +49,17 @@
     window.ml("account", CONFIG.mlAccount);
   }
 
-  function build() {
+  function build(compact) {
     var box = document.createElement("div");
     box.className = "signup-box";
-    var h = document.createElement("h3");
-    h.textContent = CONFIG.heading;
-    var p = document.createElement("p");
-    p.textContent = CONFIG.text;
-    box.appendChild(h);
-    box.appendChild(p);
+    if (!compact) {
+      var h = document.createElement("h3");
+      h.textContent = CONFIG.heading;
+      var p = document.createElement("p");
+      p.textContent = CONFIG.text;
+      box.appendChild(h);
+      box.appendChild(p);
+    }
     if (useML) {
       var d = document.createElement("div");
       d.className = "ml-embedded";
@@ -93,12 +96,28 @@
     return box;
   }
 
+  /* After a successful MailerLite signup, send the new subscriber to the
+     free printables library (thanks.html), whatever the form's own settings. */
+  function watchSuccess() {
+    var t0 = Date.now();
+    var iv = setInterval(function () {
+      var done = [].some.call(document.querySelectorAll(".signup-box .ml-form-successBody, .signup-box .row-success"), function (e) {
+        return e.offsetHeight > 0;
+      });
+      if (done) {
+        clearInterval(iv);
+        setTimeout(function () { window.location.href = CONFIG.successUrl; }, 1500);
+      } else if (Date.now() - t0 > 3600000) clearInterval(iv);
+    }, 700);
+  }
+
   function mount() {
-    var slot = document.getElementById("signup-slot");
-    if (slot) slot.appendChild(build());
     var inline = document.getElementById("signup-inline");
-    if (inline) inline.appendChild(build());
-    if (useML && (slot || inline)) loadML();
+    /* one form per page: a page with an inline (gated download) form skips the footer box */
+    var slot = inline ? null : document.getElementById("signup-slot");
+    if (slot) slot.appendChild(build(false));
+    if (inline) inline.appendChild(build(inline.getAttribute("data-compact") === "1"));
+    if (useML && (slot || inline)) { loadML(); if (CONFIG.successUrl) watchSuccess(); }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount);
   else mount();
