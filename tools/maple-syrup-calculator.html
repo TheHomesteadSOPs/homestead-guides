@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple Syrup Calculator: Taps, Sap to Syrup &amp; Boil Time</title>
+<meta name="description" content="Free maple syrup calculator: taps per tree from trunk size, sap and syrup for the season (Rule of 86), boiling time for your pan and when syrup is done.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Homestead Guides" href="/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homestead Guides">
+<meta property="og:title" content="Maple Syrup Calculator: Taps, Sap to Syrup &amp; Boil Time">
+<meta property="og:description" content="Free maple syrup calculator: taps per tree from trunk size, sap and syrup for the season (Rule of 86), boiling time for your pan and when syrup is done.">
+<meta property="og:url" content="https://thehomesteadsops.com/tools/maple-syrup-calculator.html">
+<meta property="og:image" content="https://thehomesteadsops.com/images/articles/maple-syrup-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thehomesteadsops.com/images/heroes/tapping-maple-trees-for-syrup-beginners-guide.jpg">
+<link rel="canonical" href="https://thehomesteadsops.com/tools/maple-syrup-calculator.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thehomesteadsops.com/"}, {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://thehomesteadsops.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Maple Syrup Calculator", "item": "https://thehomesteadsops.com/tools/maple-syrup-calculator.html"}]}, {"@type": "WebApplication", "name": "Maple Syrup Calculator", "url": "https://thehomesteadsops.com/tools/maple-syrup-calculator.html", "description": "Free maple syrup calculator: taps per tree from trunk size, sap and syrup for the season (Rule of 86), boiling time for your pan and when syrup is done.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much syrup does one tap make?", "acceptedAnswer": {"@type": "Answer", "text": "About a quarter gallon (one quart) in a season, according to University of Maine Extension. A taphole usually gives 5 to 15 gallons of sap a season (Maine), 8 to 10 (UNH) or 10 to 12 (Minnesota), and at 2% sugar it takes about 43 gallons of sap to make a gallon of syrup."}}, {"@type": "Question", "name": "How many taps can a maple tree take?", "acceptedAnswer": {"@type": "Answer", "text": "Maine, Cornell, Wisconsin and Utah State Extension use no taps under 10 inches across, 1 tap at 10 to 17 inches, 2 at 18 to 24 and 3 on very healthy trees of 25 inches and up. UNH and Penn State are more conservative: nothing under 12 inches (UNH), 1 tap up to 18 inches and never more than 2. Measure the trunk at about 4.5 feet off the ground."}}, {"@type": "Question", "name": "What is the Rule of 86?", "acceptedAnswer": {"@type": "Answer", "text": "Divide 86 by the sugar percentage of your sap to get the gallons of sap needed for one gallon of syrup. Sap at 2% sugar needs 43 gallons; at 3%, about 29. UNH and Ohio State Extension both teach it."}}, {"@type": "Question", "name": "At what temperature is maple syrup done?", "acceptedAnswer": {"@type": "Answer", "text": "At about 7.1°F above the temperature at which water boils where you are, which is about 219°F at sea level (Maine, Cornell). UNH and Penn State use 7.5°F. Because elevation and the weather change the boiling point, Maine suggests measuring your raw sap when it first comes to a rolling boil and adding 7.1°F to that."}}, {"@type": "Question", "name": "How long does it take to boil sap into syrup?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how fast your pan evaporates. UNH estimates a 12 x 20 inch pan boils off about 1 gallon of water an hour, a 2 x 4 foot pan about 15 and a 2 x 8 foot evaporator about 35. Boiling off 43 gallons of sap for one gallon of syrup therefore takes about 42 hours on the small pan and under 3 hours on a 2 x 4 foot one."}}]}]}</script>
+<style>
+.calc h2.calc-h{margin-top:0;font-size:1.25rem}
+.calc .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 16px}
+.calc .row3 > *{min-width:0}
+.calc details{margin-top:12px}
+.calc summary{cursor:pointer;font-weight:600;color:var(--terracotta-dk)}
+.result small{display:block;color:#7a6a55;font-size:.85rem;line-height:1.35;margin-top:4px}
+.result .tl td,.result .tl th{padding:6px 8px;vertical-align:top}
+.result .tl td.d{white-space:nowrap;font-weight:600}
+.result .tl tr.key td{background:#f8e9df}
+.result .tl .day{display:block;font-weight:400;color:#7a6a55;font-size:.85rem}
+.result .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.result .acts button{font:inherit;font-size:.9rem;padding:7px 12px;border:1px solid var(--terracotta-dk);background:#fff;color:var(--terracotta-dk);border-radius:6px;cursor:pointer}
+.result .acts button:hover{background:#f8e9df}
+.result .status{font-weight:600}
+.table-scroll{overflow-x:auto}
+.gc td,.gc th{padding:5px 8px}
+.gc-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media (max-width:600px){.result .tl td,.result .tl th{font-size:.88rem;padding:5px 5px} .result .tl td.d{white-space:normal} .calc .row3{grid-template-columns:1fr 1fr} .gc-cols{grid-template-columns:1fr} .result .big{font-size:1.45rem}}
+@media print{header.site,nav,footer.site,#signup-slot,.crumbs,.cta-box,details{display:none !important} body{background:#fff}}
+
+.calc .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.calc .row2 > *{min-width:0}
+.calc textarea{width:100%;font:inherit;padding:8px;border:1px solid #cdbfa8;border-radius:6px;min-height:64px;box-sizing:border-box}
+.more-calcs{display:flex;flex-wrap:wrap;gap:8px 14px;margin:6px 0 0}
+@media (max-width:600px){.calc .row2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-inner">
+    <img src="/images/farmer-avatar.png" alt="" class="brand-avatar">
+    <div class="brand-text">
+      <a class="brand" href="/">Homestead Guides</a>
+      <div class="tagline">Free, research-backed how-tos for real backyard homesteaders</div>
+    </div>
+  </div>
+</header>
+<nav class="topnav" aria-label="Topics"><div class="wrap topnav-inner"><a href="/topics/chickens-and-poultry.html">Chickens</a><a href="/topics/goats-sheep-pigs-and-cows.html">Livestock</a><a href="/topics/beekeeping.html">Bees</a><a href="/topics/vegetable-gardening-and-orchard.html">Garden</a><a href="/topics/food-preservation-and-kitchen.html">Preserving</a><a href="/topics/building-and-off-grid.html">Building</a><a href="/tools/" class="on tools">Free Tools</a><a href="/printables.html" class="tools">Printables</a></div></nav>
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/tools/">Free Tools</a> <span class="sep">&rsaquo;</span> <span>Maple Syrup Calculator</span></nav>
+  <h1>Maple Syrup Calculator: Taps, Sap to Syrup &amp; Boil Time</h1>
+  <p class="dek">Planning to tap a few maples this winter? Enter your trees' trunk sizes and this calculator tells you how many taps each one can take, how much sap and syrup to expect for the season, how long a run of sap will take to boil down in your pan, how much firewood to stack, and the exact temperature at which your syrup is done. Figures from Maine, UNH, Penn State, Cornell, Minnesota, Wisconsin, Utah State and Washington State Extension.</p>
+
+  <form class="calc" id="f1" onsubmit="return false">
+    <h2 class="calc-h">1. How many taps can my trees take?</h2>
+    <label>Trunk size of each tree, separated by commas<textarea id="trees" inputmode="decimal">12, 15, 20, 22, 27</textarea><span class="hint">Measure at about 4&frac12; feet off the ground. A cloth tape around the trunk works: choose "around the trunk" and the calculator divides by 3.14.</span></label>
+    <div class="row3" style="margin-top:10px">
+      <label>Measured<select id="tk"><option value="dia">across the trunk (diameter)</option><option value="circ">around the trunk (circumference)</option></select></label>
+      <label>Units<select id="tu"><option value="in">inches</option><option value="cm">centimetres</option></select></label>
+      <label>Guideline<select id="rule"><option value="std">Up to 3 taps (Maine, Cornell)</option><option value="con">Up to 2 taps (UNH, Penn State)</option></select></label>
+    </div>
+    <details><summary>Already know how many taps? (optional)</summary>
+      <div class="row3" style="margin-top:10px"><label>Number of taps<input id="tapsman" type="number" min="1" step="1" placeholder="e.g. 6"><span class="hint">Overrides the trunk sizes above.</span></label></div>
+    </details>
+  </form>
+  <div id="out1" aria-live="polite"><noscript><p>Turn on JavaScript to use the calculator. The tables further down give every number it uses.</p></noscript></div>
+
+  <form class="calc" id="f2" onsubmit="return false">
+    <h2 class="calc-h">2. How much sap and syrup this season?</h2>
+    <div class="row2">
+      <label>Sap per tap for the season (gallons)<input id="spt" type="number" min="1" max="60" step="0.5" value="10"><span class="hint">Maine: 5 to 15 on average; UNH: 8 to 10; Minnesota: 10 to 12.</span></label>
+      <label>Sugar in your sap (%)<input id="sug" type="number" min="0.5" max="8" step="0.1" value="2"><span class="hint">About 2% is typical (UNH, Minnesota); red maple often 1.5 to 2% (Ohio State); boxelder and Norway maple lower (Utah State).</span></label>
+    </div>
+  </form>
+  <div id="out2" aria-live="polite"></div>
+
+  <form class="calc" id="f3" onsubmit="return false">
+    <h2 class="calc-h">3. How long will it take to boil?</h2>
+    <div class="row3">
+      <label>Sap to boil (gallons)<input id="runsap" type="number" min="1" step="1" value="9"><span class="hint">UNH: a good run gives about 1 gallon per tap.</span></label>
+      <label>Pan or evaporator<select id="pan"><option value="1">12 x 20 in (1 gal/h)</option><option value="3">19 x 36 in (3 gal/h)</option><option value="5" selected>2 ft x 33 in (5 gal/h)</option><option value="15">2 x 4 ft (15 gal/h)</option><option value="25">2 x 6 ft (25 gal/h)</option><option value="35">2 x 8 ft (35 gal/h)</option><option value="70">3 x 8 ft (70 gal/h)</option><option value="own">My own rate</option></select></label>
+      <label>Hours you can boil (optional)<input id="hours" type="number" min="1" step="0.5" placeholder="e.g. 6"></label>
+    </div>
+    <div class="row3" id="ownwrap" style="margin-top:10px"><label>Your pan's rate (gal of water an hour)<input id="ownrate" type="number" min="0.2" step="0.1" value="1.5"><span class="hint">Time one batch: gallons boiled off &divide; hours.</span></label></div>
+  </form>
+  <div id="out3" aria-live="polite"></div>
+
+  <form class="calc" id="f4" onsubmit="return false">
+    <h2 class="calc-h">4. At what temperature is my syrup done?</h2>
+    <div class="row3">
+      <label>I know<select id="fm"><option value="boil">my sap's boiling temperature (best)</option><option value="elev">only my elevation</option></select></label>
+      <label id="fl">Sap at a rolling boil<input id="fv" type="number" step="0.1" value="211.5"></label>
+      <label>Units<select id="fu"><option value="f">&deg;F</option><option value="c">&deg;C</option></select></label>
+    </div>
+  </form>
+  <div id="out4" aria-live="polite"></div>
+
+  <h2>How the numbers are worked out</h2>
+  <p><strong>Taps.</strong> Each trunk is sorted into the tapping guideline you pick. Maine, Cornell, Wisconsin and Utah State Extension allow 1 tap from 10 inches across, 2 from 18 inches and 3 from 25 inches (Maine: on very healthy trees only). UNH starts at 12 inches and, like Penn State, never puts more than 2 taps in one tree. For trees you want to keep tapping for decades, the conservative guideline is the safer pick.</p>
+  <p><strong>Sap and syrup.</strong> Season sap = taps &times; sap per tap. The Jones Rule of 86 (UNH, Ohio State) turns it into syrup: 86 &divide; sugar % = gallons of sap per gallon of syrup. Washington State Extension uses 88.2 instead of 86 for syrup at 66.9 Brix, which needs about 2.5% more sap; the calculator keeps the more familiar 86.</p>
+  <p><strong>Boiling.</strong> Hours = water to boil off &divide; your pan's evaporation rate, from UNH's evaporator table. That is the same method UNH uses to size an evaporator: sap per run &divide; hours you can boil. <strong>Finishing.</strong> Syrup is done 7.1&deg;F above the boiling point of water (Maine, Cornell, Michigan DNR; 7.5&deg;F at UNH and Penn State). From elevation alone, the calculator takes 212&deg;F and lowers it by just under 1&deg;F per 500 feet (USDA FSIS), which is only an estimate because the weather moves it too.</p>
+  <div class="callout"><strong>A worked example.</strong> Five maples measure 12, 15, 20, 22 and 27 inches across. Under the Maine and Cornell guideline that is 1 + 1 + 2 + 2 + 3 = <strong>9 taps</strong> (UNH and Penn State stop at two per tree: 8 taps). At 10 gallons of sap per tap that is <strong>90 gallons of sap</strong>, and at 2% sugar the Rule of 86 gives 86 &divide; 2 = 43 gallons of sap per gallon of syrup, so about <strong>2 gallons of syrup</strong> (2.09). A good run of about 1 gallon per tap brings in 9 gallons; on a 12 x 20 in pan (about 1 gallon an hour) that is close to <strong>9 hours</strong> of boiling, on a 2 ft x 33 in pan (about 5 an hour) under 2 hours.</div>
+
+  <h2>Rule of 86: sap needed for one gallon of syrup</h2>
+  <div class="table-scroll"><table><tr><th>Sap sugar</th><th>Sap per gallon of syrup</th><th>Sap per litre of syrup</th></tr><tr><td>1%</td><td>86 gal</td><td>86 L</td></tr><tr><td>1.5%</td><td>57 gal</td><td>57 L</td></tr><tr><td>2%</td><td>43 gal</td><td>43 L</td></tr><tr><td>2.5%</td><td>34 gal</td><td>34 L</td></tr><tr><td>3%</td><td>29 gal</td><td>29 L</td></tr><tr><td>3.5%</td><td>25 gal</td><td>25 L</td></tr></table></div>
+
+  <h2>Pan size and boiling speed</h2>
+  <p>UNH's estimates of how much water each pan size boils off in an hour, and roughly how long one gallon of syrup (42 gallons of water from 2% sap) takes. Washington State gives a similar 1 to 2 gallons an hour for a 12 x 20 inch pan and 10 to 15 for a 2 x 4 foot pan.</p>
+  <div class="table-scroll"><table><tr><th>Pan</th><th>Boils off per hour</th><th>One gallon of syrup</th></tr><tr><td>12 x 20 in</td><td>1 gal (4 L)</td><td>42.0 h</td></tr><tr><td>19 x 36 in</td><td>3 gal (11 L)</td><td>14.0 h</td></tr><tr><td>2 ft x 33 in</td><td>5 gal (19 L)</td><td>8.4 h</td></tr><tr><td>2 x 4 ft</td><td>15 gal (57 L)</td><td>2.8 h</td></tr><tr><td>2 x 6 ft</td><td>25 gal (95 L)</td><td>1.7 h</td></tr><tr><td>2 x 8 ft</td><td>35 gal (132 L)</td><td>1.2 h</td></tr><tr><td>3 x 8 ft</td><td>70 gal (265 L)</td><td>0.6 h</td></tr></table></div>
+  <p class="more-calcs"><strong>Other free tools:</strong> <a href="/tools/firewood-calculator.html">Firewood calculator</a> <a href="/tools/seed-starting-calculator.html">Seed starting calculator</a> <a href="/tools/">All tools</a></p>
+
+  <div class="cta-box">
+    <h3>Take the numbers out to the sugar bush</h3>
+    <p>Our <a href="https://www.etsy.com/listing/4622711633" target="_blank" rel="noopener">Maple Syrup Tapping Chart</a> is a 6-page printable for backyard sugarmakers: tree sizes and taps drawn to scale, where and how deep to drill, when the sap runs in four regions, the Rule of 86 from 1% to 3.5% sugar, a finishing temperature table, a sugaring log for your trees and sap runs, and 10 syrup gift labels. Boiling over a wood fire? The <a href="https://www.etsy.com/listing/4637321175" target="_blank" rel="noopener">Firewood Rack Plans</a> build a covered rack that keeps a face cord of wood dry, and the <a href="https://www.etsy.com/listing/4609263332" target="_blank" rel="noopener">Firewood BTU Chart</a> ranks firewoods by heat per cord.</p>
+    <a class="btn" href="https://www.etsy.com/listing/4622711633" target="_blank" rel="noopener">See the Maple Syrup Tapping Chart &rarr;</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>How much syrup does one tap make?</h3>
+  <p>About a quarter gallon (one quart) in a season, according to University of Maine Extension. A taphole usually gives 5 to 15 gallons of sap a season (Maine), 8 to 10 (UNH) or 10 to 12 (Minnesota), and at 2% sugar it takes about 43 gallons of sap to make a gallon of syrup.</p>
+  <h3>How many taps can a maple tree take?</h3>
+  <p>Maine, Cornell, Wisconsin and Utah State Extension use no taps under 10 inches across, 1 tap at 10 to 17 inches, 2 at 18 to 24 and 3 on very healthy trees of 25 inches and up. UNH and Penn State are more conservative: nothing under 12 inches (UNH), 1 tap up to 18 inches and never more than 2. Measure the trunk at about 4.5 feet off the ground.</p>
+  <h3>What is the Rule of 86?</h3>
+  <p>Divide 86 by the sugar percentage of your sap to get the gallons of sap needed for one gallon of syrup. Sap at 2% sugar needs 43 gallons; at 3%, about 29. UNH and Ohio State Extension both teach it.</p>
+  <h3>At what temperature is maple syrup done?</h3>
+  <p>At about 7.1°F above the temperature at which water boils where you are, which is about 219°F at sea level (Maine, Cornell). UNH and Penn State use 7.5°F. Because elevation and the weather change the boiling point, Maine suggests measuring your raw sap when it first comes to a rolling boil and adding 7.1°F to that.</p>
+  <h3>How long does it take to boil sap into syrup?</h3>
+  <p>It depends on how fast your pan evaporates. UNH estimates a 12 x 20 inch pan boils off about 1 gallon of water an hour, a 2 x 4 foot pan about 15 and a 2 x 8 foot evaporator about 35. Boiling off 43 gallons of sap for one gallon of syrup therefore takes about 42 hours on the small pan and under 3 hours on a 2 x 4 foot one.</p>
+  <p>Read the full guide: <a href="/articles/tapping-maple-trees-for-syrup-beginners-guide.html">Tapping Maple Trees for Syrup</a>. Sap spoils like milk: UNH says keep it below 40&deg;F and boil it soon, because above 50&deg;F it spoils fast.</p>
+  <ul class="sources"><li><strong>Sources:</strong></li><li><a href="https://extension.umaine.edu/publications/7036e/" target="_blank" rel="noopener">University of Maine Cooperative Extension Bulletin #7036, How to Tap Maple Trees and Make Maple Syrup (M. Blumenstock, K. Hopkins; updated J. Lilley, 2025)</a></li><li><a href="https://extension.unh.edu/resource/maple-sugaring-tips-beginners-and-backyard-maple-sugar-producers" target="_blank" rel="noopener">University of New Hampshire Extension, Maple Sugaring Tips for Beginners and Backyard Maple Sugar Producers (2018, updated 2023)</a></li><li><a href="https://extension.psu.edu/maple-syrup-production" target="_blank" rel="noopener">Penn State Extension, Maple Syrup Production (R. S. Hansen, S. L. Childs, L. F. Kime, J. K. Harper)</a></li><li><a href="https://warren.cce.cornell.edu/natural-resources/maple-syrup-production" target="_blank" rel="noopener">Cornell Cooperative Extension of Warren County, Maple Syrup Production</a></li><li><a href="https://extension.umn.edu/goods-your-woods/homemade-maple-syrup" target="_blank" rel="noopener">University of Minnesota Extension, Homemade maple syrup</a></li><li><a href="https://forestry.extension.wisc.edu/files/2017/09/CUCE-2.pdf" target="_blank" rel="noopener">University of Wisconsin-Extension, Maple syrup production for the beginner (CUCE-2)</a></li><li><a href="https://extension.usu.edu/forestry/publications/utah-forest-facts/043-maple-tapping-boxelder.php" target="_blank" rel="noopener">Utah State University Extension, Utah Forest Facts 043: Producing Maple Syrup From Boxelder and Norway Maple Trees</a></li><li><a href="https://ohioline.osu.edu/factsheet/f-36" target="_blank" rel="noopener">Ohio State University Extension F-36, Hobby Maple Syrup Production</a></li><li><a href="https://extension.wsu.edu/maplesyrup/commercial/processing/" target="_blank" rel="noopener">Washington State University Extension, Maple Syrup: Processing at Scale</a></li><li><a href="https://www.michigan.gov/dnr/0,4570,7-350-79119_104319_105740---,00.html" target="_blank" rel="noopener">Michigan Department of Natural Resources, Making maple syrup</a></li><li><a href="https://webarchive.library.unt.edu/web/20090305032630/http:/www.fsis.usda.gov/PDF/High_Altitude_Cooking_and_Food_Safety.pdf" target="_blank" rel="noopener">USDA Food Safety and Inspection Service, High Altitude Cooking and Food Safety (archived copy)</a></li></ul>
+</main>
+<div id="signup-slot" class="wrap"></div>
+<footer class="site">
+  <div class="wrap">
+    <p class="foot-links"><a href="/">All guides</a> &middot; <a href="/tools/">Free tools</a> &middot; <a href="/free/">Free printables</a> &middot; <a href="/printables.html">All printables</a> &middot; <a href="https://www.etsy.com/shop/TheHomesteadSOPs" target="_blank" rel="noopener">Etsy shop</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    <p>Homestead Guides is an independent resource. Reference data is drawn from university Cooperative Extension and other public sources, linked on each page. Always confirm details for your own climate and animals with your local extension office.</p>
+  </div>
+</footer>
+<script>
+const PANS = [["12 x 20 in", 1], ["19 x 36 in", 3], ["2 ft x 33 in", 5], ["2 x 4 ft", 15], ["2 x 6 ft", 25], ["2 x 8 ft", 35], ["3 x 8 ft", 70]];
+const $ = id => document.getElementById(id);
+const GAL_L = 3.785;
+function num(id) { const v = parseFloat(String($(id).value).replace(',', '.')); return isFinite(v) ? v : null; }
+function r1(x) { return Math.round(x * 10) / 10; }
+function r2(x) { return Math.round(x * 100) / 100; }
+function gal(x) { return (x >= 10 ? Math.round(x) : r1(x)) + ' gal (' + (x * GAL_L >= 10 ? Math.round(x * GAL_L) : r1(x * GAL_L)) + ' L)'; }
+function syrupTxt(g) {
+  const q = g * 4;
+  if (g < 1) return r1(q) + ' quarts (' + r1(g * GAL_L) + ' L)';
+  return r2(g) + ' gallons, about ' + Math.round(q) + ' quarts (' + r1(g * GAL_L) + ' L)';
+}
+// taps per tree: rules from the sources named on the page
+function tapsFor(d, rule) {
+  if (rule === 'std') { if (d < 10) return 0; if (d < 18) return 1; if (d < 25) return 2; return 3; }
+  if (d < 12) return 0; if (d <= 18) return 1; return 2;
+}
+let TAPS = 0;
+function trees() {
+  const unit = $('tu').value, kind = $('tk').value, rule = $('rule').value;
+  const raw = $('trees').value.split(/[\s,;]+/).map(s => parseFloat(s.replace(',', '.'))).filter(x => isFinite(x) && x > 0);
+  const manual = num('tapsman');
+  let h = '<div class="result">';
+  if (manual !== null && manual > 0) {
+    TAPS = Math.round(manual);
+    h += '<p class="big">' + TAPS + ' tap' + (TAPS === 1 ? '' : 's') + '</p><p>Using the number of taps you entered. Clear that box to count taps from trunk sizes instead.</p>';
+  } else if (!raw.length) {
+    TAPS = 0;
+    h += '<p>Enter the size of each tree you plan to tap, separated by commas.</p>';
+  } else {
+    let rows = '', t = 0;
+    raw.forEach((x, i) => {
+      let d = unit === 'cm' ? x / 2.54 : x;
+      if (kind === 'circ') d = d / Math.PI;
+      const n = tapsFor(d, rule); t += n;
+      rows += '<tr><td>Tree ' + (i + 1) + '</td><td>' + r1(d) + ' in (' + Math.round(d * 2.54) + ' cm) across</td><td><strong>' + (n ? n + ' tap' + (n === 1 ? '' : 's') : 'too small, do not tap') + '</strong></td></tr>';
+    });
+    TAPS = t;
+    h += '<p class="big">' + t + ' tap' + (t === 1 ? '' : 's') + ' on ' + raw.length + ' tree' + (raw.length === 1 ? '' : 's') + '</p>';
+    h += '<div class="table-scroll"><table class="tl"><tr><th>Tree</th><th>Trunk at 4&frac12; ft</th><th>Taps</th></tr>' + rows + '</table></div>';
+    h += '<small>' + (rule === 'std' ? 'Maine, Cornell, Wisconsin and Utah State guideline: no taps under 10 in, 1 tap at 10 to 17 in, 2 at 18 to 24 in, 3 at 25 in and up (Maine: only on very healthy trees). Never more than three.' : 'UNH and Penn State guideline: no taps under 12 in, 1 tap up to 18 in, 2 above 18 in, and never more than two.') + ' Skip unhealthy or low-vigour trees.</small>';
+  }
+  h += '</div>';
+  $('out1').innerHTML = h;
+  season();
+}
+function season() {
+  const per = num('spt'), sug = num('sug');
+  if (!TAPS) { $('out2').innerHTML = '<div class="result"><p>Count your taps in step 1 first.</p></div>'; boil(); return; }
+  if (!per || per <= 0 || !sug || sug <= 0 || sug > 10) { $('out2').innerHTML = '<div class="result"><p>Enter the sap per tap and the sugar percentage (most sap is 1 to 3 percent).</p></div>'; boil(); return; }
+  const ratio = 86 / sug, sap = TAPS * per, syrup = sap / ratio, water = sap - syrup;
+  const lo = TAPS * 5 / ratio, hi = TAPS * 15 / ratio;
+  let h = '<div class="result"><p class="big">About ' + syrupTxt(syrup) + ' of syrup</p>';
+  h += '<p>' + TAPS + ' taps &times; ' + r1(per) + ' gal of sap = <strong>' + gal(sap) + ' of sap</strong> this season. At ' + r1(sug) + '% sugar the Rule of 86 says ' + r1(ratio) + ' gallons of sap make one gallon of syrup, so you will boil off about <strong>' + gal(water) + ' of water</strong>.</p>';
+  h += '<p>Seasons vary: at 5 to 15 gallons of sap per tap (Maine) the same taps make ' + r2(lo) + ' to ' + r2(hi) + ' gallons. Maine\'s rule of thumb, about a quarter gallon of syrup per tap, gives ' + r2(TAPS * 0.25) + ' gallons.</p>';
+  h += '<p>Have <strong>' + gal(TAPS) + ' to ' + gal(TAPS * 2) + '</strong> of clean, food-grade sap storage ready (1 to 2 gallons per tap, Wisconsin and Penn State) and keep it below 40&deg;F (UNH).</p>';
+  h += '<small>Estimates from the averages named below; your trees, weather and sap sugar decide the real number. Measure sugar with a sap hydrometer or refractometer for a better ratio.</small></div>';
+  $('out2').innerHTML = h;
+  boil();
+}
+function boil() {
+  const sap = num('runsap'), rate = $('pan').value === 'own' ? num('ownrate') : parseFloat($('pan').value), hrs = num('hours');
+  let h = '<div class="result">';
+  if (!sap || sap <= 0 || !rate || rate <= 0) { $('out3').innerHTML = '<div class="result"><p>Enter the sap you have and pick a pan.</p></div>'; return; }
+  const sug = num('sug') || 2, syrup = sap / (86 / sug), water = sap - syrup, t = water / rate;
+  const hh = Math.floor(t), mm = Math.round((t - hh) * 60);
+  h += '<p class="big">About ' + (hh ? hh + ' h ' : '') + mm + ' min of boiling</p>';
+  h += '<p>' + gal(sap) + ' of sap at ' + r1(sug) + '% sugar holds about ' + syrupTxt(syrup) + ' of syrup. At ' + r1(rate) + ' gal of water an hour, boiling off ' + gal(water) + ' takes about ' + r1(t) + ' hours, plus the time to bring it to a boil and finish it.</p>';
+  if (hrs && hrs > 0) {
+    const need = water / hrs, fits = PANS.filter(p => p[1] >= need);
+    h += '<p>To finish in ' + r1(hrs) + ' hours you need to boil off about <strong>' + r1(need) + ' gal an hour</strong>: ' + (fits.length ? 'a ' + fits[0][0] + ' pan or larger (UNH table)' : 'more than a 3 x 8 ft evaporator, so boil over several days or split the sap') + '.</p>';
+  }
+  if (TAPS) {
+    const cords = TAPS / 100;
+    h += '<p>Boiling with wood? UNH says plan on at least &frac12; cord of dry wood for every 50 taps, split small (2 to 3 in), more for hemlock or pine: for ' + TAPS + ' taps that is at least <strong>' + r2(cords) + ' cord (about ' + Math.round(cords * 128) + ' cubic feet of stacked wood)</strong> for the season.</p>';
+  }
+  h += '<small>Boil outdoors, never leave the pan, and keep sap deep enough that the pan cannot scorch. Pan rates are UNH\'s estimates; wind, fuel and pan depth change them.</small></div>';
+  $('out3').innerHTML = h;
+}
+function finish() {
+  const mode = $('fm').value, u = $('fu').value;
+  let bp = null, how = '';
+  if (mode === 'boil') {
+    const v = num('fv'); if (v === null) { $('out4').innerHTML = '<div class="result"><p>Enter the temperature of your sap at a rolling boil.</p></div>'; return; }
+    bp = u === 'c' ? v * 9 / 5 + 32 : v; how = 'your sap boiling at ' + r1(bp) + '&deg;F';
+    if (bp < 180 || bp > 215) { $('out4').innerHTML = '<div class="result"><p>That reading looks off: plain sap boils close to water, between about 190 and 212&deg;F (88 to 100&deg;C) in North America. Check the thermometer in boiling water.</p></div>'; return; }
+  } else {
+    const v = num('fv'); if (v === null || v < 0) { $('out4').innerHTML = '<div class="result"><p>Enter your elevation.</p></div>'; return; }
+    const ft = u === 'm' ? v * 3.281 : v;
+    bp = 212 - ft / 500 * 0.95; how = 'an estimated ' + r1(bp) + '&deg;F at ' + Math.round(ft).toLocaleString('en-US') + ' ft';
+  }
+  const a = bp + 7.1, b = bp + 7.5, c = x => r1((x - 32) * 5 / 9);
+  let h = '<div class="result"><p class="big">Syrup is done at ' + r1(a) + '&deg;F (' + c(a) + '&deg;C)</p>';
+  h += '<p>That is 7.1&deg;F above ' + how + ' (Maine, Cornell, Michigan DNR). UNH and Penn State add about 7.5&deg;F: ' + r1(b) + '&deg;F (' + c(b) + '&deg;C).</p>';
+  h += '<p>Check it with a syrup hydrometer: finished syrup is at least 66 Brix (Penn State), and Maine gives 66 to 69 percent sugar. Pour it through a filter while hot; Minnesota fills containers above 185&deg;F, ideally 190&deg;F.</p>';
+  if (mode !== 'boil') h += '<small>Weather moves the boiling point of water by a degree or more from day to day, so this is only a starting point. Maine\'s method is better: read the temperature of your raw sap when it first comes to a rolling boil, on the day you finish.</small>';
+  else h += '<small>Re-check it each boiling day: elevation and the weather both move the boiling point of water (Maine, Penn State).</small>';
+  h += '</div>';
+  $('out4').innerHTML = h;
+}
+function fmode() {
+  const m = $('fm').value;
+  $('fu').innerHTML = m === 'boil' ? '<option value="f">&deg;F</option><option value="c">&deg;C</option>' : '<option value="ft">feet</option><option value="m">metres</option>';
+  $('fl').firstChild.nodeValue = m === 'boil' ? 'Sap at a rolling boil' : 'Elevation';
+  $('fv').value = m === 'boil' ? '211.5' : '1000';
+  finish();
+}
+(function init() {
+  ['trees', 'tu', 'tk', 'rule', 'tapsman'].forEach(id => $(id).addEventListener('input', trees));
+  ['spt', 'sug'].forEach(id => $(id).addEventListener('input', season));
+  ['runsap', 'pan', 'ownrate', 'hours'].forEach(id => $(id).addEventListener('input', () => { $('ownwrap').style.display = $('pan').value === 'own' ? '' : 'none'; boil(); }));
+  $('fm').addEventListener('input', fmode);
+  ['fu', 'fv'].forEach(id => $(id).addEventListener('input', finish));
+  $('ownwrap').style.display = 'none';
+  trees(); finish();
+})();
+
+</script>
+<script src="/signup.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "75e7aeb0c8584f6683b40a43ce9f6621"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

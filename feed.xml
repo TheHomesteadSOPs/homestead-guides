@@ -5,8 +5,17 @@
     <link>https://thehomesteadsops.com/</link>
     <description>Free, research-backed homesteading how-tos for backyard homesteaders, sourced from university extension research.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:00:00 +0000</lastBuildDate>
     <atom:link href="https://thehomesteadsops.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Maple Syrup Calculator: Taps, Sap to Syrup &amp; Boil Time</title>
+      <link>https://thehomesteadsops.com/tools/maple-syrup-calculator.html</link>
+      <guid isPermaLink="true">https://thehomesteadsops.com/tools/maple-syrup-calculator.html</guid>
+      <pubDate>Fri, 11 Dec 2026 02:00:00 +0000</pubDate>
+      <description>Free maple syrup calculator: taps per tree from trunk size, sap and syrup for the season (Rule of 86), boiling time for your pan and when syrup is done.</description>
+      <enclosure url="https://thehomesteadsops.com/images/articles/maple-syrup-calculator.jpg" length="289803" type="image/jpeg"/>
+      <media:content url="https://thehomesteadsops.com/images/articles/maple-syrup-calculator.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
     <item>
       <title>Why Didn&#x27;t My Bread Rise? A Beginner&#x27;s Guide to Fixing Flat, Dense, Sunken &amp; Crumbly Yeast Bread</title>
       <link>https://thehomesteadsops.com/articles/yeast-bread-troubleshooting-beginners-guide.html</link>
