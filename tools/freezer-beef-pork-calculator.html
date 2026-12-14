@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freezer Beef Calculator: Half a Cow, Cost &amp; Freezer Space</title>
+<meta name="description" content="Free freezer beef and pork calculator: take-home meat from live or hanging weight, the real cost per pound and the freezer space for a whole, half or quarter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Homestead Guides" href="/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homestead Guides">
+<meta property="og:title" content="Freezer Beef Calculator: Half a Cow, Cost &amp; Freezer Space">
+<meta property="og:description" content="Free freezer beef and pork calculator: take-home meat from live or hanging weight, the real cost per pound and the freezer space for a whole, half or quarter.">
+<meta property="og:url" content="https://thehomesteadsops.com/tools/freezer-beef-pork-calculator.html">
+<meta property="og:image" content="https://thehomesteadsops.com/images/articles/freezer-beef-pork-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thehomesteadsops.com/images/heroes/buying-a-side-of-beef-or-half-a-hog-beginners-guide.jpg">
+<link rel="canonical" href="https://thehomesteadsops.com/tools/freezer-beef-pork-calculator.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thehomesteadsops.com/"}, {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://thehomesteadsops.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Freezer Beef & Pork Calculator", "item": "https://thehomesteadsops.com/tools/freezer-beef-pork-calculator.html"}]}, {"@type": "WebApplication", "name": "Freezer Beef & Pork Calculator", "url": "https://thehomesteadsops.com/tools/freezer-beef-pork-calculator.html", "description": "Free freezer beef and pork calculator: take-home meat from live or hanging weight, the real cost per pound and the freezer space for a whole, half or quarter.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much meat do you get from half a cow?", "acceptedAnswer": {"@type": "Answer", "text": "About 240 to 260 pounds of packaged beef from half of a 1,200 lb grain-finished steer. The steer dresses at about 62%, a 744 lb hanging weight, so your half hangs at about 372 lb; Kansas State Extension says 65 to 70% of carcass weight comes back as mostly bone-in cuts (55 to 60% if you choose mostly boneless). University of Wisconsin Extension's worked example for the same steer comes out at about 481 lb for the whole animal, or about 240 lb a half."}}, {"@type": "Question", "name": "What is hanging weight?", "acceptedAnswer": {"@type": "Answer", "text": "Hanging weight (hot carcass weight) is the carcass right after slaughter, once the head, hide, feet, blood and organs are removed. It is usually about 60 to 64% of a steer's live weight and 70 to 75% of a market hog's (Kansas State). Farms often quote their price per pound of hanging weight, but you take home less than the hanging weight because bone, fat trim and moisture are removed."}}, {"@type": "Question", "name": "How much freezer space do I need for half a cow?", "acceptedAnswer": {"@type": "Answer", "text": "About 6 to 8 cubic feet of empty space. University of Maine, SDSU and UW-Madison Extension all use about 1 cubic foot of freezer for every 35 to 40 lb of packaged meat, and half a steer is about 240 to 260 lb. UMaine uses a more cautious 30 lb per cubic foot for pork, and odd-shaped cuts take more room."}}, {"@type": "Question", "name": "How much meat do you get from a whole hog?", "acceptedAnswer": {"@type": "Answer", "text": "About 154 to 164 pounds of mostly bone-in cuts from a 285 lb market hog, or about 133 to 144 pounds of mostly boneless cuts. Kansas State's example hog dresses at 72%, a 205 lb carcass, and pork returns 75 to 80% of carcass weight bone-in or 65 to 70% boneless. Half a hog is about 77 to 82 lb bone-in."}}, {"@type": "Question", "name": "How do I work out the real cost per pound of freezer beef?", "acceptedAnswer": {"@type": "Answer", "text": "Add the farm's price (price per lb x hanging weight), the butcher's cut-and-wrap charge, the kill fee and any extras such as curing or smoking, then divide by the pounds you take home. With made-up numbers: 372 lb hanging at $4.50, plus $1.00 a pound to cut and wrap and a $50 share of the kill fee, is $2,096; divided by 242 to 260 lb of packaged beef that is about $8.05 to $8.67 a pound for a mix of steaks, roasts and ground."}}]}]}</script>
+<style>
+.calc h2.calc-h{margin-top:0;font-size:1.25rem}
+.calc .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 16px}
+.calc .row3 > *{min-width:0}
+.calc details{margin-top:12px}
+.calc summary{cursor:pointer;font-weight:600;color:var(--terracotta-dk)}
+.result small{display:block;color:#7a6a55;font-size:.85rem;line-height:1.35;margin-top:4px}
+.result .tl td,.result .tl th{padding:6px 8px;vertical-align:top}
+.result .tl td.d{white-space:nowrap;font-weight:600}
+.result .tl tr.key td{background:#f8e9df}
+.result .tl .day{display:block;font-weight:400;color:#7a6a55;font-size:.85rem}
+.result .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.result .acts button{font:inherit;font-size:.9rem;padding:7px 12px;border:1px solid var(--terracotta-dk);background:#fff;color:var(--terracotta-dk);border-radius:6px;cursor:pointer}
+.result .acts button:hover{background:#f8e9df}
+.result .status{font-weight:600}
+.table-scroll{overflow-x:auto}
+.gc td,.gc th{padding:5px 8px}
+.gc-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media (max-width:600px){.result .tl td,.result .tl th{font-size:.88rem;padding:5px 5px} .result .tl td.d{white-space:normal} .calc .row3{grid-template-columns:1fr 1fr} .gc-cols{grid-template-columns:1fr} .result .big{font-size:1.45rem}}
+@media print{header.site,nav,footer.site,#signup-slot,.crumbs,.cta-box,details{display:none !important} body{background:#fff}}
+
+.calc .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.calc .row2 > *{min-width:0}
+.calc textarea{width:100%;font:inherit;padding:8px;border:1px solid #cdbfa8;border-radius:6px;min-height:64px;box-sizing:border-box}
+.more-calcs{display:flex;flex-wrap:wrap;gap:8px 14px;margin:6px 0 0}
+@media (max-width:600px){.calc .row2{grid-template-columns:1fr}}
+.ref td,.ref th{padding:6px 8px;vertical-align:top}
+.ref .sub{color:#7a6a55;font-size:.85rem}
+.result .tl td.n{white-space:nowrap;font-weight:600}
+.calc .unit-row{margin-bottom:10px}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-inner">
+    <img src="/images/farmer-avatar.png" alt="" class="brand-avatar">
+    <div class="brand-text">
+      <a class="brand" href="/">Homestead Guides</a>
+      <div class="tagline">Free, research-backed how-tos for real backyard homesteaders</div>
+    </div>
+  </div>
+</header>
+<nav class="topnav" aria-label="Topics"><div class="wrap topnav-inner"><a href="/topics/chickens-and-poultry.html">Chickens</a><a href="/topics/goats-sheep-pigs-and-cows.html">Livestock</a><a href="/topics/beekeeping.html">Bees</a><a href="/topics/vegetable-gardening-and-orchard.html">Garden</a><a href="/topics/food-preservation-and-kitchen.html">Preserving</a><a href="/topics/building-and-off-grid.html">Building</a><a href="/tools/" class="on tools">Free Tools</a><a href="/printables.html" class="tools">Printables</a></div></nav>
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/tools/">Free Tools</a> <span class="sep">&rsaquo;</span> <span>Freezer Beef &amp; Pork Calculator</span></nav>
+  <h1>Freezer Beef &amp; Pork Calculator: Take-Home Meat, Real Cost &amp; Freezer Space</h1>
+  <p class="dek">Buying a whole, half or quarter beef, a hog or a lamb straight from a farm? Enter the weight the farmer gave you and this calculator works out the hanging weight, how many pounds of packaged meat you will actually bring home, what that meat really costs per pound once the butcher's fees are in, and how much freezer space to clear. Figures from Kansas State, Wisconsin, Maine and South Dakota State Extension.</p>
+
+  <form class="calc" id="f1" onsubmit="return false">
+    <h2 class="calc-h">1. How much meat will I take home?</h2>
+    <div class="row3">
+      <label>Animal<select id="an"><option value="beef">Beef</option><option value="pork">Pork (hog)</option><option value="lamb">Lamb</option></select></label>
+      <label id="btw">Kind of beef<select id="bt"><option value="62">Grain-finished steer or heifer</option><option value="57">Grass-finished</option><option value="58">Dairy or dairy cross</option></select></label>
+      <label>I am buying<select id="sh"><option value="1">the whole animal</option><option value="0.5" selected>a half</option><option value="0.25">a quarter</option></select></label>
+    </div>
+    <div class="row3" style="margin-top:10px">
+      <label>The weight I know is<select id="wk"><option value="live">live weight (on the hoof)</option><option value="hang">hanging weight</option></select></label>
+      <label>Weight<input id="wt" type="number" min="1" step="1" value="1200" inputmode="decimal"><span class="hint" id="wthint">The whole animal, as the farmer estimates it.</span></label>
+      <label>Units<select id="un"><option value="lb">pounds</option><option value="kg">kilograms</option></select></label>
+    </div>
+    <div class="row3" style="margin-top:10px">
+      <label id="scw">This hanging weight is for<select id="sc"><option value="whole">the whole carcass</option><option value="share">my share only</option></select></label>
+      <label>Cuts<select id="cu"><option value="b">mostly bone-in</option><option value="l">mostly boneless</option></select><span class="hint">Boneless weighs less but you lose only bone, not meat.</span></label>
+    </div>
+    <details><summary>Know your own dressing or cutting yield? (optional)</summary>
+      <div class="row3" style="margin-top:10px">
+        <label>Dressing % (hanging &divide; live)<input id="dro" type="number" min="30" max="85" step="0.5" placeholder="e.g. 61"></label>
+        <label>Cutting yield % (take-home &divide; hanging)<input id="yo" type="number" min="30" max="95" step="0.5" placeholder="e.g. 67"><span class="hint">Your processor can often tell you theirs.</span></label>
+      </div>
+    </details>
+  </form>
+  <div id="out1" aria-live="polite"><noscript><p>Turn on JavaScript to use the calculator. The table further down gives the same numbers for typical animals.</p></noscript></div>
+
+  <form class="calc" id="f2" onsubmit="return false">
+    <h2 class="calc-h">2. What will it really cost per pound?</h2>
+    <div class="row3">
+      <label>The farm's price is<select id="pm"><option value="hang">per lb of hanging weight</option><option value="live">per lb of live weight</option><option value="total">I have the all-in total</option></select></label>
+      <label id="ppw">Farm price (<span class="wu">per lb</span>)<input id="pp" type="number" min="0" step="0.05" placeholder="e.g. 4.50"></label>
+      <label id="cww">Cut and wrap (<span class="wu">per lb</span> hanging)<input id="cw" type="number" min="0" step="0.05" placeholder="e.g. 1.00"><span class="hint">Leave empty if the farm price includes processing.</span></label>
+    </div>
+    <div class="row3" style="margin-top:10px">
+      <label id="ffw">Flat fees for your share<input id="ff" type="number" min="0" step="1" placeholder="e.g. 50"><span class="hint">Kill fee, curing and smoking, patties, delivery.</span></label>
+      <label id="ttw">All-in total you pay<input id="tt" type="number" min="0" step="1" placeholder="e.g. 2100"></label>
+      <label>Store price to compare (<span class="wu">per lb</span>, optional)<input id="sp" type="number" min="0" step="0.05" placeholder="e.g. 9.00"><span class="hint">An average for a mix of steaks, roasts and ground.</span></label>
+    </div>
+  </form>
+  <div id="out2" aria-live="polite"></div>
+
+  <h2 class="calc-h" style="margin-top:28px">3. How much freezer space do I need?</h2>
+  <div id="out3" aria-live="polite"></div>
+
+  <h2>How the numbers are worked out</h2>
+  <p><strong>Hanging weight.</strong> Live weight &times; dressing percentage. Kansas State gives 60 to 64% for beef, 70 to 75% for pork and 54 to 59% for lamb; the calculator uses 62% (beef), 72% (pork) and 55% (lamb), the figures in Kansas State's own worked examples. University of Maine Extension says grass-finished cattle dress about 5% lower than grain-finished (its example steer dresses at 57%) and dairy-breed cattle 3 to 5% lower, so those choices use 57% and 58%. SDSU puts lamb at about 50%, so a lamb may come in a little under the estimate.</p>
+  <p><strong>Take-home meat.</strong> Hanging weight of your share &times; Kansas State's cutting yields: beef 65 to 70% bone-in or 55 to 60% mostly boneless, pork 75 to 80% or 65 to 70%, lamb 70 to 75% bone-in (Kansas State gives no boneless figure for lamb). These yields already allow for the moisture a carcass loses in the cooler. Wisconsin's method gets to the same place in two steps (about 3.5% cooler shrink, then a 67% cutting yield for beef), and SDSU uses about 65% for all species. Leaner ground beef, heavier trim, long dry-aging and cured products all lower the number; keeping the liver, heart, soup bones or fat raises it.</p>
+  <p><strong>Cost and freezer.</strong> Real cost per pound = (farm price + cut and wrap + flat fees) &divide; take-home pounds, the method in our <a href="/articles/buying-a-side-of-beef-or-half-a-hog-beginners-guide.html">buying a side of beef guide</a>. Freezer space uses 35 to 40 lb of packaged meat per cubic foot (Maine, SDSU, Wisconsin) and, for pork, Maine's more cautious 30 lb at the large end.</p>
+  <div class="callout"><strong>A worked example.</strong> A 1,200 lb grain-finished steer dresses at 62%: a <strong>744 lb</strong> hanging weight, so your half hangs at 372 lb. Mostly bone-in cuts return 65 to 70% of that, or <strong>242 to 260 lb of packaged beef</strong> (Wisconsin's own example for this steer: about 481 lb for the whole animal, 240 lb a half). With made-up prices of $4.50 a pound hanging, $1.00 a pound to cut and wrap and a $50 share of the kill fee, the half costs <strong>$2,096</strong>, or about <strong>$8.05 to $8.67 a pound</strong> of meat. At 35 to 40 lb per cubic foot it needs <strong>6.0 to 7.4 cubic feet</strong> of empty freezer. Use your own farm's and processor's figures.</div>
+
+  <h2>Typical take-home meat and freezer space</h2>
+  <p>Calculated with the same method for typical animals. A quarter beef here is a quarter of the carcass; whether it is a forequarter, a hindquarter or a &ldquo;split half&rdquo; changes which cuts you get, not the pounds.</p>
+  <div class="table-scroll"><table class="ref"><tr><th>What you buy</th><th>Hanging weight</th><th>Take-home, bone-in</th><th>Mostly boneless</th><th>Freezer space</th></tr><tr><td><strong>Whole beef</strong><br><span class="sub">from a 1,200 lb grain-finished steer</span></td><td>744 lb</td><td><strong>484 to 521 lb</strong></td><td>409 to 446 lb</td><td>12.1 to 14.9 cu ft</td></tr><tr><td><strong>Half beef</strong><br><span class="sub">of the same steer</span></td><td>372 lb</td><td><strong>242 to 260 lb</strong></td><td>205 to 223 lb</td><td>6.0 to 7.4 cu ft</td></tr><tr><td><strong>Quarter beef</strong><br><span class="sub">of the same steer</span></td><td>186 lb</td><td><strong>121 to 130 lb</strong></td><td>102 to 112 lb</td><td>3.0 to 3.7 cu ft</td></tr><tr><td><strong>Whole hog</strong><br><span class="sub">from a 285 lb market hog</span></td><td>205 lb</td><td><strong>154 to 164 lb</strong></td><td>133 to 144 lb</td><td>3.8 to 5.5 cu ft</td></tr><tr><td><strong>Half hog</strong><br><span class="sub">of the same hog</span></td><td>103 lb</td><td><strong>77 to 82 lb</strong></td><td>67 to 72 lb</td><td>1.9 to 2.7 cu ft</td></tr><tr><td><strong>Whole lamb</strong><br><span class="sub">from a 140 lb lamb</span></td><td>77 lb</td><td><strong>54 to 58 lb</strong></td><td>&ndash;</td><td>1.3 to 1.6 cu ft</td></tr></table></div>
+  <p class="more-calcs"><strong>Other free tools:</strong> <a href="/tools/cow-due-date-calculator.html">Cow due date calculator</a> <a href="/tools/pig-due-date-calculator.html">Pig due date calculator</a> <a href="/tools/livestock-per-acre-calculator.html">Livestock per acre calculator</a> <a href="/tools/">All tools</a></p>
+
+  <div class="cta-box">
+    <h3>Know every cut before you fill in the cut sheet</h3>
+    <p>Our <a href="https://www.etsy.com/listing/4638128940" target="_blank" rel="noopener">Beef &amp; Pork Cuts Chart</a> is a 6-page printable for freezer-meat buyers: colour-coded beef and pork diagrams with every primal and retail cut, how to cook each one, a &ldquo;how much meat will I get&rdquo; page with freezer sizes, and a beef and a pork cut sheet to fill in before you call the butcher. Once it is home, the <a href="https://www.etsy.com/listing/4625710706" target="_blank" rel="noopener">Freezer Storage Chart</a> shows how long each cut keeps at its best and the <a href="https://www.etsy.com/listing/4583576224" target="_blank" rel="noopener">Meat Temperature Chart</a> gives the safe cooking temperature for each one. Raising your own instead? The <a href="https://www.etsy.com/listing/4629168042" target="_blank" rel="noopener">Raising Pigs for Meat Guide</a> takes feeder pigs from spring to the freezer.</p>
+    <a class="btn" href="https://www.etsy.com/listing/4638128940" target="_blank" rel="noopener">See the Beef &amp; Pork Cuts Chart &rarr;</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>How much meat do you get from half a cow?</h3>
+  <p>About 240 to 260 pounds of packaged beef from half of a 1,200 lb grain-finished steer. The steer dresses at about 62%, a 744 lb hanging weight, so your half hangs at about 372 lb; Kansas State Extension says 65 to 70% of carcass weight comes back as mostly bone-in cuts (55 to 60% if you choose mostly boneless). University of Wisconsin Extension's worked example for the same steer comes out at about 481 lb for the whole animal, or about 240 lb a half.</p>
+  <h3>What is hanging weight?</h3>
+  <p>Hanging weight (hot carcass weight) is the carcass right after slaughter, once the head, hide, feet, blood and organs are removed. It is usually about 60 to 64% of a steer's live weight and 70 to 75% of a market hog's (Kansas State). Farms often quote their price per pound of hanging weight, but you take home less than the hanging weight because bone, fat trim and moisture are removed.</p>
+  <h3>How much freezer space do I need for half a cow?</h3>
+  <p>About 6 to 8 cubic feet of empty space. University of Maine, SDSU and UW-Madison Extension all use about 1 cubic foot of freezer for every 35 to 40 lb of packaged meat, and half a steer is about 240 to 260 lb. UMaine uses a more cautious 30 lb per cubic foot for pork, and odd-shaped cuts take more room.</p>
+  <h3>How much meat do you get from a whole hog?</h3>
+  <p>About 154 to 164 pounds of mostly bone-in cuts from a 285 lb market hog, or about 133 to 144 pounds of mostly boneless cuts. Kansas State's example hog dresses at 72%, a 205 lb carcass, and pork returns 75 to 80% of carcass weight bone-in or 65 to 70% boneless. Half a hog is about 77 to 82 lb bone-in.</p>
+  <h3>How do I work out the real cost per pound of freezer beef?</h3>
+  <p>Add the farm's price (price per lb x hanging weight), the butcher's cut-and-wrap charge, the kill fee and any extras such as curing or smoking, then divide by the pounds you take home. With made-up numbers: 372 lb hanging at $4.50, plus $1.00 a pound to cut and wrap and a $50 share of the kill fee, is $2,096; divided by 242 to 260 lb of packaged beef that is about $8.05 to $8.67 a pound for a mix of steaks, roasts and ground.</p>
+  <p>Read the full guide: <a href="/articles/buying-a-side-of-beef-or-half-a-hog-beginners-guide.html">Buying a Side of Beef or Half a Hog</a>. At 0&deg;F frozen meat stays safe indefinitely; for best quality SDSU suggests using ground meat within 3 to 4 months and steaks, chops and roasts within about 12 months (see our <a href="/articles/freezer-storage-times-beginners-guide.html">freezer storage times guide</a>).</p>
+  <ul class="sources"><li><strong>Sources:</strong></li><li><a href="https://livestock.extension.wisc.edu/articles/how-much-meat-should-a-beef-animal-yield/" target="_blank" rel="noopener">University of Wisconsin&ndash;Madison Extension, How Much Meat Should a Beef Animal Yield? (Cauffman, Olson, Halfman, Ihde)</a></li><li><a href="https://livestock.extension.wisc.edu/articles/how-much-meat-should-a-hog-yield/" target="_blank" rel="noopener">University of Wisconsin&ndash;Madison Extension, How Much Meat Should a Hog Yield? (Cauffman, Olson, Ihde, Halfman)</a></li><li><a href="https://bookstore.ksre.ksu.edu/download/how-much-meat-to-expect-from-your-animal_MF3394" target="_blank" rel="noopener">Kansas State University Research and Extension MF3394, How Much Meat to Expect from Your Animal (Wilfong, O&rsquo;Quinn, 2018)</a></li><li><a href="https://extension.umaine.edu/publications/?p=25570" target="_blank" rel="noopener">University of Maine Cooperative Extension Bulletin #1071, What to Expect When Buying a Freezer Beef (C. Knight, 2020)</a></li><li><a href="https://extension.umaine.edu/publications/?p=25796" target="_blank" rel="noopener">University of Maine Cooperative Extension Bulletin #1073, Understanding Pork Yields (C. Knight, 2020)</a></li><li><a href="https://extension.sdstate.edu/guide-purchasing-freezer-beef-pork-and-lamb" target="_blank" rel="noopener">South Dakota State University Extension, Guide for Purchasing Freezer Beef, Pork and Lamb (A. Blair, C. Bakker, updated 2022)</a></li></ul>
+</main>
+<div id="signup-slot" class="wrap"></div>
+<footer class="site">
+  <div class="wrap">
+    <p class="foot-links"><a href="/">All guides</a> &middot; <a href="/tools/">Free tools</a> &middot; <a href="/free/">Free printables</a> &middot; <a href="/printables.html">All printables</a> &middot; <a href="https://www.etsy.com/shop/TheHomesteadSOPs" target="_blank" rel="noopener">Etsy shop</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    <p>Homestead Guides is an independent resource. Reference data is drawn from university Cooperative Extension and other public sources, linked on each page. Always confirm details for your own climate and animals with your local extension office.</p>
+  </div>
+</footer>
+<script>
+const SPEC = {beef: {d: 62, yb: [65, 70], yl: [55, 60], fz: [35, 40]}, pork: {d: 72, yb: [75, 80], yl: [65, 70], fz: [30, 40]}, lamb: {d: 55, yb: [70, 75], yl: null, fz: [35, 40]}};
+const FREEZERS = [3.5, 5, 7, 10, 15, 20, 25];
+const KG = 0.45359237, CUFT_L = 28.317;
+const $ = id => document.getElementById(id);
+function num(id) { const v = parseFloat(String($(id).value).replace(',', '.')); return isFinite(v) ? v : null; }
+function r0(x) { return Math.round(x).toLocaleString('en-US'); }
+function r1(x) { return (Math.round(x * 10) / 10).toFixed(1); }
+function pc(x) { return String(Math.round(x * 10) / 10); }
+function m2(x) { return '$' + x.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+function m0(x) { return '$' + Math.round(x).toLocaleString('en-US'); }
+function U() { return $('un').value; }
+// all weights are pounds internally; w() shows them in the chosen unit first
+function w(lb) { return U() === 'kg' ? r0(lb * KG) + ' kg (' + r0(lb) + ' lb)' : r0(lb) + ' lb (' + r0(lb * KG) + ' kg)'; }
+function wr(a, b) { if (Math.round(a) === Math.round(b)) return U() === 'kg' ? r0(a * KG) + ' kg' : r0(a) + ' lb'; return U() === 'kg' ? r0(a * KG) + ' to ' + r0(b * KG) + ' kg' : r0(a) + ' to ' + r0(b) + ' lb'; }
+let R = null; // result of step 1, shared with steps 2 and 3
+function calc() {
+  const an = $('an').value, sp = SPEC[an];
+  $('btw').style.display = an === 'beef' ? '' : 'none';
+  $('scw').style.display = $('wk').value === 'hang' ? '' : 'none';
+  $('wthint').textContent = $('wk').value === 'live' ? 'The whole animal, as the farmer estimates it.' : 'As the farm or processor quotes it.';
+  const qo = $('sh').querySelector('option[value="0.25"]');
+  qo.disabled = an === 'lamb'; if (an === 'lamb' && $('sh').value === '0.25') $('sh').value = '0.5';
+  const lo = $('cu').querySelector('option[value="l"]');
+  lo.disabled = !sp.yl; if (!sp.yl && $('cu').value === 'l') $('cu').value = 'b';
+  const frac = parseFloat($('sh').value), wv = num('wt');
+  const dpct = num('dro') || (an === 'beef' ? parseFloat($('bt').value) : sp.d);
+  const yo = num('yo'), y = yo ? [yo, yo] : ($('cu').value === 'l' ? sp.yl : sp.yb);
+  if (!wv || wv <= 0) { R = null; $('out1').innerHTML = '<div class="result"><p>Enter the weight the farmer or processor gave you.</p></div>'; cost(); freezer(); return; }
+  const lb = U() === 'kg' ? wv / KG : wv;
+  let hangW, liveW;
+  if ($('wk').value === 'live') { liveW = lb; hangW = lb * dpct / 100; }
+  else { hangW = $('sc').value === 'share' ? lb / frac : lb; liveW = hangW / (dpct / 100); }
+  const hangS = hangW * frac, tlo = hangS * y[0] / 100, thi = hangS * y[1] / 100;
+  R = {an: an, frac: frac, liveS: liveW * frac, hangS: hangS, tlo: tlo, thi: thi, fz: sp.fz};
+  const share = frac === 1 ? 'the whole animal' : (frac === 0.5 ? 'your half' : 'your quarter');
+  let h = '<div class="result"><p class="big">About ' + wr(tlo, thi) + ' of packaged meat</p>';
+  h += '<div class="table-scroll"><table class="tl">';
+  h += '<tr><td>Live weight, whole animal' + ($('wk').value === 'hang' ? ' (estimated)' : '') + '</td><td class="n">' + w(liveW) + '</td></tr>';
+  h += '<tr><td>Hanging weight, whole carcass (' + pc(dpct) + '% dressing)</td><td class="n">' + w(hangW) + '</td></tr>';
+  if (frac < 1) h += '<tr><td>Hanging weight of ' + share + '</td><td class="n">' + w(hangS) + '</td></tr>';
+  h += '<tr class="key"><td>Take-home meat for ' + share + ' (' + (yo ? pc(yo) + '%' : y[0] + ' to ' + y[1] + '%') + ' of hanging weight)</td><td class="n">' + wr(tlo, thi) + '</td></tr>';
+  h += '</table></div>';
+  h += '<p>That is about ' + Math.round(tlo / (liveW * frac) * 100) + ' to ' + Math.round(thi / (liveW * frac) * 100) + '% of the live weight' + (frac < 1 ? ' of ' + share : '') + '. ';
+  if (an === 'beef' && frac === 0.25) h += 'Ask whether your quarter is a forequarter (chuck, rib, brisket), a hindquarter (loin, round, flank) or a split half with some of both (Wisconsin): the pounds are similar, the cuts are not.';
+  else if (an === 'beef') h += 'Choosing leaner ground beef (such as 90/10) or longer dry-aging gives fewer pounds; keeping the liver, heart, tongue or soup bones gives more.';
+  else if (an === 'pork') h += 'Cured and smoked bacon and ham lose some weight in the smokehouse (Kansas State), and heavy trimming can cost bacon quality (Wisconsin).';
+  else h += 'SDSU puts lamb dressing nearer 50%, so a lean lamb may come in a little lower.';
+  h += '</p><small>Estimates from Extension averages; your animal, the processor and your cut sheet decide the real number. A processor\'s quote beats any rule of thumb.</small></div>';
+  $('out1').innerHTML = h;
+  cost(); freezer();
+}
+function cost() {
+  const pm = $('pm').value;
+  $('ppw').style.display = pm === 'total' ? 'none' : ''; $('cww').style.display = pm === 'total' ? 'none' : '';
+  $('ffw').style.display = pm === 'total' ? 'none' : ''; $('ttw').style.display = pm === 'total' ? '' : 'none';
+  if (!R) { $('out2').innerHTML = '<div class="result"><p>Work out your take-home meat in step 1 first.</p></div>'; return; }
+  const k = U() === 'kg' ? 1 / KG : 1; // price per kg -> per lb
+  let total, parts = '';
+  if (pm === 'total') {
+    total = num('tt'); if (!total) { $('out2').innerHTML = '<div class="result"><p>Enter the total you will pay for your share, fees included.</p></div>'; return; }
+  } else {
+    const pp = num('pp'); if (pp === null) { $('out2').innerHTML = '<div class="result"><p>Enter the farm\'s price per ' + U() + ' and the butcher\'s fees (from your quote) to see the real cost of each ' + U() + ' of meat.</p></div>'; return; }
+    const base = pm === 'live' ? R.liveS : R.hangS, farm = pp / k * base, cw = (num('cw') || 0) / k * R.hangS, ff = num('ff') || 0;
+    total = farm + cw + ff;
+    parts = '<tr><td>Farm price: ' + m2(pp) + ' &times; ' + w(base) + ' ' + (pm === 'live' ? 'live' : 'hanging') + '</td><td class="n">' + m0(farm) + '</td></tr>';
+    if (cw) parts += '<tr><td>Cut and wrap: ' + m2(num('cw')) + ' &times; ' + w(R.hangS) + ' hanging</td><td class="n">' + m0(cw) + '</td></tr>';
+    if (ff) parts += '<tr><td>Flat fees</td><td class="n">' + m0(ff) + '</td></tr>';
+  }
+  const u = U(), per = x => U() === 'kg' ? x / KG : x; // cost per lb -> per unit
+  const hiC = total / R.tlo, loC = total / R.thi;
+  let h = '<div class="result"><p class="big">About ' + m2(per(loC)) + ' to ' + m2(per(hiC)) + ' per ' + u + ' of meat</p>';
+  h += '<div class="table-scroll"><table class="tl">' + parts + '<tr class="key"><td>Total for your share</td><td class="n">' + m0(total) + '</td></tr></table></div>';
+  h += '<p>' + m0(total) + ' &divide; ' + wr(R.tlo, R.thi) + ' of packaged meat. ';
+  const sp = num('sp');
+  if (sp) {
+    const st = sp / k * (R.tlo + R.thi) / 2, diff = st - total;
+    h += 'At ' + m2(sp) + ' per ' + u + ', the same weight from the store would cost about ' + m0(st) + ', so buying the ' + (R.frac === 1 ? 'whole animal' : (R.frac === 0.5 ? 'half' : 'quarter')) + ' ' + (diff >= 0 ? 'saves about ' + m0(diff) : 'costs about ' + m0(-diff) + ' more') + '. A farm share is a mix of steaks, roasts and ground, so compare it with an average store price, not the price of ground beef alone.';
+  } else h += 'Add a store price above to compare.';
+  h += '</p><small>Works in any currency. Ask the processor for every fee before you order (SDSU): kill, cut and wrap, curing and smoking, and any per-package charges.</small></div>';
+  $('out2').innerHTML = h;
+}
+function freezer() {
+  if (!R) { $('out3').innerHTML = '<div class="result"><p>Work out your take-home meat in step 1 first.</p></div>'; return; }
+  const lo = R.tlo / R.fz[1], hi = R.thi / R.fz[0], next = FREEZERS.find(f => f >= hi);
+  let h = '<div class="result"><p class="big">' + r1(lo) + ' to ' + r1(hi) + ' cubic feet (' + Math.round(lo * CUFT_L) + ' to ' + Math.round(hi * CUFT_L) + ' L)</p>';
+  h += '<p>' + wr(R.tlo, R.thi) + ' of packaged meat at ' + R.fz[0] + ' to ' + R.fz[1] + ' lb per cubic foot' + (R.an === 'pork' ? ' (Maine uses 30 lb for pork, Wisconsin 35 to 40)' : ' (Maine, SDSU, Wisconsin)') + '. ';
+  h += next ? 'Clear that much space; if you are buying a freezer for it, a <strong>' + next + ' cu ft</strong> chest freezer is the next common size up, before counting what is already in yours.' : 'That is more than one large chest freezer: plan for two, or a split pickup.';
+  h += '</p><small>Odd-shaped cuts such as bone-in roasts and ribs take more room (SDSU). Pick the meat up promptly and freeze it at 0&deg;F.</small></div>';
+  $('out3').innerHTML = h;
+}
+function units() {
+  const u = U();
+  document.querySelectorAll('.wu').forEach(s => { s.textContent = s.textContent.replace(/lb|kg/, u); });
+  $('pm').options[0].text = 'per ' + u + ' of hanging weight'; $('pm').options[1].text = 'per ' + u + ' of live weight';
+  calc();
+}
+(function init() {
+  ['an', 'bt', 'sh', 'wk', 'wt', 'sc', 'cu', 'dro', 'yo'].forEach(id => $(id).addEventListener('input', calc));
+  ['pm', 'pp', 'cw', 'ff', 'tt', 'sp'].forEach(id => $(id).addEventListener('input', cost));
+  $('un').addEventListener('input', units);
+  units();
+})();
+</script>
+<script src="/signup.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "75e7aeb0c8584f6683b40a43ce9f6621"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

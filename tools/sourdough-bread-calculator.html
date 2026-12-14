@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sourdough &amp; Bread Hydration Calculator (Baker&#39;s Math)</title>
+<meta name="description" content="Free sourdough and bread calculator: turn baker&#x27;s percentages into grams, check a recipe&#x27;s true hydration with the starter counted, and plan the starter feed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Homestead Guides" href="/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homestead Guides">
+<meta property="og:title" content="Sourdough &amp; Bread Hydration Calculator (Baker&#39;s Math)">
+<meta property="og:description" content="Free sourdough and bread calculator: turn baker&#x27;s percentages into grams, check a recipe&#x27;s true hydration with the starter counted, and plan the starter feed.">
+<meta property="og:url" content="https://thehomesteadsops.com/tools/sourdough-bread-calculator.html">
+<meta property="og:image" content="https://thehomesteadsops.com/images/articles/sourdough-bread-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thehomesteadsops.com/images/heroes/making-a-sourdough-starter-beginners-guide.jpg">
+<link rel="canonical" href="https://thehomesteadsops.com/tools/sourdough-bread-calculator.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thehomesteadsops.com/"}, {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://thehomesteadsops.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Sourdough & Bread Calculator", "item": "https://thehomesteadsops.com/tools/sourdough-bread-calculator.html"}]}, {"@type": "WebApplication", "name": "Sourdough & Bread Calculator", "url": "https://thehomesteadsops.com/tools/sourdough-bread-calculator.html", "description": "Free sourdough and bread calculator: turn baker's percentages into grams, check a recipe's true hydration with the starter counted, and plan the starter feed.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is bread hydration?", "acceptedAnswer": {"@type": "Answer", "text": "Hydration is the weight of the water in a dough divided by the weight of the flour, written as a percentage. King Arthur's example: 1,000 g of flour and 750 g of water is a 75% hydration dough, and equal weights of flour and water is 100%. Around 60% is low (a firm dough) and over 80% is high (a wet, slack dough). Whole-grain flours are thirstier, so a whole wheat dough at 75% feels firmer than a white one at 75%."}}, {"@type": "Question", "name": "Do you count the sourdough starter in the hydration?", "acceptedAnswer": {"@type": "Answer", "text": "King Arthur Baking says yes: both the flour and the water in a sourdough starter or preferment count toward the total. Many recipes leave the starter out and quote water divided by flour only. University of Illinois Extension's white sourdough (500 g flour, 350 g water, 100 g starter) is written as 70%; with the starter's 50 g of flour and 50 g of water counted it is 72.7%. The calculator shows both numbers."}}, {"@type": "Question", "name": "How much starter goes in a loaf of sourdough bread?", "acceptedAnswer": {"@type": "Answer", "text": "University of Illinois Extension's three sourdough loaves all use starter at 20% of the flour weight: 100 g of starter for 500 g of flour, or 120 g for 600 g, used at its peak. The Perfect Loaf notes that the share of flour in a preferment can range from about 1% to 50%; less starter means a slower rise."}}, {"@type": "Question", "name": "How much salt goes in bread?", "acceptedAnswer": {"@type": "Answer", "text": "About 2% of the flour weight: 10 g of salt for 500 g of flour in Illinois Extension's sourdough and in King Arthur's baker's math example. The Perfect Loaf gives a typical range of 1.8% to 2.3%. By volume, King Arthur's chart puts table salt at 18 g a tablespoon, so 10 g is a little under 2 teaspoons; the same weight of Diamond Crystal kosher salt takes more than twice the volume."}}, {"@type": "Question", "name": "What sourdough feeding ratio should I use?", "acceptedAnswer": {"@type": "Answer", "text": "A 1:1:1 feed means equal weights of starter, flour and water. In King Arthur's 2025 test at 78°F, a starter fed 1:1:1 peaked in about 4 hours, 1:2:2 in about 8 hours and 1:4:4 in about 12 hours. Pick the ratio that makes the starter peak when you want to mix your dough; a cooler kitchen takes longer."}}, {"@type": "Question", "name": "How many grams is a cup of flour?", "acceptedAnswer": {"@type": "Answer", "text": "King Arthur's ingredient weight chart uses 120 g for a cup of all-purpose or bread flour, 113 g for whole wheat flour, 106 g for rye and 227 g for a cup of water. Cups vary with how you fill them, so weigh when you can."}}]}]}</script>
+<style>
+.calc h2.calc-h{margin-top:0;font-size:1.25rem}
+.calc .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 16px}
+.calc .row3 > *{min-width:0}
+.calc details{margin-top:12px}
+.calc summary{cursor:pointer;font-weight:600;color:var(--terracotta-dk)}
+.result small{display:block;color:#7a6a55;font-size:.85rem;line-height:1.35;margin-top:4px}
+.result .tl td,.result .tl th{padding:6px 8px;vertical-align:top}
+.result .tl td.d{white-space:nowrap;font-weight:600}
+.result .tl tr.key td{background:#f8e9df}
+.result .tl .day{display:block;font-weight:400;color:#7a6a55;font-size:.85rem}
+.result .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.result .acts button{font:inherit;font-size:.9rem;padding:7px 12px;border:1px solid var(--terracotta-dk);background:#fff;color:var(--terracotta-dk);border-radius:6px;cursor:pointer}
+.result .acts button:hover{background:#f8e9df}
+.result .status{font-weight:600}
+.table-scroll{overflow-x:auto}
+.gc td,.gc th{padding:5px 8px}
+.gc-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media (max-width:600px){.result .tl td,.result .tl th{font-size:.88rem;padding:5px 5px} .result .tl td.d{white-space:normal} .calc .row3{grid-template-columns:1fr 1fr} .gc-cols{grid-template-columns:1fr} .result .big{font-size:1.45rem}}
+@media print{header.site,nav,footer.site,#signup-slot,.crumbs,.cta-box,details{display:none !important} body{background:#fff}}
+
+.calc .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.calc .row2 > *{min-width:0}
+.calc textarea{width:100%;font:inherit;padding:8px;border:1px solid #cdbfa8;border-radius:6px;min-height:64px;box-sizing:border-box}
+.more-calcs{display:flex;flex-wrap:wrap;gap:8px 14px;margin:6px 0 0}
+@media (max-width:600px){.calc .row2{grid-template-columns:1fr}}
+.ref td,.ref th{padding:6px 8px;vertical-align:top}
+.ref .sub{color:#7a6a55;font-size:.85rem}
+.result .tl td.n{white-space:nowrap;font-weight:600}
+.calc .unit-row{margin-bottom:10px}
+.result .tl td.v{color:#7a6a55;font-size:.88rem}
+.calc .chk{display:flex;gap:8px;align-items:flex-start;font-weight:400;margin-top:12px}
+.calc .chk input{width:auto;margin-top:4px}
+.band{display:inline-block;font-weight:600;color:#fff;background:#7e2a22;border-radius:4px;padding:1px 8px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-inner">
+    <img src="/images/farmer-avatar.png" alt="" class="brand-avatar">
+    <div class="brand-text">
+      <a class="brand" href="/">Homestead Guides</a>
+      <div class="tagline">Free, research-backed how-tos for real backyard homesteaders</div>
+    </div>
+  </div>
+</header>
+<nav class="topnav" aria-label="Topics"><div class="wrap topnav-inner"><a href="/topics/chickens-and-poultry.html">Chickens</a><a href="/topics/goats-sheep-pigs-and-cows.html">Livestock</a><a href="/topics/beekeeping.html">Bees</a><a href="/topics/vegetable-gardening-and-orchard.html">Garden</a><a href="/topics/food-preservation-and-kitchen.html">Preserving</a><a href="/topics/building-and-off-grid.html">Building</a><a href="/tools/" class="on tools">Free Tools</a><a href="/printables.html" class="tools">Printables</a></div></nav>
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/tools/">Free Tools</a> <span class="sep">&rsaquo;</span> <span>Sourdough &amp; Bread Calculator</span></nav>
+  <h1>Sourdough &amp; Bread Calculator: Hydration, Baker&rsquo;s Percentages &amp; Starter Feeding</h1>
+  <p class="dek">Bake by weight with baker&rsquo;s percentages. Pick your hydration, salt and starter (or yeast) and get the grams for any size of loaf; paste in a recipe to see its true hydration with the starter counted; then work out how much starter, flour and water to feed so the starter is ready when you are. Figures from King Arthur Baking and Illinois and Clemson Extension.</p>
+
+  <form class="calc" id="f1" onsubmit="return false">
+    <h2 class="calc-h">1. Make a dough from baker&rsquo;s percentages</h2>
+    <div class="row3">
+      <label>Size the recipe by<select id="sb"><option value="flour">flour weight</option><option value="dough">finished dough weight</option></select></label>
+      <label><span id="amtl">Flour</span><input id="amt" type="number" min="1" step="1" value="500" inputmode="decimal"><span class="hint" id="amth">For one loaf, 500 g of flour is a good start.</span></label>
+      <label>Units<select id="un"><option value="g">grams</option><option value="oz">ounces</option></select></label>
+    </div>
+    <div class="row3" style="margin-top:10px">
+      <label>Loaves<input id="nl" type="number" min="1" step="1" value="1" inputmode="numeric"><span class="hint">The amount above is for each loaf.</span></label>
+      <label>Hydration %<input id="hy" type="number" min="40" max="120" step="1" value="70" inputmode="decimal"><span class="hint">Water &divide; flour. 60% firm, 70% medium, 80%+ wet.</span></label>
+      <label>Salt %<input id="sa" type="number" min="0" max="4" step="0.1" value="2" inputmode="decimal"><span class="hint">About 2% of the flour.</span></label>
+    </div>
+    <div class="row3" style="margin-top:10px">
+      <label>Leavened with<select id="lv"><option value="starter">sourdough</option><option value="yeast">instant yeast</option></select></label>
+      <label id="pw">Starter % of flour<input id="pc" type="number" min="1" max="60" step="1" value="20" inputmode="decimal"><span class="hint">Illinois Extension uses 20%.</span></label>
+      <label id="rw">Starter hydration %<input id="rh" type="number" min="40" max="200" step="5" value="100" inputmode="decimal"><span class="hint">100% = fed with equal weights of flour and water.</span></label>
+      <label id="yw">Instant yeast % of flour<input id="yp" type="number" min="0.1" max="3" step="0.1" value="1.2" inputmode="decimal"><span class="hint">King Arthur&rsquo;s example uses 1.2%.</span></label>
+    </div>
+    <label class="chk" id="cw"><input id="ct" type="checkbox"> <span>Count the starter&rsquo;s own flour and water in the hydration and salt (King Arthur&rsquo;s way). Leave it unticked to write the recipe the way most sourdough recipes do, with the starter listed on its own.</span></label>
+    <details><summary>Flour type for the cup measures (optional)</summary>
+      <div class="row3" style="margin-top:10px">
+        <label>Main flour<select id="ft"><option value="120">bread or all-purpose (120 g a cup)</option><option value="113">whole wheat (113 g a cup)</option><option value="106">rye (106 g a cup)</option></select></label>
+      </div>
+    </details>
+  </form>
+  <div id="out1" aria-live="polite"><noscript><p>Turn on JavaScript to use the calculator. The worked examples further down give the same numbers for real recipes.</p></noscript></div>
+
+  <form class="calc" id="f2" onsubmit="return false">
+    <h2 class="calc-h">2. Check a recipe&rsquo;s hydration</h2>
+    <p class="hint" style="margin-top:0">Type in the weights from any recipe (add all its flours together). Leave starter at 0 for a yeast bread.</p>
+    <div class="row3">
+      <label>Flour<input id="cf" type="number" min="0" step="1" value="600" inputmode="decimal"></label>
+      <label>Water (and other liquid)<input id="cwt" type="number" min="0" step="1" value="462" inputmode="decimal"></label>
+      <label>Units<select id="cun"><option value="g">grams</option><option value="oz">ounces</option></select></label>
+    </div>
+    <div class="row3" style="margin-top:10px">
+      <label>Sourdough starter<input id="cs" type="number" min="0" step="1" value="120" inputmode="decimal"></label>
+      <label>Starter hydration %<input id="crh" type="number" min="40" max="200" step="5" value="100" inputmode="decimal"></label>
+      <label>Salt<input id="csa" type="number" min="0" step="0.5" value="12" inputmode="decimal"></label>
+    </div>
+    <div class="row3" style="margin-top:10px">
+      <label>Hydration I want (optional)<input id="tg" type="number" min="40" max="120" step="1" placeholder="e.g. 72" inputmode="decimal"><span class="hint">True hydration, starter counted.</span></label>
+    </div>
+  </form>
+  <div id="out2" aria-live="polite"></div>
+
+  <form class="calc" id="f3" onsubmit="return false">
+    <h2 class="calc-h">3. How much should I feed my starter?</h2>
+    <div class="row3">
+      <label>Starter the recipe needs<input id="fn" type="number" min="0" step="1" value="100" inputmode="decimal"><span class="hint" id="fnh">Filled in from step 1 when you use starter.</span></label>
+      <label>Extra to keep for next time<input id="fk" type="number" min="0" step="1" value="50" inputmode="decimal"><span class="hint">King Arthur keeps 50 g as the seed for the next feed.</span></label>
+      <label>Feeding ratio (starter : flour : water)<select id="fr"><option value="1">1 : 1 : 1</option><option value="2">1 : 2 : 2</option><option value="4">1 : 4 : 4</option><option value="5">1 : 5 : 5</option><option value="10">1 : 10 : 10</option></select></label>
+    </div>
+  </form>
+  <div id="out3" aria-live="polite"></div>
+
+  <form class="calc" id="f4" onsubmit="return false">
+    <h2 class="calc-h">4. When is the bulk rise done?</h2>
+    <div class="row3">
+      <label>Average dough temperature<input id="dt" type="number" step="0.5" value="72" inputmode="decimal"></label>
+      <label>Units<select id="du"><option value="F">&deg;F</option><option value="C">&deg;C</option></select></label>
+    </div>
+  </form>
+  <div id="out4" aria-live="polite"></div>
+
+  <h2>How the numbers are worked out</h2>
+  <p><strong>Baker&rsquo;s percentages.</strong> The flour is always 100% and every other ingredient is a percentage of the flour&rsquo;s weight (King Arthur). So for 500 g of flour at 70% hydration and 2% salt you need 350 g of water and 10 g of salt. To size a recipe by dough weight instead, divide the dough weight by the sum of the percentages: a 900 g loaf at 70% water, 2% salt and 20% starter needs 900 &divide; 1.92 = about 469 g of flour.</p>
+  <p><strong>True hydration.</strong> A starter fed with equal weights of flour and water (100% hydration) is half flour and half water. King Arthur counts both halves toward the dough&rsquo;s totals; many recipes, Illinois Extension&rsquo;s among them, list the starter on its own and quote water &divide; flour. The calculator shows both. When you tick &ldquo;count the starter&rdquo;, it takes the starter&rsquo;s water away from the water you add, so the whole dough lands on your hydration. King Arthur&rsquo;s example: 500 g of flour, 375 g of water and a 100 g preferment (50 g of each) is 425 g of water over 550 g of flour, <strong>77%</strong>.</p>
+  <p><strong>Starter feeding.</strong> A 1:2:2 feed is one part starter to two parts flour and two parts water by weight, so 250 g of ripe starter takes 50 g of starter, 100 g of flour and 100 g of water. Times to peak are from King Arthur&rsquo;s 2025 test with a mature starter kept at 78&deg;F: about 4 hours at 1:1:1, 8 hours at 1:2:2 and 12 hours at 1:4:4. Clemson Extension treats 1:1:1 as the minimum for ongoing feeds.</p>
+  <p><strong>Bulk rise.</strong> Illinois Extension times bulk fermentation by the dough&rsquo;s average temperature, not the clock: let it rise about 30% at 80&deg;F, 50% at 75&deg;F, 75% at 70&deg;F and 100% (double) at 65&deg;F. Between those points the calculator reads a straight line between the two nearest ones.</p>
+  <div class="callout"><strong>A worked example.</strong> Illinois Extension&rsquo;s white sourdough uses <strong>500 g</strong> of bread flour, <strong>350 g</strong> of water, <strong>100 g</strong> of starter at its peak and <strong>10 g</strong> of salt: 70% hydration and 2% salt as written, with starter at 20% of the flour. Counting the starter&rsquo;s 50 g of flour and 50 g of water, the true hydration is <strong>72.7%</strong> and the dough weighs <strong>960 g</strong>. To have 100 g of ripe starter plus 50 g to keep, feed 50 g of starter with 50 g of flour and 50 g of water (1:1:1) about 4 hours before you mix, if your kitchen is near 78&deg;F.</div>
+
+  <h2>The hydration of real recipes</h2>
+  <p>Three sourdough loaves from University of Illinois Extension, with each starter&rsquo;s flour and water counted (their starter is fed at about 1:1:1, so 100% hydration).</p>
+  <div class="table-scroll"><table class="ref"><tr><th>Recipe</th><th>Flour</th><th>Water</th><th>Starter</th><th>Hydration as written</th><th>True hydration</th><th>Note</th></tr><tr><td><strong>White sourdough loaf</strong><br><span class="sub">Illinois Extension, recipe #3</span></td><td>500 g</td><td>350 g</td><td>100 g</td><td><strong>70%</strong></td><td>72.7%</td><td>bread flour</td></tr><tr><td><strong>Half whole-grain sourdough</strong><br><span class="sub">Illinois Extension, recipe #1</span></td><td>600 g</td><td>462 g</td><td>120 g</td><td><strong>77%</strong></td><td>79.1%</td><td>half whole-grain flour</td></tr><tr><td><strong>Whole wheat sourdough</strong><br><span class="sub">Illinois Extension, recipe #2</span></td><td>600 g</td><td>480 g</td><td>120 g</td><td><strong>80%</strong></td><td>81.8%</td><td>all whole wheat: thirstier flour</td></tr></table></div>
+  <p>And how King Arthur Baking describes hydration across its own breads:</p>
+  <div class="table-scroll"><table class="ref"><tr><th>Bread (King Arthur)</th><th>Hydration</th><th>Dough</th></tr><tr><td>Bagels, pretzels</td><td>low (no % given)</td><td>closed crumb and a chewy bite; too much water can spoil them</td></tr><tr><td>&ldquo;Low&rdquo; hydration</td><td>around 60%</td><td>firm and easy to shape</td></tr><tr><td>Easiest Loaf of Bread</td><td>63%</td><td>medium hydration, &ldquo;stiff&rdquo;</td></tr><tr><td>Baguette</td><td>77%</td><td>open crumb</td></tr><tr><td>Pain de campagne</td><td>80%</td><td>high hydration: &ldquo;often in excess of 80%&rdquo;</td></tr><tr><td>Pan de cristal</td><td>100%</td><td>&ldquo;slack&rdquo;: as much water as flour</td></tr></table></div>
+  <p class="more-calcs"><strong>Other free tools:</strong> <a href="/tools/freezer-beef-pork-calculator.html">Freezer beef &amp; pork calculator</a> <a href="/tools/maple-syrup-calculator.html">Maple syrup calculator</a> <a href="/tools/seed-starting-calculator.html">Seed starting calculator</a> <a href="/tools/">All tools</a></p>
+
+  <div class="cta-box">
+    <h3>Keep the numbers by the starter jar</h3>
+    <p>Our <a href="https://www.etsy.com/listing/4627803364" target="_blank" rel="noopener">Sourdough Starter Chart</a> is a printable for the kitchen wall: a 7-day plan to make a starter, the feeding cycle, signs it is ready, rise targets for bake day, and a feeding log and bake log to fill in. The <a href="https://www.etsy.com/listing/4636465056" target="_blank" rel="noopener">Bread Baking Chart</a> puts yeast and doneness temperatures on one scale, with oven times for ten breads and the baker&rsquo;s math from this page. For recipes, <a href="https://www.etsy.com/listing/4588593395" target="_blank" rel="noopener">The Homestead Bread Book</a> has 23 breads with and without yeast, and the <a href="https://www.etsy.com/listing/4607494495" target="_blank" rel="noopener">Kitchen Conversion Chart</a> turns cups into grams for the recipes you already have.</p>
+    <a class="btn" href="https://www.etsy.com/listing/4627803364" target="_blank" rel="noopener">See the Sourdough Starter Chart &rarr;</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>What is bread hydration?</h3>
+  <p>Hydration is the weight of the water in a dough divided by the weight of the flour, written as a percentage. King Arthur's example: 1,000 g of flour and 750 g of water is a 75% hydration dough, and equal weights of flour and water is 100%. Around 60% is low (a firm dough) and over 80% is high (a wet, slack dough). Whole-grain flours are thirstier, so a whole wheat dough at 75% feels firmer than a white one at 75%.</p>
+  <h3>Do you count the sourdough starter in the hydration?</h3>
+  <p>King Arthur Baking says yes: both the flour and the water in a sourdough starter or preferment count toward the total. Many recipes leave the starter out and quote water divided by flour only. University of Illinois Extension's white sourdough (500 g flour, 350 g water, 100 g starter) is written as 70%; with the starter's 50 g of flour and 50 g of water counted it is 72.7%. The calculator shows both numbers.</p>
+  <h3>How much starter goes in a loaf of sourdough bread?</h3>
+  <p>University of Illinois Extension's three sourdough loaves all use starter at 20% of the flour weight: 100 g of starter for 500 g of flour, or 120 g for 600 g, used at its peak. The Perfect Loaf notes that the share of flour in a preferment can range from about 1% to 50%; less starter means a slower rise.</p>
+  <h3>How much salt goes in bread?</h3>
+  <p>About 2% of the flour weight: 10 g of salt for 500 g of flour in Illinois Extension's sourdough and in King Arthur's baker's math example. The Perfect Loaf gives a typical range of 1.8% to 2.3%. By volume, King Arthur's chart puts table salt at 18 g a tablespoon, so 10 g is a little under 2 teaspoons; the same weight of Diamond Crystal kosher salt takes more than twice the volume.</p>
+  <h3>What sourdough feeding ratio should I use?</h3>
+  <p>A 1:1:1 feed means equal weights of starter, flour and water. In King Arthur's 2025 test at 78°F, a starter fed 1:1:1 peaked in about 4 hours, 1:2:2 in about 8 hours and 1:4:4 in about 12 hours. Pick the ratio that makes the starter peak when you want to mix your dough; a cooler kitchen takes longer.</p>
+  <h3>How many grams is a cup of flour?</h3>
+  <p>King Arthur's ingredient weight chart uses 120 g for a cup of all-purpose or bread flour, 113 g for whole wheat flour, 106 g for rye and 227 g for a cup of water. Cups vary with how you fill them, so weigh when you can.</p>
+  <p>Read the full guides: <a href="/articles/making-a-sourdough-starter-beginners-guide.html">Making a Sourdough Starter</a>, <a href="/articles/baking-bread-at-home-beginners-guide.html">Baking Bread at Home</a> and <a href="/articles/yeast-bread-troubleshooting-beginners-guide.html">Why Didn&rsquo;t My Bread Rise?</a> Never taste raw dough or starter: raw flour is not a ready-to-eat food.</p>
+  <ul class="sources"><li><strong>Sources:</strong></li><li><a href="https://www.kingarthurbaking.com/pro/reference/bakers-percentage" target="_blank" rel="noopener">King Arthur Baking (a baking company), Baker&rsquo;s Percentage (professional reference)</a></li><li><a href="https://www.kingarthurbaking.com/blog/2023/01/11/bread-hydration" target="_blank" rel="noopener">King Arthur Baking, Hydration in bread dough, explained (M. Philip, 2023)</a></li><li><a href="https://www.kingarthurbaking.com/blog/2022/04/28/what-is-bakers-math-and-how-can-i-use-it-in-my-everyday-bread-baking" target="_blank" rel="noopener">King Arthur Baking, What is baker&rsquo;s math? (2022)</a></li><li><a href="https://www.kingarthurbaking.com/blog/2025/03/13/sourdough-feeding-ratios" target="_blank" rel="noopener">King Arthur Baking, Sourdough feeding ratios (H. Dela Cruz, 2025)</a></li><li><a href="https://www.kingarthurbaking.com/recipes/feeding-and-maintaining-your-sourdough-starter-recipe" target="_blank" rel="noopener">King Arthur Baking, Feeding and Maintaining Your Sourdough Starter</a></li><li><a href="https://www.kingarthurbaking.com/learn/ingredient-weight-chart" target="_blank" rel="noopener">King Arthur Baking, Ingredient Weight Chart</a></li><li><a href="https://extension.illinois.edu/media/8392/download" target="_blank" rel="noopener">University of Illinois Extension, Sourdough Bread: 101 (starter and recipes, 2025)</a></li><li><a href="https://hgic.clemson.edu/how-to-make-feed-and-bake-with-a-sourdough-starter-sourdough-101-guide/" target="_blank" rel="noopener">Clemson Cooperative Extension HGIC, Sourdough 101 Guide (J. Hardiman, 2025)</a></li><li><a href="https://www.theperfectloaf.com/reference/introduction-to-bakers-percentages" target="_blank" rel="noopener">The Perfect Loaf (a baking website, M. Leo), Introduction to Baker&rsquo;s Percentages</a></li></ul>
+</main>
+<div id="signup-slot" class="wrap"></div>
+<footer class="site">
+  <div class="wrap">
+    <p class="foot-links"><a href="/">All guides</a> &middot; <a href="/tools/">Free tools</a> &middot; <a href="/free/">Free printables</a> &middot; <a href="/printables.html">All printables</a> &middot; <a href="https://www.etsy.com/shop/TheHomesteadSOPs" target="_blank" rel="noopener">Etsy shop</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    <p>Homestead Guides is an independent resource. Reference data is drawn from university Cooperative Extension and other public sources, linked on each page. Always confirm details for your own climate and animals with your local extension office.</p>
+  </div>
+</footer>
+<script>
+const OZ = 28.349523125, CUP_W = 227, CUP_ST = 234, TSP_SALT = 6, TSP_YEAST = 3;
+const RISE = [[65, 100], [70, 75], [75, 50], [80, 30]];
+const $ = id => document.getElementById(id);
+function num(id) { const v = parseFloat(String($(id).value).replace(',', '.')); return isFinite(v) ? v : null; }
+function q4(x, one, many) { // nearest quarter with its unit, as text
+  const n = Math.round(x * 4), w = Math.floor(n / 4), r = n % 4, F = ['', '&frac14;', '&frac12;', '&frac34;'];
+  if (n === 0) return x > 0.02 ? 'under &frac14; ' + one : '&ndash;';
+  return (w ? w : '') + (w && r ? ' ' : '') + F[r] + ' ' + (n > 4 ? many : one);
+}
+function g(x, u, dec) { // weight in grams -> text in the chosen unit, other unit in brackets
+  if (u === 'oz') return (x / OZ).toFixed(dec ? 2 : 1) + ' oz <span class="v">(' + (dec ? x.toFixed(1) : Math.round(x)) + ' g)</span>';
+  return (dec ? x.toFixed(1) : Math.round(x).toLocaleString('en-US')) + ' g <span class="v">(' + (x / OZ).toFixed(dec ? 2 : 1) + ' oz)</span>';
+}
+function pct(x) { return (Math.round(x * 10) / 10).toString() + '%'; }
+function band(h) {
+  if (h < 60) return ['Low', 'A firm dough. King Arthur puts low hydration around 60%; bagels and pretzels stay on the dry side for a closed, chewy crumb.'];
+  if (h < 70) return ['Medium', 'Easy to knead and shape, with a tighter crumb. King Arthur&rsquo;s Easiest Loaf is 63%, a &ldquo;stiff&rdquo; medium dough.'];
+  if (h < 80) return ['Medium-high', 'Softer and a little sticky, with a more open crumb. Illinois Extension&rsquo;s sourdough loaves are 70% and 77% as written; King Arthur&rsquo;s baguette is 77%.'];
+  return ['High', 'A wet, slack dough, usually built with folds instead of kneading. King Arthur calls 80% and over high; its pan de cristal is 100%.'];
+}
+function recipe() {
+  const u = $('un').value, sb = $('sb').value, lv = $('lv').value, ct = $('ct').checked;
+  $('amtl').textContent = sb === 'flour' ? (ct && lv === 'starter' ? 'Total flour (starter included)' : 'Flour') : 'Finished dough weight';
+  $('amth').textContent = sb === 'flour' ? 'For one loaf, 500 g (17.6 oz) of flour is a good start.' : 'What one loaf of dough should weigh, e.g. 900 g (31.7 oz).';
+  $('pw').style.display = $('rw').style.display = lv === 'starter' ? '' : 'none';
+  $('cw').style.display = lv === 'starter' ? '' : 'none';
+  $('yw').style.display = lv === 'yeast' ? '' : 'none';
+  const a = num('amt'), nl = Math.max(1, Math.round(num('nl') || 1)), h = num('hy'), s = num('sa') || 0;
+  const p = lv === 'starter' ? (num('pc') || 0) / 100 : 0, r = (num('rh') || 100) / 100, y = lv === 'yeast' ? (num('yp') || 0) / 100 : 0;
+  if (!a || a <= 0 || !h) { $('out1').innerHTML = '<div class="result"><p>Enter an amount and a hydration.</p></div>'; return; }
+  const A = (u === 'oz' ? a * OZ : a) * nl, H = h / 100, S = s / 100;
+  let F, W, ST, SA, Y, T;
+  if (ct && lv === 'starter') {
+    T = sb === 'flour' ? A : A / (1 + H + S + y);
+    ST = p * T; const sf = ST / (1 + r), sw = ST - sf;
+    F = T - sf; W = H * T - sw; SA = S * T; Y = 0;
+  } else {
+    F = sb === 'flour' ? A : A / (1 + H + S + p + y);
+    ST = p * F; W = H * F; SA = S * F; Y = y * F;
+  }
+  if (W < 0 || F <= 0) { $('out1').innerHTML = '<div class="result"><p>That much starter already holds more water than the dough needs. Lower the starter % or its hydration.</p></div>'; return; }
+  const tf = F + ST / (1 + r), tw = W + ST * r / (1 + r), D = F + W + ST + SA + Y;
+  const fc = parseFloat($('ft').value);
+  let t = '<div class="table-scroll"><table class="tl"><tr><th>Ingredient</th><th>Weight</th><th>About</th></tr>';
+  t += '<tr class="key"><td>Flour</td><td class="n">' + g(F, u) + '</td><td>' + q4(F / fc, 'cup', 'cups') + '</td></tr>';
+  t += '<tr class="key"><td>Water</td><td class="n">' + g(W, u) + '</td><td>' + q4(W / CUP_W, 'cup', 'cups') + '</td></tr>';
+  if (lv === 'starter') t += '<tr class="key"><td>Sourdough starter, at its peak</td><td class="n">' + g(ST, u) + '</td><td>' + q4(ST / CUP_ST, 'cup', 'cups') + '</td></tr>';
+  t += '<tr class="key"><td>Salt</td><td class="n">' + g(SA, u, true) + '</td><td>' + q4(SA / TSP_SALT, 'tsp', 'tsp') + (SA > 0 ? ' table salt' : '') + '</td></tr>';
+  if (lv === 'yeast') t += '<tr class="key"><td>Instant yeast</td><td class="n">' + g(Y, u, true) + '</td><td>' + q4(Y / TSP_YEAST, 'tsp', 'tsp') + '</td></tr>';
+  t += '<tr><td>Dough' + (nl > 1 ? ' (' + nl + ' loaves, ' + g(D / nl, u) + ' each)' : '') + '</td><td class="n">' + g(D, u) + '</td><td></td></tr></table></div>';
+  const b = band(tw / tf * 100);
+  let h1 = '<div class="result"><p class="big">' + g(F, u) + ' flour + ' + g(W, u) + ' water</p>' + t;
+  h1 += '<p><span class="band">' + b[0] + '</span> ';
+  if (lv === 'starter') h1 += 'Hydration as written (water &divide; flour, starter on its own): <strong>' + pct(W / F * 100) + '</strong>. True hydration with the starter&rsquo;s flour and water counted: <strong>' + pct(tw / tf * 100) + '</strong> (' + g(tw, u) + ' water in ' + g(tf, u) + ' flour). Starter is ' + pct(ST / F * 100) + ' of the flour you add.';
+  else h1 += 'Hydration: <strong>' + pct(W / F * 100) + '</strong>.';
+  h1 += ' ' + b[1] + '</p>';
+  h1 += '<small>Cup and spoon amounts use King Arthur&rsquo;s weight chart and are only a guide; weigh when you can. Whole-grain flours drink more water, so a whole wheat dough feels firmer at the same hydration (King Arthur). Kosher salt is lighter by volume: use the weight.</small></div>';
+  $('out1').innerHTML = h1;
+  if (lv === 'starter' && !$('fn').dataset.touched) { $('fn').value = Math.round(ST); $('fnh').textContent = 'Filled in from step 1 (grams).'; feedCalc(); }
+}
+function checkCalc() {
+  const u = $('cun').value, k = u === 'oz' ? OZ : 1;
+  const F = (num('cf') || 0) * k, W = (num('cwt') || 0) * k, ST = (num('cs') || 0) * k, SA = (num('csa') || 0) * k, r = (num('crh') || 100) / 100;
+  if (!F) { $('out2').innerHTML = '<div class="result"><p>Enter the flour weight from your recipe.</p></div>'; return; }
+  const tf = F + ST / (1 + r), tw = W + ST * r / (1 + r), th = tw / tf * 100, b = band(th);
+  let h = '<div class="result"><p class="big">' + (ST ? 'True hydration ' + pct(th) : 'Hydration ' + pct(th)) + '</p>';
+  h += '<div class="table-scroll"><table class="tl">';
+  if (ST) {
+    h += '<tr><td>Hydration as written (water &divide; flour)</td><td class="n">' + pct(W / F * 100) + '</td></tr>';
+    h += '<tr class="key"><td>True hydration (starter&rsquo;s flour and water counted)</td><td class="n">' + pct(th) + '</td></tr>';
+    h += '<tr><td>Starter, % of the flour</td><td class="n">' + pct(ST / F * 100) + '</td></tr>';
+    h += '<tr><td>Total flour / total water</td><td class="n">' + g(tf, u) + ' / ' + g(tw, u) + '</td></tr>';
+  } else h += '<tr class="key"><td>Hydration (water &divide; flour)</td><td class="n">' + pct(th) + '</td></tr>';
+  if (SA) h += '<tr><td>Salt, % of the ' + (ST ? 'total ' : '') + 'flour</td><td class="n">' + pct(SA / tf * 100) + '</td></tr>';
+  h += '<tr><td>Dough weight</td><td class="n">' + g(F + W + ST + SA, u) + '</td></tr></table></div>';
+  h += '<p><span class="band">' + b[0] + '</span> ' + b[1];
+  if (SA) { const sp = SA / tf * 100; if (sp < 1.8) h += ' Salt is below the usual 1.8 to 2.3% (The Perfect Loaf).'; else if (sp > 2.3) h += ' Salt is above the usual 1.8 to 2.3% (The Perfect Loaf).'; }
+  const tg = num('tg');
+  if (tg) {
+    const need = tg / 100 * tf - ST * r / (1 + r), diff = need - W;
+    h += ' To reach ' + pct(tg) + ' true hydration, use <strong>' + g(Math.max(0, need), u) + '</strong> of water (' + (diff >= 0 ? 'add ' + g(diff, u) : 'hold back ' + g(-diff, u)) + ').';
+    if (need < 0) h += ' The starter alone holds more water than that.';
+  }
+  h += '</p><small>Butter, eggs and oil change how a dough feels, but bakers usually leave them out of the hydration number (King Arthur). Count milk or other liquids with the water if you want them in.</small></div>';
+  $('out2').innerHTML = h;
+}
+const PEAK = {1: 'about 4 hours', 2: 'about 8 hours', 4: 'about 12 hours'};
+function feedCalc() {
+  const n = (num('fn') || 0) + (num('fk') || 0), R = parseFloat($('fr').value);
+  if (!n) { $('out3').innerHTML = '<div class="result"><p>Enter how much starter you need.</p></div>'; return; }
+  const seed = n / (1 + 2 * R), fl = seed * R;
+  let h = '<div class="result"><p class="big">Feed ' + Math.round(seed) + ' g starter + ' + Math.round(fl) + ' g flour + ' + Math.round(fl) + ' g water</p>';
+  h += '<p>That makes about <strong>' + Math.round(n) + ' g</strong> of ripe starter: ' + Math.round(num('fn') || 0) + ' g for the dough and ' + Math.round(num('fk') || 0) + ' g to keep. ';
+  h += PEAK[R] ? 'In King Arthur&rsquo;s test at 78&deg;F a ' + $('fr').options[$('fr').selectedIndex].text.replace(/ /g, '') + ' feed peaked after ' + PEAK[R] + '; ' : 'King Arthur says high ratios like this stretch the time to peak far enough that you may only need to feed once a day; ';
+  h += 'feed it that long before you plan to mix. Use it at its peak, when it has doubled and is full of bubbles; a cooler kitchen takes longer.</p>';
+  h += '<small>Grams only: a starter is weighed, not measured in cups (King Arthur&rsquo;s chart gives 227 to 241 g a cup). Equal weights of flour and water keep the starter at 100% hydration.</small></div>';
+  $('out3').innerHTML = h;
+}
+function riseCalc() {
+  const t0 = num('dt'); if (t0 === null) { $('out4').innerHTML = ''; return; }
+  const F = $('du').value === 'C' ? t0 * 9 / 5 + 32 : t0;
+  let r, note = '';
+  if (F <= RISE[0][0]) { r = RISE[0][1]; if (F < RISE[0][0]) note = ' That is cooler than Illinois&rsquo;s table goes, so expect a long, slow rise.'; }
+  else if (F >= RISE[3][0]) { r = RISE[3][1]; if (F > RISE[3][0]) note = ' That is warmer than Illinois&rsquo;s table goes: watch it closely, it can over-proof.'; }
+  else for (let i = 0; i < 3; i++) { const [a, ra] = RISE[i], [b, rb] = RISE[i + 1]; if (F >= a && F <= b) r = ra + (rb - ra) * (F - a) / (b - a); }
+  const fx = Math.round(F * 10) / 10, cx = Math.round((F - 32) * 5 / 9 * 10) / 10;
+  let h = '<div class="result"><p class="big">Stop the bulk rise at about +' + Math.round(r) + '%</p>';
+  h += '<p>At ' + fx + '&deg;F (' + cx + '&deg;C), Illinois Extension&rsquo;s table puts the end of bulk fermentation at about a <strong>' + Math.round(r) + '%</strong> rise in volume. A straight-sided container with a rubber band at the starting level makes it easy to see.' + note + '</p>';
+  h += '<small>Illinois Extension: 30% at 80&deg;F, 50% at 75&deg;F, 75% at 70&deg;F, double at 65&deg;F. In between, the calculator reads a straight line between the two nearest points.</small></div>';
+  $('out4').innerHTML = h;
+}
+function conv(ids, sel) { // keep the typed weights when the unit changes
+  const to = $(sel).value, from = $(sel).dataset.u || 'g'; if (to === from) return;
+  ids.forEach(id => { const v = num(id); if (v !== null) $(id).value = to === 'oz' ? (v / OZ).toFixed(1) : String(Math.round(v * OZ)); });
+  $(sel).dataset.u = to;
+}
+(function init() {
+  $('un').addEventListener('input', () => conv(['amt'], 'un'));
+  $('cun').addEventListener('input', () => conv(['cf', 'cwt', 'cs', 'csa'], 'cun'));
+  ['sb', 'amt', 'un', 'nl', 'hy', 'sa', 'lv', 'pc', 'rh', 'yp', 'ct', 'ft'].forEach(id => $(id).addEventListener('input', recipe));
+  $('ct').addEventListener('change', recipe);
+  ['cf', 'cwt', 'cun', 'cs', 'crh', 'csa', 'tg'].forEach(id => $(id).addEventListener('input', checkCalc));
+  $('fn').addEventListener('input', () => { $('fn').dataset.touched = '1'; $('fnh').textContent = 'Your own amount (grams).'; feedCalc(); });
+  ['fk', 'fr'].forEach(id => $(id).addEventListener('input', feedCalc));
+  ['dt', 'du'].forEach(id => $(id).addEventListener('input', riseCalc));
+  recipe(); checkCalc(); feedCalc(); riseCalc();
+})();
+</script>
+<script src="/signup.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "75e7aeb0c8584f6683b40a43ce9f6621"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

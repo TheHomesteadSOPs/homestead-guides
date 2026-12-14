@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Much to Plant Per Person: Garden Size Calculator</title>
+<meta name="description" content="Free garden size calculator: how many feet of row, plants and square feet of each vegetable to plant for your family, to eat fresh and to preserve.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Homestead Guides" href="/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homestead Guides">
+<meta property="og:title" content="How Much to Plant Per Person: Garden Size Calculator">
+<meta property="og:description" content="Free garden size calculator: how many feet of row, plants and square feet of each vegetable to plant for your family, to eat fresh and to preserve.">
+<meta property="og:url" content="https://thehomesteadsops.com/tools/how-much-to-plant-calculator.html">
+<meta property="og:image" content="https://thehomesteadsops.com/images/articles/how-much-to-plant-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thehomesteadsops.com/images/heroes/companion-planting-vegetable-garden-beginners-guide.jpg">
+<link rel="canonical" href="https://thehomesteadsops.com/tools/how-much-to-plant-calculator.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thehomesteadsops.com/"}, {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://thehomesteadsops.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "How Much to Plant Calculator", "item": "https://thehomesteadsops.com/tools/how-much-to-plant-calculator.html"}]}, {"@type": "WebApplication", "name": "How Much to Plant Calculator", "url": "https://thehomesteadsops.com/tools/how-much-to-plant-calculator.html", "description": "Free garden size calculator: how many feet of row, plants and square feet of each vegetable to plant for your family, to eat fresh and to preserve.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I plant per person?", "acceptedAnswer": {"@type": "Answer", "text": "Michigan State University's vegetable production chart gives the feet of row one adult needs, for a person who likes that vegetable. To eat fresh: 15 ft of tomatoes, 25 ft of snap beans, 25 ft of sweet corn, 21 ft of potatoes, 12 ft of lettuce, 8 ft of carrots. To can, freeze or store as well, add 23 ft of tomatoes, 30 ft of beans, 50 ft of corn and 50 ft of potatoes. Texas A&M counts some crops in plants instead: 3 tomato plants per person to eat fresh and 5 more to preserve, 3 pepper plants and 2 hills of summer squash."}}, {"@type": "Question", "name": "How big a garden does a family of four need?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on what you grow. For the 12 crops this calculator starts with (tomatoes, snap beans, peppers, cucumbers, summer squash, lettuce, carrots, onions, potatoes, peas, winter squash and broccoli), Michigan State's amounts for a family of four come to about 429 feet of row to eat fresh, or 1,035 feet with enough to preserve. With MSU's spacing between rows, that is roughly 930 square feet for fresh eating and 2,250 square feet with preserving, before paths."}}, {"@type": "Question", "name": "Why is a family of four counted as three adults?", "acceptedAnswer": {"@type": "Answer", "text": "Michigan State's chart notes that a family of four generally needs about three times what one adult needs, because children eat less and some family members will not eat every vegetable. The calculator counts each child as half an adult, which gives the same three for two adults and two children. Switch children to a full adult for teenagers."}}, {"@type": "Question", "name": "How many tomato plants per person?", "acceptedAnswer": {"@type": "Answer", "text": "Texas A&M AgriLife Extension says 3 plants per person to eat fresh and 5 to preserve. K-State Research and Extension gives 3 to 5 plants per person, and University of Missouri Extension 3 to 5 for fresh use and 5 to 10 for processing. In feet of row, Michigan State gives 15 ft per adult fresh and 23 ft more to preserve."}}, {"@type": "Question", "name": "Why do garden planning guides give different amounts?", "acceptedAnswer": {"@type": "Answer", "text": "Each guide is a starting point from one state's yields and eating habits. Potatoes are the clearest example: University of Missouri Extension suggests 50 to 100 ft of row per person, while Michigan State gives 21 ft per adult to eat fresh plus 50 ft to store. Yields also change with your climate, soil, variety and spacing, so keep notes and adjust next year."}}, {"@type": "Question", "name": "Does a raised bed need less space?", "acceptedAnswer": {"@type": "Answer", "text": "Usually, yes. Michigan State's yields assume standard single rows and note that wide rows or trellising usually produce more. Raised beds are planted closer than rows, so the garden space here, worked out from row spacing, is a generous upper limit for a bed garden."}}]}]}</script>
+<style>
+.calc h2.calc-h{margin-top:0;font-size:1.25rem}
+.calc .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 16px}
+.calc .row3 > *{min-width:0}
+.calc .crops{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 16px;margin-top:10px}
+.calc label.crop{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:400;margin:0;padding:4px 0;border-bottom:1px solid #eadfcd}
+.calc label.crop span{min-width:0}
+.calc label.crop select{width:9.5em;flex:0 0 9.5em;margin:0;padding:4px 6px}
+.calc .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.calc .quick button,.result .acts button{font:inherit;font-size:.9rem;padding:7px 12px;border:1px solid var(--terracotta-dk);background:#fff;color:var(--terracotta-dk);border-radius:6px;cursor:pointer}
+.calc .quick button:hover,.result .acts button:hover{background:#f8e9df}
+.result small{display:block;color:#7a6a55;font-size:.85rem;line-height:1.35;margin-top:4px}
+.result .tl td,.result .tl th{padding:6px 8px;vertical-align:top}
+.result .tl td.n{white-space:nowrap;font-weight:600}
+.result .tl .sub,.ref .sub{display:block;font-weight:400;color:#7a6a55;font-size:.85rem}
+.result .tl tr.tot td{background:#f8e9df;font-weight:600}
+.result .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.result .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 12px}
+.result .tile{background:#faf3e6;border-radius:8px;padding:10px 12px}
+.result .tile b{display:block;font-size:1.35rem;color:#7e2a22}
+.table-scroll{overflow-x:auto}
+.ref td,.ref th{padding:6px 8px;vertical-align:top}
+.more-calcs{display:flex;flex-wrap:wrap;gap:8px 14px;margin:6px 0 0}
+@media (max-width:760px){.calc .crops{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.result .tl{min-width:540px} .result .tl .src{display:none} .calc .row3{grid-template-columns:1fr 1fr} .calc .crops{grid-template-columns:1fr} .result .tiles{grid-template-columns:1fr} .result .tl td,.result .tl th{font-size:.88rem;padding:5px 4px} .result .big{font-size:1.45rem}}
+@media print{header.site,nav,footer.site,#signup-slot,.crumbs,.cta-box,form.calc,.acts,.no-print{display:none !important} body{background:#fff}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-inner">
+    <img src="/images/farmer-avatar.png" alt="" class="brand-avatar">
+    <div class="brand-text">
+      <a class="brand" href="/">Homestead Guides</a>
+      <div class="tagline">Free, research-backed how-tos for real backyard homesteaders</div>
+    </div>
+  </div>
+</header>
+<nav class="topnav" aria-label="Topics"><div class="wrap topnav-inner"><a href="/topics/chickens-and-poultry.html">Chickens</a><a href="/topics/goats-sheep-pigs-and-cows.html">Livestock</a><a href="/topics/beekeeping.html">Bees</a><a href="/topics/vegetable-gardening-and-orchard.html">Garden</a><a href="/topics/food-preservation-and-kitchen.html">Preserving</a><a href="/topics/building-and-off-grid.html">Building</a><a href="/tools/" class="on tools">Free Tools</a><a href="/printables.html" class="tools">Printables</a></div></nav>
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/tools/">Free Tools</a> <span class="sep">&rsaquo;</span> <span>How Much to Plant Calculator</span></nav>
+  <h1>How Much to Plant: Vegetable Garden Calculator for Your Family</h1>
+  <p class="dek">Tell it who you are feeding and which vegetables you like, and it works out how many feet of row (and how many plants) to grow of each, to eat fresh or to can, freeze and store as well, plus how much garden space that takes and roughly how much you should harvest. Amounts from Michigan State University, Texas A&amp;M, K-State and University of Missouri Extension.</p>
+
+  <form class="calc" id="f1" onsubmit="return false">
+    <h2 class="calc-h">1. Who are you feeding?</h2>
+    <div class="row3">
+      <label>Adults<input id="ad" type="number" min="0" max="50" step="1" value="2" inputmode="numeric"></label>
+      <label>Children<input id="ch" type="number" min="0" max="50" step="1" value="2" inputmode="numeric"></label>
+      <label>Count each child as<select id="cx"><option value="0.5">half an adult</option><option value="1">a full adult (teens)</option></select></label>
+    </div>
+    <div class="row3" style="margin-top:10px">
+      <label>Units<select id="un"><option value="ft">feet</option><option value="m">metres</option></select></label>
+    </div>
+    <h2 class="calc-h" style="margin-top:18px">2. What will you grow?</h2>
+    <p class="hint" style="margin-top:0">For each vegetable pick <strong>fresh</strong> (eat in season) or <strong>fresh + store</strong> (also enough to can, freeze or keep). Skip the ones nobody eats.</p>
+    <div class="quick"><button type="button" id="qf">Everything picked: fresh</button><button type="button" id="qs">Everything picked: fresh + store</button><button type="button" id="qa">Pick all 28</button><button type="button" id="qc">Clear all</button></div>
+    <div class="crops" id="crops"><label class="crop"><span>Sweet corn</span><select data-k="corn" aria-label="Sweet corn"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Potatoes</span><select data-k="potato" aria-label="Potatoes"><option value="0">skip</option><option value="1" selected>fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Snap beans</span><select data-k="bean" aria-label="Snap beans"><option value="0">skip</option><option value="1" selected>fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Broccoli</span><select data-k="broccoli" aria-label="Broccoli"><option value="0">skip</option><option value="1" selected>fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Peas, shelled</span><select data-k="pea" aria-label="Peas, shelled"><option value="0">skip</option><option value="1" selected>fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Tomatoes</span><select data-k="tomato" aria-label="Tomatoes"><option value="0">skip</option><option value="1" selected>fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Onions, dry</span><select data-k="onion" aria-label="Onions, dry"><option value="0">skip</option><option value="1" selected>fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Carrots</span><select data-k="carrot" aria-label="Carrots"><option value="0">skip</option><option value="1" selected>fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Lettuce</span><select data-k="lettuce" aria-label="Lettuce"><option value="0">skip</option><option value="1" selected>fresh</option></select></label><label class="crop"><span>Beets</span><select data-k="beet" aria-label="Beets"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Cucumbers</span><select data-k="cucumber" aria-label="Cucumbers"><option value="0">skip</option><option value="1" selected>fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Summer squash</span><select data-k="zucchini" aria-label="Summer squash"><option value="0">skip</option><option value="1" selected>fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Peppers</span><select data-k="pepper" aria-label="Peppers"><option value="0">skip</option><option value="1" selected>fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Winter squash</span><select data-k="wsquash" aria-label="Winter squash"><option value="0">skip</option><option value="1" selected>fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Brussels sprouts</span><select data-k="brussels" aria-label="Brussels sprouts"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Asparagus</span><select data-k="asparagus" aria-label="Asparagus"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Cauliflower</span><select data-k="cauliflower" aria-label="Cauliflower"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Cabbage</span><select data-k="cabbage" aria-label="Cabbage"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Muskmelon</span><select data-k="melon" aria-label="Muskmelon"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Okra</span><select data-k="okra" aria-label="Okra"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Garlic</span><select data-k="garlic" aria-label="Garlic"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Turnips</span><select data-k="turnip" aria-label="Turnips"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Watermelons</span><select data-k="watermelon" aria-label="Watermelons"><option value="0" selected>skip</option><option value="1">fresh</option></select></label><label class="crop"><span>Parsnips</span><select data-k="parsnip" aria-label="Parsnips"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Swiss chard</span><select data-k="chard" aria-label="Swiss chard"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Pumpkins</span><select data-k="pumpkin" aria-label="Pumpkins"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label><label class="crop"><span>Eggplant</span><select data-k="eggplant" aria-label="Eggplant"><option value="0" selected>skip</option><option value="1">fresh</option></select></label><label class="crop"><span>Kale</span><select data-k="kale" aria-label="Kale"><option value="0" selected>skip</option><option value="1">fresh</option><option value="2">fresh + store</option></select></label></div>
+  </form>
+  <div id="out" aria-live="polite"><noscript><p>Turn on JavaScript to use the calculator. The table further down gives the same per-adult amounts: multiply by the people you feed.</p></noscript></div>
+
+  <h2>How the calculator works</h2>
+  <ul>
+    <li><strong>Feet of row</strong> come from Michigan State University&rsquo;s vegetable production chart: the amount one adult needs to eat fresh, and the extra to can, freeze or store. They are multiplied by your household, counted in adults.</li>
+    <li><strong>Children:</strong> Michigan State says a family of four needs about three times what one adult needs. Counting each child as half an adult gives the same three for two adults and two children.</li>
+    <li><strong>Garden space</strong> is the row length times Michigan State&rsquo;s spacing between rows for that crop (36 in for tomatoes, 15 in for onions, 72 in for watermelons). Paths are not included, and raised beds planted closer need less.</li>
+    <li><strong>Expected harvest</strong> is Michigan State&rsquo;s pounds (ears for sweet corn) for the same amounts. A good year gives more, a bad one less.</li>
+    <li><strong>Plants and hills</strong> are shown where a guide counts them: Texas A&amp;M for tomatoes, peppers, broccoli, cucumbers and summer squash; K-State ranges for cabbage, cauliflower, Brussels sprouts, eggplant, melons, winter squash and pumpkins. Plants are rounded up.</li>
+  </ul>
+
+  <h2>How much to plant per adult: the full table</h2>
+  <p>Michigan State&rsquo;s amounts for one adult who likes the vegetable, with its spacing between rows, and the plant counts from Texas A&amp;M and K-State. The preserving column is extra, on top of the fresh amount.</p>
+  <div class="table-scroll"><table class="ref"><tr><th>Vegetable</th><th>Eat fresh<br><span class="sub">per adult</span></th><th>Preserve or store<br><span class="sub">per adult, extra</span></th><th>Between rows</th><th>Plants per person</th></tr><tr><td><strong>Sweet corn</strong></td><td>25 ft <span class="sub">(25 ears)</span></td><td>50 ft <span class="sub">(50 ears)</span></td><td>30 in</td><td>&ndash;</td></tr><tr><td><strong>Potatoes</strong></td><td>21 ft <span class="sub">(25 lb)</span></td><td>50 ft <span class="sub">(75 lb)</span></td><td>30 in</td><td>&ndash;</td></tr><tr><td><strong>Snap beans</strong></td><td>25 ft <span class="sub">(15 lb)</span></td><td>30 ft <span class="sub">(18 lb)</span></td><td>21 in</td><td>&ndash;</td></tr><tr><td><strong>Broccoli</strong></td><td>20 ft <span class="sub">(8 lb)</span></td><td>30 ft <span class="sub">(12 lb)</span></td><td>30 in</td><td>4 plants fresh, 8 to preserve <span class="sub">Texas A&amp;M</span></td></tr><tr><td><strong>Peas, shelled</strong></td><td>15 ft <span class="sub">(4.5 lb)</span></td><td>25 ft <span class="sub">(7.5 lb)</span></td><td>15 in</td><td>&ndash;</td></tr><tr><td><strong>Tomatoes</strong></td><td>15 ft <span class="sub">(24 lb)</span></td><td>23 ft <span class="sub">(36 lb)</span></td><td>36 in</td><td>3 plants fresh, 5 to preserve <span class="sub">Texas A&amp;M</span></td></tr><tr><td><strong>Onions, dry</strong></td><td>12 ft <span class="sub">(8 lb)</span></td><td>24 ft <span class="sub">(20 lb)</span></td><td>15 in</td><td>&ndash;</td></tr><tr><td><strong>Carrots</strong></td><td>8 ft <span class="sub">(10 lb)</span></td><td>8 ft <span class="sub">(10 lb)</span></td><td>21 in</td><td>&ndash;</td></tr><tr><td><strong>Lettuce</strong></td><td>12 ft <span class="sub">(6 lb)</span></td><td>&ndash;</td><td>15 in</td><td>&ndash;</td></tr><tr><td><strong>Beets</strong></td><td>4 ft <span class="sub">(3.5 lb)</span></td><td>8 ft <span class="sub">(7.5 lb)</span></td><td>21 in</td><td>&ndash;</td></tr><tr><td><strong>Cucumbers</strong></td><td>4 ft <span class="sub">(8 lb)</span></td><td>5 ft <span class="sub">(10 lb)</span></td><td>48 in</td><td>2 hills fresh, 5 to preserve <span class="sub">Texas A&amp;M</span></td></tr><tr><td><strong>Summer squash</strong></td><td>5 ft <span class="sub">(10 lb)</span></td><td>2 ft <span class="sub">(3 lb)</span></td><td>42 in</td><td>2 hills fresh, 3 to preserve <span class="sub">Texas A&amp;M</span></td></tr><tr><td><strong>Peppers</strong></td><td>3 ft <span class="sub">(3 lb)</span></td><td>3 ft <span class="sub">(3.5 lb)</span></td><td>30 in</td><td>3 plants fresh, 5 to preserve <span class="sub">Texas A&amp;M</span></td></tr><tr><td><strong>Winter squash</strong></td><td>3 ft <span class="sub">(6 lb)</span></td><td>2 ft <span class="sub">(3 lb)</span></td><td>60 in</td><td>1&ndash;3 hills <span class="sub">K-State</span></td></tr><tr><td><strong>Brussels sprouts</strong></td><td>20 ft <span class="sub">(6 lb)</span></td><td>25 ft <span class="sub">(8 lb)</span></td><td>30 in</td><td>2&ndash;5 plants <span class="sub">K-State</span></td></tr><tr><td><strong>Asparagus</strong></td><td>10 ft <span class="sub">(1.5 lb)</span></td><td>35 ft <span class="sub">(5 lb)</span></td><td>36 in</td><td>&ndash;</td></tr><tr><td><strong>Cauliflower</strong></td><td>10 ft <span class="sub">(9 lb)</span></td><td>15 ft <span class="sub">(12 lb)</span></td><td>33 in</td><td>3&ndash;5 plants <span class="sub">K-State</span></td></tr><tr><td><strong>Cabbage</strong></td><td>13 ft <span class="sub">(15 lb)</span></td><td>13 ft <span class="sub">(15 lb)</span></td><td>30 in</td><td>3&ndash;4 plants <span class="sub">K-State</span></td></tr><tr><td><strong>Muskmelon</strong></td><td>9 ft <span class="sub">(10 lb)</span></td><td>3 ft <span class="sub">(2 lb)</span></td><td>48 in</td><td>3&ndash;5 hills <span class="sub">K-State</span></td></tr><tr><td><strong>Okra</strong></td><td>5 ft <span class="sub">(3 lb)</span></td><td>6 ft <span class="sub">(4 lb)</span></td><td>27 in</td><td>&ndash;</td></tr><tr><td><strong>Garlic</strong></td><td>4 ft <span class="sub">(1 lb)</span></td><td>8 ft <span class="sub">(2 lb)</span></td><td>15 in</td><td>&ndash;</td></tr><tr><td><strong>Turnips</strong></td><td>5 ft <span class="sub">(5 lb)</span></td><td>7 ft <span class="sub">(7 lb)</span></td><td>21 in</td><td>&ndash;</td></tr><tr><td><strong>Watermelons</strong></td><td>12 ft <span class="sub">(12 lb)</span></td><td>&ndash;</td><td>72 in</td><td>2&ndash;4 hills <span class="sub">K-State</span></td></tr><tr><td><strong>Parsnips</strong></td><td>6 ft <span class="sub">(3 lb)</span></td><td>6 ft <span class="sub">(3 lb)</span></td><td>21 in</td><td>&ndash;</td></tr><tr><td><strong>Swiss chard</strong></td><td>4 ft <span class="sub">(3 lb)</span></td><td>6 ft <span class="sub">(4.5 lb)</span></td><td>21 in</td><td>&ndash;</td></tr><tr><td><strong>Pumpkins</strong></td><td>4 ft <span class="sub">(10 lb)</span></td><td>3 ft <span class="sub">(8 lb)</span></td><td>60 in</td><td>1&ndash;2 hills <span class="sub">K-State</span></td></tr><tr><td><strong>Eggplant</strong></td><td>3 ft <span class="sub">(4 lb)</span></td><td>&ndash;</td><td>30 in</td><td>2&ndash;3 plants <span class="sub">K-State</span></td></tr><tr><td><strong>Kale</strong></td><td>1 ft <span class="sub">(1 lb)</span></td><td>2 ft <span class="sub">(2 lb)</span></td><td>21 in</td><td>&ndash;</td></tr></table></div>
+  <p class="more-calcs"><strong>Other free tools:</strong> <a href="/tools/seed-starting-calculator.html">Seed starting calculator</a> <a href="/tools/sourdough-bread-calculator.html">Sourdough &amp; bread calculator</a> <a href="/tools/freezer-beef-pork-calculator.html">Freezer beef &amp; pork calculator</a> <a href="/tools/maple-syrup-calculator.html">Maple syrup calculator</a> <a href="/tools/">All tools</a></p>
+
+  <div class="cta-box">
+    <h3>Put the plan on paper</h3>
+    <p>Our <a href="https://www.etsy.com/listing/4639551580" target="_blank" rel="noopener">How Much to Plant Per Person Chart</a> is a printable garden planning chart with the same Michigan State amounts as bars you can read at a glance: 28 crops in feet of row, 13 counted in plants and hills, a family garden calculator to fill in and a seed shopping list. Then time the sowing with the <a href="https://www.etsy.com/listing/4620374179" target="_blank" rel="noopener">Seed Starting Chart</a>, fit it into beds with the <a href="https://www.etsy.com/listing/4624127977" target="_blank" rel="noopener">Raised Bed Planting Chart</a>, and pick neighbours with the <a href="https://www.etsy.com/listing/4627108886" target="_blank" rel="noopener">Companion Planting Chart</a>.</p>
+    <a class="btn" href="https://www.etsy.com/listing/4639551580" target="_blank" rel="noopener">See the How Much to Plant Chart &rarr;</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>How much should I plant per person?</h3>
+  <p>Michigan State University&#x27;s vegetable production chart gives the feet of row one adult needs, for a person who likes that vegetable. To eat fresh: 15 ft of tomatoes, 25 ft of snap beans, 25 ft of sweet corn, 21 ft of potatoes, 12 ft of lettuce, 8 ft of carrots. To can, freeze or store as well, add 23 ft of tomatoes, 30 ft of beans, 50 ft of corn and 50 ft of potatoes. Texas A&amp;M counts some crops in plants instead: 3 tomato plants per person to eat fresh and 5 more to preserve, 3 pepper plants and 2 hills of summer squash.</p>
+  <h3>How big a garden does a family of four need?</h3>
+  <p>It depends on what you grow. For the 12 crops this calculator starts with (tomatoes, snap beans, peppers, cucumbers, summer squash, lettuce, carrots, onions, potatoes, peas, winter squash and broccoli), Michigan State&#x27;s amounts for a family of four come to about 429 feet of row to eat fresh, or 1,035 feet with enough to preserve. With MSU&#x27;s spacing between rows, that is roughly 930 square feet for fresh eating and 2,250 square feet with preserving, before paths.</p>
+  <h3>Why is a family of four counted as three adults?</h3>
+  <p>Michigan State&#x27;s chart notes that a family of four generally needs about three times what one adult needs, because children eat less and some family members will not eat every vegetable. The calculator counts each child as half an adult, which gives the same three for two adults and two children. Switch children to a full adult for teenagers.</p>
+  <h3>How many tomato plants per person?</h3>
+  <p>Texas A&amp;M AgriLife Extension says 3 plants per person to eat fresh and 5 to preserve. K-State Research and Extension gives 3 to 5 plants per person, and University of Missouri Extension 3 to 5 for fresh use and 5 to 10 for processing. In feet of row, Michigan State gives 15 ft per adult fresh and 23 ft more to preserve.</p>
+  <h3>Why do garden planning guides give different amounts?</h3>
+  <p>Each guide is a starting point from one state&#x27;s yields and eating habits. Potatoes are the clearest example: University of Missouri Extension suggests 50 to 100 ft of row per person, while Michigan State gives 21 ft per adult to eat fresh plus 50 ft to store. Yields also change with your climate, soil, variety and spacing, so keep notes and adjust next year.</p>
+  <h3>Does a raised bed need less space?</h3>
+  <p>Usually, yes. Michigan State&#x27;s yields assume standard single rows and note that wide rows or trellising usually produce more. Raised beds are planted closer than rows, so the garden space here, worked out from row spacing, is a generous upper limit for a bed garden.</p>
+  <p>Read the full guides: <a href="/articles/planning-next-years-garden-in-winter-beginners-guide.html">Planning Next Year&rsquo;s Garden in Winter</a>, <a href="/articles/frost-dates-succession-planting-beginners-guide.html">Frost Dates &amp; Succession Planting</a> and <a href="/articles/raised-bed-plant-spacing-beginners-guide.html">Raised Bed Plant Spacing</a>.</p>
+  <ul class="sources"><li><strong>Sources:</strong></li><li><a href="https://www.canr.msu.edu/uploads/files/Table%204.pdf" target="_blank" rel="noopener">Michigan State University, Table 4: Vegetable Production Chart (amount needed for one adult and a family of four, spacing between rows, yield per 100 ft)</a></li><li><a href="https://aggie-horticulture.tamu.edu/vegetable/files/2010/10/E-289_planning.pdf" target="_blank" rel="noopener">Texas A&amp;M AgriLife Extension E-289, Easy Gardening: Planning a Garden (J. Masabni and P. Lillard): Amount to Plant Per Person</a></li><li><a href="https://bookstore.ksre.ksu.edu/item/vegetable-garden-planting-guide-revised_MF315" target="_blank" rel="noopener">K-State Research and Extension MF315, Vegetable Garden Planting Guide (W. Upham and R. McMahon, rev. 2023): Vegetable Yields</a></li><li><a href="https://extension.missouri.edu/publications/g6201" target="_blank" rel="noopener">University of Missouri Extension G6201, Vegetable Planting Calendar: Table 1, Planning and planting guides</a></li></ul>
+</main>
+<div id="signup-slot" class="wrap"></div>
+<footer class="site">
+  <div class="wrap">
+    <p class="foot-links"><a href="/">All guides</a> &middot; <a href="/tools/">Free tools</a> &middot; <a href="/free/">Free printables</a> &middot; <a href="/printables.html">All printables</a> &middot; <a href="https://www.etsy.com/shop/TheHomesteadSOPs" target="_blank" rel="noopener">Etsy shop</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    <p>Homestead Guides is an independent resource. Reference data is drawn from university Cooperative Extension and other public sources, linked on each page. Always confirm details for your own climate and animals with your local extension office.</p>
+  </div>
+</footer>
+<script>
+const D = {"msu":{"corn":["Sweet corn",25,25,50,50,"ears",30],"potato":["Potatoes",25,21,75,50,"lb",30],"bean":["Snap beans",15,25,18,30,"lb",21],"broccoli":["Broccoli",8,20,12,30,"lb",30],"pea":["Peas, shelled",4.5,15,7.5,25,"lb",15],"tomato":["Tomatoes",24,15,36,23,"lb",36],"onion":["Onions, dry",8,12,20,24,"lb",15],"carrot":["Carrots",10,8,10,8,"lb",21],"lettuce":["Lettuce",6,12,null,null,"lb",15],"beet":["Beets",3.5,4,7.5,8,"lb",21],"cucumber":["Cucumbers",8,4,10,5,"lb",48],"zucchini":["Summer squash",10,5,3,2,"lb",42],"pepper":["Peppers",3,3,3.5,3,"lb",30],"wsquash":["Winter squash",6,3,3,2,"lb",60],"brussels":["Brussels sprouts",6,20,8,25,"lb",30],"asparagus":["Asparagus",1.5,10,5,35,"lb",36],"cauliflower":["Cauliflower",9,10,12,15,"lb",33],"cabbage":["Cabbage",15,13,15,13,"lb",30],"melon":["Muskmelon",10,9,2,3,"lb",48],"okra":["Okra",3,5,4,6,"lb",27],"garlic":["Garlic",1,4,2,8,"lb",15],"turnip":["Turnips",5,5,7,7,"lb",21],"watermelon":["Watermelons",12,12,null,null,"lb",72],"parsnip":["Parsnips",3,6,3,6,"lb",21],"chard":["Swiss chard",3,4,4.5,6,"lb",21],"pumpkin":["Pumpkins",10,4,8,3,"lb",60],"eggplant":["Eggplant",4,3,null,null,"lb",30],"kale":["Kale",1,1,2,2,"lb",21]},"order":["corn","potato","bean","broccoli","pea","tomato","onion","carrot","lettuce","beet","cucumber","zucchini","pepper","wsquash","brussels","asparagus","cauliflower","cabbage","melon","okra","garlic","turnip","watermelon","parsnip","chard","pumpkin","eggplant","kale"],"tam":{"tomato":[3,5,"plants"],"pepper":[3,5,"plants"],"broccoli":[4,8,"plants"],"zucchini":[2,3,"hills"],"cucumber":[2,5,"hills"]},"ksu":{"cabbage":[3,4,"plants"],"cauliflower":[3,5,"plants"],"brussels":[2,5,"plants"],"eggplant":[2,3,"plants"],"melon":[3,5,"hills"],"watermelon":[2,4,"hills"],"wsquash":[1,3,"hills"],"pumpkin":[1,2,"hills"]}};
+const $ = id => document.getElementById(id);
+const FT_M = 0.3048, SQFT_M2 = 0.09290304;
+function num(id) { const v = parseFloat(String($(id).value).replace(',', '.')); return isFinite(v) && v > 0 ? v : 0; }
+function r1(x) { return (Math.round(x * 10) / 10).toLocaleString('en-US'); }
+function r0(x) { return Math.round(x).toLocaleString('en-US'); }
+function len(ft, u) { return u === 'm' ? r1(ft * FT_M) + ' m' : r0(ft) + ' ft'; }
+function area(sq, u) { return u === 'm' ? r0(sq * SQFT_M2) + ' m&sup2;' : r0(sq) + ' sq ft'; }
+function plot(sq, u) { // a plot about 4:3 with the same area, rounded to whole units
+  if (u === 'm') { const a = sq * SQFT_M2, w = Math.max(1, Math.round(Math.sqrt(a * 3 / 4))); return w + ' &times; ' + Math.max(1, Math.round(a / w)) + ' m'; }
+  const w = Math.max(1, Math.round(Math.sqrt(sq * 3 / 4))); return w + ' &times; ' + Math.max(1, Math.round(sq / w)) + ' ft';
+}
+function harvest(x, unit) { return (unit === 'ears' ? r0(x) + ' ears' : r0(x) + ' lb'); }
+function calc() {
+  const adults = num('ad'), kids = num('ch'), cx = parseFloat($('cx').value), u = $('un').value;
+  const eq = adults + kids * cx;
+  const rows = []; let tf = 0, ts = 0, ta = 0, lb = 0, ears = 0, list = [];
+  document.querySelectorAll('#crops select').forEach(s => {
+    const mode = +s.value; if (!mode) return;
+    const k = s.dataset.k, [label, fa, ff, sa, sf, unit, sp] = D.msu[k];
+    const fFt = ff * eq, sFt = mode === 2 && sf ? sf * eq : 0, ft = fFt + sFt, sq = ft * sp / 12;
+    const h = fa * eq + (mode === 2 && sa ? sa * eq : 0);
+    tf += fFt; ts += sFt; ta += sq; if (unit === 'ears') ears += h; else lb += h;
+    let cnt = '';
+    if (D.tam[k]) { const [a, b, w] = D.tam[k]; cnt = Math.ceil(a * eq) + ' ' + w + ' fresh' + (mode === 2 ? ' + ' + Math.ceil(b * eq) + ' to preserve' : '') + '<span class="sub src">Texas A&amp;M: ' + a + ' fresh, ' + b + ' to preserve, per person</span>'; }
+    else if (D.ksu[k]) { const [a, b, w] = D.ksu[k]; cnt = Math.ceil(a * eq) + '&ndash;' + Math.ceil(b * eq) + ' ' + w + '<span class="sub src">K-State: ' + a + '&ndash;' + b + ' per person</span>'; }
+    rows.push('<tr><td><strong>' + label + '</strong><span class="sub">' + (mode === 2 ? 'fresh + store' : 'fresh') + '</span></td><td class="n">' + len(ft, u) + (sFt ? '<span class="sub">' + len(fFt, u) + ' + ' + len(sFt, u) + '</span>' : '') + '</td><td>' + (cnt || '&ndash;') + '</td><td class="n">' + area(sq, u) + '<span class="sub">rows ' + sp + ' in apart</span></td><td class="n">' + harvest(h, unit) + '</td></tr>');
+    list.push(label + ': ' + len(ft, u).replace('&sup2;', '2') + ' of row' + (sFt ? ' (' + len(fFt, u) + ' fresh + ' + len(sFt, u) + ' to store)' : ' (fresh)') + (cnt ? ', ' + cnt.replace(/<span class="sub src">.*<\/span>/, '').replace(/&ndash;/g, '-') : ''));
+  });
+  let o = '<div class="result">';
+  if (eq <= 0) o += '<p class="big">Add at least one person</p><p>Enter the adults and children you are growing for.</p>';
+  else if (!rows.length) o += '<p class="big">Pick some vegetables</p><p>Choose fresh or fresh + store for at least one crop above.</p>';
+  else {
+    const who = r1(eq) + (eq === 1 ? ' adult' : ' adults') + (kids ? ' (counting ' + r0(kids) + (kids === 1 ? ' child' : ' children') + ' as ' + (cx === 1 ? 'full adults' : 'half an adult each') + ')' : '');
+    o += '<p class="big">' + len(tf + ts, u) + ' of row, about ' + area(ta, u) + '</p>';
+    o += '<p>For ' + who + ', ' + rows.length + (rows.length === 1 ? ' vegetable' : ' vegetables') + ': ' + len(tf, u) + ' of row to eat fresh' + (ts ? ' and ' + len(ts, u) + ' more to preserve' : '') + '. That garden space is about a <strong>' + plot(ta, u) + '</strong> plot, before paths.</p>';
+    o += '<div class="tiles"><div class="tile"><b>' + len(tf + ts, u) + '</b>of row in total</div><div class="tile"><b>' + area(ta, u) + '</b>garden space (rows plus the space between them)</div><div class="tile"><b>' + (lb ? r0(lb) + ' lb' : '') + (lb && ears ? ' + ' : '') + (ears ? r0(ears) + ' ears' : '') + '</b>expected harvest</div></div>';
+    o += '<div class="table-scroll"><table class="tl"><tr><th>Vegetable</th><th>Row to plant</th><th>Plants or hills</th><th>Garden space</th><th>Harvest</th></tr>' + rows.join('') + '<tr class="tot"><td>Total</td><td class="n">' + len(tf + ts, u) + '</td><td></td><td class="n">' + area(ta, u) + '</td><td class="n">' + (lb ? r0(lb) + ' lb' : '') + (lb && ears ? ' + ' : '') + (ears ? r0(ears) + ' ears' : '') + '</td></tr></table></div>';
+    o += '<small>Michigan State&rsquo;s amounts are for people who like that vegetable, with standard rows; wide rows, trellises and raised beds usually give more from less space. Grow a little less of anything new to you, keep notes, and adjust next year.</small>';
+    o += '<div class="acts"><button type="button" id="cp">Copy my planting list</button><button type="button" id="pr">Print</button><span id="cpm" class="hint"></span></div>';
+  }
+  o += '</div>';
+  $('out').innerHTML = o;
+  if ($('cp')) {
+    const txt = 'How much to plant for ' + r1(eq) + ' adults (thehomesteadsops.com)\n' + list.join('\n') + '\nTotal: ' + len(tf + ts, u) + ' of row, about ' + area(ta, u).replace('&sup2;', '2') + '.';
+    $('cp').onclick = () => { const done = () => $('cpm').textContent = 'Copied.'; if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, () => $('cpm').textContent = 'Copy failed: select the table instead.'); else $('cpm').textContent = 'Copy is not available here: select the table instead.'; };
+    $('pr').onclick = () => window.print();
+  }
+}
+function setAll(fn) { document.querySelectorAll('#crops select').forEach(fn); calc(); }
+(function init() {
+  ['ad', 'ch', 'cx', 'un'].forEach(id => $(id).addEventListener('input', calc));
+  document.querySelectorAll('#crops select').forEach(s => s.addEventListener('input', calc));
+  $('qf').onclick = () => setAll(s => { if (s.value !== '0') s.value = '1'; });
+  $('qs').onclick = () => setAll(s => { if (s.value !== '0') s.value = s.querySelector('option[value="2"]') ? '2' : '1'; });
+  $('qa').onclick = () => setAll(s => { if (s.value === '0') s.value = '1'; });
+  $('qc').onclick = () => setAll(s => { s.value = '0'; });
+  calc();
+})();
+</script>
+<script src="/signup.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "75e7aeb0c8584f6683b40a43ce9f6621"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
