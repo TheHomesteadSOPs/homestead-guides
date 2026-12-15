@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hatch Date Calculator: Chicken, Duck, Quail &amp; Turkey Eggs</title>
+<meta name="description" content="Free hatch date calculator: hatch day, candling, lockdown and brooder dates for chicken, duck, quail, turkey, goose and guinea eggs, and your hatch rate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Homestead Guides" href="/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homestead Guides">
+<meta property="og:title" content="Hatch Date Calculator: Chicken, Duck, Quail &amp; Turkey Eggs">
+<meta property="og:description" content="Free hatch date calculator: hatch day, candling, lockdown and brooder dates for chicken, duck, quail, turkey, goose and guinea eggs, and your hatch rate.">
+<meta property="og:url" content="https://thehomesteadsops.com/tools/hatch-date-calculator.html">
+<meta property="og:image" content="https://thehomesteadsops.com/images/articles/hatch-date-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thehomesteadsops.com/images/heroes/incubating-hatching-eggs-beginners-guide.jpg">
+<link rel="canonical" href="https://thehomesteadsops.com/tools/hatch-date-calculator.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thehomesteadsops.com/"}, {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://thehomesteadsops.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Hatch Date Calculator", "item": "https://thehomesteadsops.com/tools/hatch-date-calculator.html"}]}, {"@type": "WebApplication", "name": "Hatch Date Calculator", "url": "https://thehomesteadsops.com/tools/hatch-date-calculator.html", "description": "Free hatch date calculator: hatch day, candling, lockdown and brooder dates for chicken, duck, quail, turkey, goose and guinea eggs, and your hatch rate.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does it take chicken eggs to hatch?", "acceptedAnswer": {"@type": "Answer", "text": "21 days. Mississippi State, Oklahoma State and Kentucky Extension all give 21 days for chicken eggs. Count the day you set the eggs as day 0: eggs set on a Sunday hatch on the Sunday three weeks later, and you stop turning them on day 18, the Thursday before."}}, {"@type": "Question", "name": "When do I stop turning the eggs?", "acceptedAnswer": {"@type": "Answer", "text": "For the last 3 days before the hatch (Mississippi State; LSU AgCenter). That is day 18 for chicken eggs, day 25 for duck, turkey, goose, guinea and peafowl eggs, day 31 for Muscovy duck eggs, day 21 for pheasant, day 20 for bobwhite quail and chukar, and day 15 for coturnix quail. This is also when you raise the humidity and stop opening the incubator, often called lockdown."}}, {"@type": "Question", "name": "What temperature and humidity should my incubator be?", "acceptedAnswer": {"@type": "Answer", "text": "For a forced-air incubator (one with a fan), Mississippi State gives 100°F for chicken eggs and 99°F for turkey, goose and peafowl eggs; LSU AgCenter gives 99.5°F, plus or minus half a degree. A still-air incubator needs 2 to 3°F more, measured at the height of the tops of the eggs. For humidity, Mississippi State gives a wet-bulb reading of 85 to 87°F for chicken eggs (about 54 to 59% relative humidity), raised to 90°F (about 68%) for the last 3 days; LSU AgCenter gives 58%, then 65 to 70% at the hatch. Your incubator's manual comes first."}}, {"@type": "Question", "name": "How long can I store eggs before incubating them?", "acceptedAnswer": {"@type": "Answer", "text": "Less than 10 days (LSU AgCenter; Utah State says up to 10 days). LSU AgCenter stores them large end up at 55 to 65°F and about 75% humidity, turns eggs kept more than a week, and lets them warm to room temperature for 4 to 8 hours before they go into the incubator."}}, {"@type": "Question", "name": "My eggs are past their hatch date. Should I wait?", "acceptedAnswer": {"@type": "Answer", "text": "Give them a little longer. Mississippi State notes that an incubator running slightly cool does not kill the eggs but stretches the incubation time. Utah State says a chick that has not hatched one or two days after the hatching period will likely not survive. The calculator's last row shows that date for your eggs."}}]}]}</script>
+<style>
+.calc h2.calc-h{margin-top:0;font-size:1.25rem}
+.calc .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 16px}
+.calc .row3 > *{min-width:0}
+.result small{display:block;color:#7a6a55;font-size:.85rem;line-height:1.35;margin-top:4px}
+.result .tl td,.result .tl th{padding:6px 8px;vertical-align:top}
+.result .tl td.d{white-space:nowrap;font-weight:600}
+.result .tl tr.key td{background:#f8e9df}
+.result .tl tr.br td{background:#fbf3e4}
+.result .tl .day{display:block;font-weight:400;color:#7a6a55;font-size:.85rem}
+.result .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.result .acts button{font:inherit;font-size:.9rem;padding:7px 12px;border:1px solid var(--terracotta-dk);background:#fff;color:var(--terracotta-dk);border-radius:6px;cursor:pointer}
+.result .acts button:hover{background:#f8e9df}
+.result .status{font-weight:600}
+.result .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:.6em 0}
+.result .stats div{background:#fff;border-radius:6px;padding:10px 12px}
+.result .stats b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:1.5rem;color:var(--terracotta-dk)}
+.table-scroll{overflow-x:auto}
+.gc td,.gc th{padding:5px 8px}
+.gc.sp td small{color:#7a6a55}
+.gc.sp{min-width:680px}
+@media (max-width:600px){.result .tl td,.result .tl th{font-size:.88rem;padding:5px 5px} .result .tl td.d{white-space:normal} .calc .row3{grid-template-columns:1fr 1fr} .result .big{font-size:1.45rem} .result .stats{grid-template-columns:1fr}}
+@media print{header.site,nav,footer.site,#signup-slot,.no-print,.crumbs,.dek,main > :not(#out1){display:none !important} #out1 .acts{display:none} body{background:#fff}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-inner">
+    <img src="/images/farmer-avatar.png" alt="" class="brand-avatar">
+    <div class="brand-text">
+      <a class="brand" href="/">Homestead Guides</a>
+      <div class="tagline">Free, research-backed how-tos for real backyard homesteaders</div>
+    </div>
+  </div>
+</header>
+<nav class="topnav" aria-label="Topics"><div class="wrap topnav-inner"><a href="/topics/chickens-and-poultry.html">Chickens</a><a href="/topics/goats-sheep-pigs-and-cows.html">Livestock</a><a href="/topics/beekeeping.html">Bees</a><a href="/topics/vegetable-gardening-and-orchard.html">Garden</a><a href="/topics/food-preservation-and-kitchen.html">Preserving</a><a href="/topics/building-and-off-grid.html">Building</a><a href="/tools/" class="on tools">Free Tools</a><a href="/printables.html" class="tools">Printables</a></div></nav>
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/tools/">Free Tools</a> <span class="sep">&rsaquo;</span> <span>Hatch Date Calculator</span></nav>
+  <h1>Hatch Date Calculator: Chicken, Duck, Quail &amp; Turkey Eggs</h1>
+  <p class="dek">Pick your birds and the day the eggs go into the incubator, and get the hatch date plus a dated plan for the whole incubation: the temperature and humidity to run, when to candle, the day to stop turning and lock down, when to switch the brooder on, and a week-by-week brooder schedule for chicks. A second calculator counts back from the day you want chicks, and a third works out your hatch rate. Figures for 11 kinds of poultry from Mississippi State, Utah State, Oklahoma State, Kentucky and Penn State Extension and LSU AgCenter.</p>
+
+  <form class="calc" id="one" onsubmit="return false">
+    <h2 class="calc-h">1. When will my eggs hatch?</h2>
+    <div class="row3">
+      <label>Birds<select id="sp1"><option value="chicken">Chicken (21 days)</option><option value="duck">Duck (most breeds) (28 days)</option><option value="muscovy">Muscovy duck (35 to 37 days)</option><option value="turkey">Turkey (28 days)</option><option value="goose">Goose (28 to 34 days)</option><option value="guinea">Guinea fowl (28 days)</option><option value="coturnix">Coturnix (Japanese) quail (17 days)</option><option value="bobwhite">Bobwhite quail (23 to 24 days)</option><option value="pheasant">Pheasant (23 to 28 days)</option><option value="chukar">Chukar partridge (23 to 24 days)</option><option value="peafowl">Peafowl (28 to 30 days)</option></select></label>
+      <label>Day the eggs go in<input id="sd" type="date" required><span class="hint">Day 0. Eggs set on a Sunday hatch on a Sunday.</span></label>
+      <label>Incubator<select id="inc"><option value="f">Forced-air (has a fan)</option><option value="s">Still-air (no fan)</option></select></label>
+    </div>
+  </form>
+  <div id="out1" aria-live="polite"><noscript><p>Turn on JavaScript to use the calculator. The tables below give the days to hatch for 11 kinds of poultry and hatch dates for eggs set on the 1st and 15th of January to June.</p></noscript></div>
+
+  <form class="calc" id="two" onsubmit="return false">
+    <h2 class="calc-h">2. Want chicks on a certain day? Count back</h2>
+    <div class="row">
+      <label>Birds<select id="sp2"><option value="chicken">Chicken (21 days)</option><option value="duck">Duck (most breeds) (28 days)</option><option value="muscovy">Muscovy duck (35 to 37 days)</option><option value="turkey">Turkey (28 days)</option><option value="goose">Goose (28 to 34 days)</option><option value="guinea">Guinea fowl (28 days)</option><option value="coturnix">Coturnix (Japanese) quail (17 days)</option><option value="bobwhite">Bobwhite quail (23 to 24 days)</option><option value="pheasant">Pheasant (23 to 28 days)</option><option value="chukar">Chukar partridge (23 to 24 days)</option><option value="peafowl">Peafowl (28 to 30 days)</option></select></label>
+      <label>Day you want them to hatch<input id="tgt" type="date" required><span class="hint">A weekend, the start of a school project, or a few weeks before the weather warms up.</span></label>
+    </div>
+  </form>
+  <div id="out2" aria-live="polite"></div>
+
+  <form class="calc" id="three" onsubmit="return false">
+    <h2 class="calc-h">3. How did my hatch go?</h2>
+    <div class="row3">
+      <label>Eggs set<input id="n0" type="number" min="1" max="10000" step="1" value="24"></label>
+      <label>Clear at candling<input id="n1" type="number" min="0" max="10000" step="1" value="3"><span class="hint">Infertile eggs: no veins, no dark spot.</span></label>
+      <label>Hatched<input id="n2" type="number" min="0" max="10000" step="1" value="18"></label>
+    </div>
+  </form>
+  <div id="out3" aria-live="polite"></div>
+
+  <h2>Days to hatch, turning and incubator settings</h2>
+  <p>From the Mississippi State University Extension incubation table, which Utah State's 4-H hatching guide also uses. Temperatures are for a forced-air incubator; add 2 to 3&deg;F for a still-air one and measure at the height of the tops of the eggs. Mississippi State gives humidity as a wet-bulb reading; the percentages are our conversion at that temperature. Guides differ by a day or two on several birds, so the other extension figures are shown too (OSU is Oklahoma State, Kentucky is the University of Kentucky's ASC-195, Penn State is its 4-H embryology guide).</p>
+  <div class="table-scroll"><table class="gc sp"><tr><th>Bird</th><th>Days to hatch</th><th>Other extension figures (days)</th><th>Stop turning</th><th>Forced-air temp.</th><th>Humidity to lockdown</th><th>Humidity for the hatch</th></tr><tr><td>Chicken</td><td class="num">21</td><td>OSU 21, Kentucky 21</td><td class="num">Day 18</td><td class="num">100&deg;F</td><td>85&ndash;87&deg;F wet bulb<br><small>about 54&ndash;59%</small></td><td>90&deg;F wet bulb<br><small>about 68%</small></td></tr><tr><td>Duck (most breeds)</td><td class="num">28</td><td>OSU 28, Kentucky 28</td><td class="num">Day 25</td><td class="num">100&deg;F</td><td>85&ndash;86&deg;F wet bulb<br><small>about 54&ndash;57%</small></td><td>90&deg;F wet bulb<br><small>about 68%</small></td></tr><tr><td>Muscovy duck</td><td class="num">35 to 37</td><td>OSU 36, Kentucky 35, Penn State 35</td><td class="num">Day 31</td><td class="num">100&deg;F</td><td>85&ndash;86&deg;F wet bulb<br><small>about 54&ndash;57%</small></td><td>90&deg;F wet bulb<br><small>about 68%</small></td></tr><tr><td>Turkey</td><td class="num">28</td><td>OSU 28, Kentucky 28</td><td class="num">Day 25</td><td class="num">99&deg;F</td><td>84&ndash;86&deg;F wet bulb<br><small>about 54&ndash;59%</small></td><td>90&deg;F wet bulb<br><small>about 70%</small></td></tr><tr><td>Goose</td><td class="num">28 to 34</td><td>OSU 32, Kentucky 28 to 32, Penn State 28 to 33</td><td class="num">Day 25</td><td class="num">99&deg;F</td><td>86&ndash;88&deg;F wet bulb<br><small>about 59&ndash;64%</small></td><td>90&deg;F wet bulb<br><small>about 70%</small></td></tr><tr><td>Guinea fowl</td><td class="num">28</td><td>OSU 27, Kentucky 28, Penn State 27 to 28</td><td class="num">Day 25</td><td class="num">100&deg;F</td><td>85&ndash;87&deg;F wet bulb<br><small>about 54&ndash;59%</small></td><td>90&deg;F wet bulb<br><small>about 68%</small></td></tr><tr><td>Coturnix (Japanese) quail</td><td class="num">17</td><td>OSU 16, Penn State 16 to 18</td><td class="num">Day 15</td><td class="num">100&deg;F</td><td>85&ndash;86&deg;F wet bulb<br><small>about 54&ndash;57%</small></td><td>90&deg;F wet bulb<br><small>about 68%</small></td></tr><tr><td>Bobwhite quail</td><td class="num">23 to 24</td><td>OSU 23, Kentucky 24, Penn State 23 to 24</td><td class="num">Day 20</td><td class="num">100&deg;F</td><td>84&ndash;87&deg;F wet bulb<br><small>about 51&ndash;59%</small></td><td>90&deg;F wet bulb<br><small>about 68%</small></td></tr><tr><td>Pheasant</td><td class="num">23 to 28</td><td>OSU 23, Kentucky 24 (ringneck), Penn State 24 to 26</td><td class="num">Day 21</td><td class="num">100&deg;F</td><td>86&ndash;88&deg;F wet bulb<br><small>about 57&ndash;62%</small></td><td>92&deg;F wet bulb<br><small>about 74%</small></td></tr><tr><td>Chukar partridge</td><td class="num">23 to 24</td><td>Kentucky 24, Penn State 23 to 24</td><td class="num">Day 20</td><td class="num">100&deg;F</td><td>81&ndash;83&deg;F wet bulb<br><small>about 44&ndash;49%</small></td><td>90&deg;F wet bulb<br><small>about 68%</small></td></tr><tr><td>Peafowl</td><td class="num">28 to 30</td><td>OSU 29, Kentucky 28</td><td class="num">Day 25</td><td class="num">99&deg;F</td><td>84&ndash;86&deg;F wet bulb<br><small>about 54&ndash;59%</small></td><td>90&deg;F wet bulb<br><small>about 70%</small></td></tr></table></div>
+
+  <h2>Hatch dates for eggs set on the 1st and 15th</h2>
+  <p>For the 2027 spring hatching season: chicken eggs hatch in 21 days, duck (not Muscovy) and turkey eggs in 28, and coturnix quail eggs in 17. Use calculator 1 above for any other day or bird.</p>
+  <div class="table-scroll"><table class="gc"><tr><th>Eggs set</th><th>Chicken lockdown</th><th>Chicks hatch</th><th>Duck &amp; turkey lockdown</th><th>Ducklings &amp; poults hatch</th><th>Coturnix quail hatch</th></tr><tr><td>Jan 1</td><td>Jan 19</td><td>Jan 22</td><td>Jan 26</td><td>Jan 29</td><td>Jan 18</td></tr><tr><td>Jan 15</td><td>Feb 2</td><td>Feb 5</td><td>Feb 9</td><td>Feb 12</td><td>Feb 1</td></tr><tr><td>Feb 1</td><td>Feb 19</td><td>Feb 22</td><td>Feb 26</td><td>Mar 1</td><td>Feb 18</td></tr><tr><td>Feb 15</td><td>Mar 5</td><td>Mar 8</td><td>Mar 12</td><td>Mar 15</td><td>Mar 4</td></tr><tr><td>Mar 1</td><td>Mar 19</td><td>Mar 22</td><td>Mar 26</td><td>Mar 29</td><td>Mar 18</td></tr><tr><td>Mar 15</td><td>Apr 2</td><td>Apr 5</td><td>Apr 9</td><td>Apr 12</td><td>Apr 1</td></tr><tr><td>Apr 1</td><td>Apr 19</td><td>Apr 22</td><td>Apr 26</td><td>Apr 29</td><td>Apr 18</td></tr><tr><td>Apr 15</td><td>May 3</td><td>May 6</td><td>May 10</td><td>May 13</td><td>May 2</td></tr><tr><td>May 1</td><td>May 19</td><td>May 22</td><td>May 26</td><td>May 29</td><td>May 18</td></tr><tr><td>May 15</td><td>Jun 2</td><td>Jun 5</td><td>Jun 9</td><td>Jun 12</td><td>Jun 1</td></tr><tr><td>Jun 1</td><td>Jun 19</td><td>Jun 22</td><td>Jun 26</td><td>Jun 29</td><td>Jun 18</td></tr><tr><td>Jun 15</td><td>Jul 3</td><td>Jul 6</td><td>Jul 10</td><td>Jul 13</td><td>Jul 2</td></tr></table></div>
+
+  <div class="cta-box">
+    <h3>Pin the whole hatch up beside the incubator</h3>
+    <p>The <a href="https://www.etsy.com/listing/4623372450" target="_blank" rel="noopener">Egg Incubation Chart</a> is a 7-page printable: days to hatch and the stop-turning day for 10 kinds of poultry, incubator settings with a wet-bulb to humidity table, a drawn 21-day hatch calendar, candling pictures and troubleshooting, a brooder temperature chart, a hatch log and a daily incubator record. Building a brooder for the chicks? The <a href="https://www.etsy.com/listing/4640347262" target="_blank" rel="noopener">Chick Brooder Plans</a> show a draft-proof brooder box for 14 chicks with a hanging lamp stand, cut from one sheet of plywood. To choose breeds and plan your chick order, see the <a href="https://www.etsy.com/listing/4621278826" target="_blank" rel="noopener">Chicken Breed Chart</a>; for quail, the <a href="https://www.etsy.com/listing/4593426027" target="_blank" rel="noopener">Meat Quail Guide</a>; or browse every <a href="https://www.etsy.com/shop/TheHomesteadSOPs?section_id=61642029" target="_blank" rel="noopener">chicken and poultry printable</a>.</p>
+    <a class="btn" href="https://www.etsy.com/listing/4623372450" target="_blank" rel="noopener">See the Egg Incubation Chart &rarr;</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>How long does it take chicken eggs to hatch?</h3>
+  <p>21 days. Mississippi State, Oklahoma State and Kentucky Extension all give 21 days for chicken eggs. Count the day you set the eggs as day 0: eggs set on a Sunday hatch on the Sunday three weeks later, and you stop turning them on day 18, the Thursday before.</p>
+  <h3>When do I stop turning the eggs?</h3>
+  <p>For the last 3 days before the hatch (Mississippi State; LSU AgCenter). That is day 18 for chicken eggs, day 25 for duck, turkey, goose, guinea and peafowl eggs, day 31 for Muscovy duck eggs, day 21 for pheasant, day 20 for bobwhite quail and chukar, and day 15 for coturnix quail. This is also when you raise the humidity and stop opening the incubator, often called lockdown.</p>
+  <h3>What temperature and humidity should my incubator be?</h3>
+  <p>For a forced-air incubator (one with a fan), Mississippi State gives 100°F for chicken eggs and 99°F for turkey, goose and peafowl eggs; LSU AgCenter gives 99.5°F, plus or minus half a degree. A still-air incubator needs 2 to 3°F more, measured at the height of the tops of the eggs. For humidity, Mississippi State gives a wet-bulb reading of 85 to 87°F for chicken eggs (about 54 to 59% relative humidity), raised to 90°F (about 68%) for the last 3 days; LSU AgCenter gives 58%, then 65 to 70% at the hatch. Your incubator's manual comes first.</p>
+  <h3>How long can I store eggs before incubating them?</h3>
+  <p>Less than 10 days (LSU AgCenter; Utah State says up to 10 days). LSU AgCenter stores them large end up at 55 to 65°F and about 75% humidity, turns eggs kept more than a week, and lets them warm to room temperature for 4 to 8 hours before they go into the incubator.</p>
+  <h3>My eggs are past their hatch date. Should I wait?</h3>
+  <p>Give them a little longer. Mississippi State notes that an incubator running slightly cool does not kill the eggs but stretches the incubation time. Utah State says a chick that has not hatched one or two days after the hatching period will likely not survive. The calculator's last row shows that date for your eggs.</p>
+  <p>Read the full guides: <a href="/articles/incubating-hatching-eggs-beginners-guide.html">Incubating &amp; Hatching Chicken, Duck &amp; Turkey Eggs</a>, <a href="/articles/hatching-eggs-under-a-broody-hen-beginners-guide.html">Hatching Eggs Under a Broody Hen</a>, <a href="/articles/brooding-baby-chicks-beginners-guide.html">Brooding Baby Chicks</a>, <a href="/articles/backyard-ducks-beginners-guide.html">Backyard Ducks</a> and <a href="/articles/raising-coturnix-quail-for-meat-beginners-guide.html">Raising Coturnix Quail for Meat</a>. Once the chicks move out, the <a href="/tools/chicken-coop-size-calculator.html">chicken coop size calculator</a> sizes their coop and run.</p>
+  <ul class="sources"><li><strong>Sources:</strong></li><li><a href="https://extension.msstate.edu/agriculture/livestock/poultry/important-incubation-factors" target="_blank" rel="noopener">Mississippi State University Extension, Important Incubation Factors (incubation table, turning, still-air temperature)</a></li><li><a href="https://extension.msstate.edu/agriculture/livestock/poultry/hatchery-management-guide-for-game-bird-and-small-poultry-flock-owners" target="_blank" rel="noopener">Mississippi State University Extension, Hatchery Management Guide for Game Bird and Small Poultry Flock Owners</a></li><li><a href="https://www.poultry.msstate.edu/pdf/extension/brooding.pdf" target="_blank" rel="noopener">Mississippi State University Extension, Brooding Chickens and Quail (Information Sheet 1338)</a></li><li><a href="https://extension.usu.edu/poultry/research/hatching-and-caring-for-chicks.php" target="_blank" rel="noopener">Utah State University Extension, Hatching and Caring for Chicks (C. Farnsworth, J. Hadfield, A. Longmore)</a></li><li><a href="https://www.lsuagcenter.com/profiles/lblack/articles/page1687290579964" target="_blank" rel="noopener">LSU AgCenter, Hatching Eggs</a></li><li><a href="https://extension.okstate.edu/fact-sheets/artificial-incubation.html" target="_blank" rel="noopener">Oklahoma State University Extension, ANSI-8100 Artificial Incubation (J. G. Berry)</a></li><li><a href="https://afs.ca.uky.edu/sites/afs.ca.uky.edu/files/ASC195.pdf" target="_blank" rel="noopener">University of Kentucky, ASC-195 Development of the Chick (T. Pescatore, J. Jacob)</a></li><li><a href="https://abe.psu.edu/programs/4-h/get-involved/teachers/embryology/teacher-resources/supporting-subject-matter/incubation/incubation-period-of-other-species" target="_blank" rel="noopener">Penn State Extension 4-H Embryology, Incubation Period of Other Species</a></li><li><a href="https://extension.unh.edu/resource/brooding-and-caring-chicks" target="_blank" rel="noopener">University of New Hampshire Extension, Brooding and Caring for Chicks</a></li></ul>
+</main>
+<div id="signup-slot" class="wrap"></div>
+<footer class="site">
+  <div class="wrap">
+    <p class="foot-links"><a href="/">All guides</a> &middot; <a href="/tools/">Free tools</a> &middot; <a href="/free/">Free printables</a> &middot; <a href="/printables.html">All printables</a> &middot; <a href="https://www.etsy.com/shop/TheHomesteadSOPs" target="_blank" rel="noopener">Etsy shop</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    <p>Homestead Guides is an independent resource. Reference data is drawn from university Cooperative Extension and other public sources, linked on each page. Always confirm details for your own climate and animals with your local extension office.</p>
+  </div>
+</footer>
+<script>
+const SP = [{"k": "chicken", "n": "Chicken", "d": 21, "hi": 21, "temp": 100, "w0": 85, "w1": 87, "stop": 18, "wl": 90, "vent": 18, "r0": 54, "r1": 59, "rl": 68, "brood": "chick"}, {"k": "duck", "n": "Duck (most breeds)", "d": 28, "hi": 28, "temp": 100, "w0": 85, "w1": 86, "stop": 25, "wl": 90, "vent": 25, "r0": 54, "r1": 57, "rl": 68, "brood": "duck"}, {"k": "muscovy", "n": "Muscovy duck", "d": 35, "hi": 37, "temp": 100, "w0": 85, "w1": 86, "stop": 31, "wl": 90, "vent": 30, "r0": 54, "r1": 57, "rl": 68, "brood": "duck"}, {"k": "turkey", "n": "Turkey", "d": 28, "hi": 28, "temp": 99, "w0": 84, "w1": 86, "stop": 25, "wl": 90, "vent": 25, "r0": 54, "r1": 59, "rl": 70, "brood": "other"}, {"k": "goose", "n": "Goose", "d": 28, "hi": 34, "temp": 99, "w0": 86, "w1": 88, "stop": 25, "wl": 90, "vent": 25, "r0": 59, "r1": 64, "rl": 70, "brood": "other"}, {"k": "guinea", "n": "Guinea fowl", "d": 28, "hi": 28, "temp": 100, "w0": 85, "w1": 87, "stop": 25, "wl": 90, "vent": 24, "r0": 54, "r1": 59, "rl": 68, "brood": "other"}, {"k": "coturnix", "n": "Coturnix (Japanese) quail", "d": 17, "hi": 17, "temp": 100, "w0": 85, "w1": 86, "stop": 15, "wl": 90, "vent": 14, "r0": 54, "r1": 57, "rl": 68, "brood": "quail"}, {"k": "bobwhite", "n": "Bobwhite quail", "d": 23, "hi": 24, "temp": 100, "w0": 84, "w1": 87, "stop": 20, "wl": 90, "vent": 20, "r0": 51, "r1": 59, "rl": 68, "brood": "quail"}, {"k": "pheasant", "n": "Pheasant", "d": 23, "hi": 28, "temp": 100, "w0": 86, "w1": 88, "stop": 21, "wl": 92, "vent": 20, "r0": 57, "r1": 62, "rl": 74, "brood": "other"}, {"k": "chukar", "n": "Chukar partridge", "d": 23, "hi": 24, "temp": 100, "w0": 81, "w1": 83, "stop": 20, "wl": 90, "vent": 20, "r0": 44, "r1": 49, "rl": 68, "brood": "other"}, {"k": "peafowl", "n": "Peafowl", "d": 28, "hi": 30, "temp": 99, "w0": 84, "w1": 86, "stop": 25, "wl": 90, "vent": 25, "r0": 54, "r1": 59, "rl": 70, "brood": "other"}];
+const BROOD = [[0, '90&ndash;95&deg;F'], [7, '85&ndash;90&deg;F'], [14, '80&ndash;85&deg;F'], [21, '75&ndash;80&deg;F'], [28, '70&ndash;75&deg;F'], [35, 'about 70&deg;F']];
+const $ = id => document.getElementById(id);
+const DAY = 864e5;
+function parse(v) { if (!v) return null; const p = v.split('-').map(Number); if (p.length !== 3 || !p[0]) return null; return new Date(Date.UTC(p[0], p[1] - 1, p[2])); }
+function add(d, n) { return new Date(d.getTime() + n * DAY); }
+function iso(d) { return d.toISOString().slice(0, 10); }
+function fmt(d, y) { return d.toLocaleDateString('en-US', {timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric', year: y === false ? undefined : 'numeric'}); }
+function today() { const t = new Date(); return new Date(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())); }
+function spOf(id) { return SP.find(s => s.k === $(id).value) || SP[0]; }
+function rng(a, b, y) { return a.getTime() === b.getTime() ? fmt(a, y) : fmt(a, y) + ' to ' + fmt(b, y); }
+function dd(s) { return s.d === s.hi ? String(s.d) : s.d + ' to ' + s.hi; }
+function young(s) { return {chick: 'chicks', duck: 'ducklings', quail: 'quail chicks'}[s.brood] || (s.k === 'turkey' ? 'poults' : s.k === 'goose' ? 'goslings' : s.k === 'guinea' ? 'keets' : s.k === 'peafowl' ? 'peachicks' : 'chicks'); }
+let EVENTS = [];
+function plan(s, set, still) {
+  const R = [], T = still ? (s.temp + 2) + '&ndash;' + (s.temp + 3) + '&deg;F, measured at the height of the tops of the eggs (Mississippi State: add 2 to 3&deg;F for a still-air incubator)' : s.temp + '&deg;F for a forced-air incubator (Mississippi State; LSU AgCenter gives 99.5&deg;F &plusmn; 0.5&deg;)';
+  const hatch = add(set, s.d), last = add(set, s.hi);
+  R.push({d: [add(set, -10), add(set, -1)], day: 'Up to 10 days before', t: '<strong>Collect and store the hatching eggs.</strong> LSU AgCenter: store them less than 10 days, large end up, at 55&ndash;65&deg;F and about 75% humidity, and turn eggs kept more than a week. Use clean, uncracked eggs.'});
+  R.push({d: [set], day: 'Day 0', key: 1, t: '<strong>Set the eggs.</strong> Let them warm to room temperature for 4&ndash;8 hours first (LSU AgCenter). Run the incubator at ' + T + '. Humidity: a wet-bulb reading of ' + s.w0 + '&ndash;' + s.w1 + '&deg;F, about ' + s.r0 + '&ndash;' + s.r1 + '% relative humidity (Mississippi State). Turn the eggs at least 4&ndash;6 times a day (Mississippi State; LSU AgCenter says at least 5), or check that the automatic turner is running. Mark each egg with an X on one side to keep track.', ev: 'Eggs set (day 0)'});
+  const cand = s.k === 'chicken' ? [7, 14] : [];
+  if (s.k !== 'chicken') for (let c = 7; c < s.stop; c += 7) cand.push(c);
+  cand.forEach((c, i) => R.push({d: [add(set, c)], day: 'Day ' + c, t: '<strong>Candle' + (cand.length > 1 ? ' (' + (i === 0 ? 'first' : i === cand.length - 1 ? 'last' : 'again') + ')' : '') + '.</strong> ' + (i === 0 ? 'In a dark room, a developing egg shows a dark spot with blood vessels spreading from it; a clear egg was not fertile and can come out. Utah State candles every 7 days' + (s.k === 'chicken' ? ' and not after day 14; LSU AgCenter candles once at day 8&ndash;12.' : '.') : 'Take out any egg that has stopped growing. Handle eggs gently and quickly.'), ev: 'Candle eggs'}));
+  const lk = add(set, s.stop);
+  R.push({d: [lk], day: 'Day ' + s.stop, key: 1, t: '<strong>Stop turning: lockdown.</strong> No more turning for the last 3 days (Mississippi State). Move the eggs to the hatching tray if your incubator has one, raise the humidity to a wet-bulb reading of ' + s.wl + '&deg;F, about ' + s.rl + '% (Mississippi State; LSU AgCenter says 65&ndash;70% and about one degree cooler), and keep the lid closed until the hatch is over (Utah State).' + (s.vent === s.stop ? ' Open the vents a little more now (Mississippi State): hatching birds need more fresh air.' : ''), ev: 'Lockdown: stop turning, raise humidity'});
+  if (s.vent !== s.stop) R.push({d: [add(set, s.vent)], day: 'Day ' + s.vent, t: '<strong>Open the vents a little more</strong> (Mississippi State): hatching birds need more fresh air. Keep the humidity up.', ev: 'Open incubator vents more'});
+  if (s.brood === 'chick') R.push({d: [add(hatch, -1)], day: 'Day ' + (s.d - 1), t: '<strong>Switch the brooder on</strong> 24 hours before the chicks hatch (Mississippi State), so you can check it holds 90&ndash;95&deg;F at chick level.', ev: 'Switch the brooder on'});
+  R.push({d: [hatch, last], day: 'Day ' + dd(s), key: 1, t: '<strong>Hatch' + (s.d === s.hi ? ' day' : ' window') + '.</strong> ' + (s.d === s.hi ? '' : 'Mississippi State gives ' + dd(s) + ' days for ' + s.n.toLowerCase() + ' eggs. ') + 'Utah State takes dry ' + young(s) + ' out once a day and moves them to the brooder; leave wet ones to dry and fluff up.', ev: 'Expected hatch'});
+  R.push({d: [add(last, 2)], day: 'Day ' + (s.hi + 2), t: '<strong>Last chance.</strong> Utah State: a chick that has not hatched one or two days after the hatching period will likely not survive. An incubator that ran a little cool hatches late (Mississippi State), so check your thermometer for next time.', ev: 'Last hatch day'});
+  if (s.brood === 'chick') BROOD.slice(1).forEach(([o, t], i) => R.push({d: [add(hatch, o)], day: 'Chicks day ' + (o + 1) + (i === 4 ? ' on' : '&ndash;' + (o + 7)), br: 1, t: '<strong>Brooder ' + t + '</strong> at chick level' + (i === 0 ? ': lower it about 5&deg;F a week by raising the lamp (Mississippi State). Watch the chicks: huddled under the lamp means too cold, pressed against the walls means too hot.' : i === 4 ? ' (Mississippi State). The heat can come off once the brooder matches the outdoor temperature or sits at 65&ndash;70&deg;F (UNH Extension).' : '.'), ev: 'Brooder down to ' + t.replace(/&ndash;/g, '-').replace(/&deg;/g, '').replace('about ', '~')}));
+  else R.push({d: [hatch], day: 'After the hatch', br: 1, t: '<strong>Brooder.</strong> ' + young(s).charAt(0).toUpperCase() + young(s).slice(1) + ' need a heated brooder too. ' + (s.brood === 'quail' ? 'See <a href="/articles/raising-coturnix-quail-for-meat-beginners-guide.html">Raising Coturnix Quail</a> for quail brooder temperatures and space.' : s.brood === 'duck' ? 'See <a href="/articles/backyard-ducks-beginners-guide.html">Backyard Ducks</a> for ducklings, and <a href="/articles/brooding-baby-chicks-beginners-guide.html">Brooding Baby Chicks</a> for the set-up.' : 'See <a href="/articles/brooding-baby-chicks-beginners-guide.html">Brooding Baby Chicks</a> for the set-up, and ask your hatchery or extension office for the temperatures your birds need.')});
+  return {R, hatch, last, lk};
+}
+function calc1() {
+  const s = spOf('sp1'), set = parse($('sd').value), still = $('inc').value === 's';
+  if (!set) { $('out1').innerHTML = '<div class="result"><p>Pick the day the eggs go into the incubator.</p></div>'; return; }
+  const P = plan(s, set, still), now = today();
+  let h = '<div class="result"><p class="big">' + (s.d === s.hi ? 'Hatch day: ' + fmt(P.hatch) : 'Hatching ' + rng(P.hatch, P.last)) + '</p>';
+  h += '<p>' + s.n + ' eggs take ' + dd(s) + ' days (Mississippi State). Lockdown on <strong>' + fmt(P.lk) + '</strong>' + (s.brood === 'chick' ? ', brooder on by <strong>' + fmt(add(P.hatch, -1)) + '</strong>' : '') + '.</p>';
+  const dp = Math.round((now - set) / DAY);
+  let st = '';
+  if (dp < 0) st = 'Those eggs go in ' + (-dp) + ' day' + (dp === -1 ? '' : 's') + ' from today.';
+  else if (dp < s.stop) st = 'Today is day ' + dp + ': keep turning, ' + (s.stop - dp) + ' day' + (s.stop - dp === 1 ? '' : 's') + ' to lockdown.';
+  else if (dp < s.d) st = 'Today is day ' + dp + ': lockdown. No turning, lid closed, humidity up.';
+  else if (dp <= s.hi + 2) st = 'Today is day ' + dp + ': hatching time.';
+  else st = 'Those eggs went in ' + dp + ' days ago, past the hatch window.';
+  h += '<p class="status">' + st + '</p>';
+  h += '<div class="table-scroll"><table class="tl"><tr><th>When</th><th>What to do</th></tr>';
+  P.R.forEach(r => { h += '<tr' + (r.key ? ' class="key"' : r.br ? ' class="br"' : '') + '><td class="d">' + rng(r.d[0], r.d[r.d.length - 1]) + '<span class="day">' + r.day + '</span></td><td>' + r.t + '</td></tr>'; });
+  h += '</table></div>';
+  h += '<div class="acts"><button type="button" onclick="window.print()">Print this hatch plan</button><button type="button" onclick="ics()">Add dates to my calendar (.ics)</button><button type="button" onclick="share(this)">Copy a link to these dates</button></div>';
+  h += '<small>General guidance from the extension sources named. Follow your incubator\'s manual too; hatch days are averages, and a degree or two off in temperature moves them.</small></div>';
+  $('out1').innerHTML = h;
+  EVENTS = P.R.filter(r => r.ev).map(r => ({d: r.d[0], t: r.ev}));
+  EVENTS.label = s.n.replace(/ \(.*\)/, '');
+  try { const u = new URL(location.href); u.searchParams.set('b', s.k); u.searchParams.set('set', iso(set)); if (still) u.searchParams.set('inc', 's'); else u.searchParams.delete('inc'); history.replaceState(null, '', u); } catch (e) {}
+}
+function ics() {
+  const st = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+  let L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Homestead Guides//Hatch Date Calculator//EN'];
+  EVENTS.forEach((e, i) => { const d = iso(e.d).replace(/-/g, ''), n = iso(add(e.d, 1)).replace(/-/g, '');
+    L.push('BEGIN:VEVENT', 'UID:' + d + '-' + i + '-' + Math.random().toString(36).slice(2) + '@thehomesteadsops.com', 'DTSTAMP:' + st, 'DTSTART;VALUE=DATE:' + d, 'DTEND;VALUE=DATE:' + n, 'SUMMARY:' + EVENTS.label + ' eggs: ' + e.t, 'END:VEVENT'); });
+  L.push('END:VCALENDAR');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([L.join('\r\n')], {type: 'text/calendar'})); a.download = 'hatch-plan.ics'; document.body.appendChild(a); a.click(); a.remove();
+}
+function share(btn) {
+  const t = location.href;
+  const done = () => { btn.textContent = 'Link copied'; setTimeout(() => btn.textContent = 'Copy a link to these dates', 2000); };
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, () => prompt('Copy this link:', t)); else prompt('Copy this link:', t);
+}
+function calc2() {
+  const s = spOf('sp2'), t = parse($('tgt').value);
+  if (!t) { $('out2').innerHTML = '<div class="result"><p>Pick the day you want them to hatch.</p></div>'; return; }
+  const set = add(t, -s.d);
+  let h = '<div class="result"><p class="big">Set the eggs on ' + fmt(set) + '</p>';
+  h += '<p>' + s.n + ' eggs take ' + dd(s) + ' days, so eggs set that day should hatch on ' + fmt(t) + (s.d === s.hi ? '' : ' or up to ' + (s.hi - s.d) + ' day' + (s.hi - s.d === 1 ? '' : 's') + ' later') + '.</p>';
+  h += '<ul><li>Save eggs laid from <strong>' + fmt(add(set, -10), false) + '</strong> on (less than 10 days of storage: LSU AgCenter, Utah State), large end up in a cool room.</li>';
+  h += '<li>Take them out to warm up on the morning of ' + fmt(set, false) + ' (4&ndash;8 hours at room temperature, LSU AgCenter).</li>';
+  h += '<li>Stop turning on <strong>' + fmt(add(set, s.stop), false) + '</strong> (day ' + s.stop + ').</li>';
+  if (s.brood === 'chick') h += '<li>Brooder on by <strong>' + fmt(add(t, -1), false) + '</strong>, 24 hours before the hatch (Mississippi State).</li>';
+  h += '</ul>';
+  const now = today();
+  if (add(set, -1) < now) h += '<small>That setting date has already passed: pick a later hatch day or a bird with a shorter incubation.</small>';
+  h += '</div>';
+  $('out2').innerHTML = h;
+}
+function num(id) { const v = parseInt($(id).value, 10); return isNaN(v) ? null : v; }
+function pct(a, b) { return b > 0 ? Math.round(1000 * a / b) / 10 : 0; }
+function calc3() {
+  const n = num('n0'), c = num('n1') || 0, k = num('n2') || 0;
+  if (!n || n < 1) { $('out3').innerHTML = '<div class="result"><p>Enter how many eggs you set.</p></div>'; return; }
+  if (c > n || k > n - c) { $('out3').innerHTML = '<div class="result"><p>Check the numbers: clear eggs plus hatched chicks can\'t be more than the eggs you set.</p></div>'; return; }
+  const f = n - c;
+  let h = '<div class="result"><div class="stats"><div><b>' + pct(f, n) + '%</b>fertile (' + f + ' of ' + n + ')</div><div><b>' + pct(k, f) + '%</b>hatch of fertile eggs (' + k + ' of ' + f + ')</div><div><b>' + pct(k, n) + '%</b>hatch of all eggs set (' + k + ' of ' + n + ')</div></div>';
+  h += '<small>' + (f - k) + ' fertile egg' + (f - k === 1 ? '' : 's') + ' did not hatch. Low fertility usually points to the breeding flock; fertile eggs that stop growing point more to egg storage or the incubator&rsquo;s temperature, humidity and turning. Write the numbers in your hatch log so you can compare batches.</small></div>';
+  $('out3').innerHTML = h;
+}
+(function init() {
+  const now = today(); let set = now, k = null, inc = null;
+  try { const q = new URL(location.href).searchParams; if (q.get('set') && parse(q.get('set'))) set = parse(q.get('set')); k = q.get('b'); inc = q.get('inc'); } catch (e) {}
+  if (k && SP.some(s => s.k === k)) $('sp1').value = k;
+  if (inc === 's') $('inc').value = 's';
+  $('sd').value = iso(set);
+  $('tgt').value = iso(add(now, 42));
+  ['sp1', 'sd', 'inc'].forEach(id => $(id).addEventListener('input', calc1));
+  ['sp2', 'tgt'].forEach(id => $(id).addEventListener('input', calc2));
+  ['n0', 'n1', 'n2'].forEach(id => $(id).addEventListener('input', calc3));
+  calc1(); calc2(); calc3();
+})();
+</script>
+<script src="/signup.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "75e7aeb0c8584f6683b40a43ce9f6621"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
