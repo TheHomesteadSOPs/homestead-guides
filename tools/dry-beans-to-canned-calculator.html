@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dry Beans to Canned Beans Calculator + Cooking Times</title>
+<meta name="description" content="Swap canned beans for dry: how much to cook, soaking and cooking times, when to start for dinner, and water for rice, quinoa and other grains. Free.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Homestead Guides" href="/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homestead Guides">
+<meta property="og:title" content="Dry Beans to Canned Beans Calculator + Cooking Times">
+<meta property="og:description" content="Swap canned beans for dry: how much to cook, soaking and cooking times, when to start for dinner, and water for rice, quinoa and other grains. Free.">
+<meta property="og:url" content="https://thehomesteadsops.com/tools/dry-beans-to-canned-calculator.html">
+<meta property="og:image" content="https://thehomesteadsops.com/images/articles/dry-beans-to-canned-calculator.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thehomesteadsops.com/images/heroes/pantry-storage-times-shelf-life-beginners-guide.jpg">
+<link rel="canonical" href="https://thehomesteadsops.com/tools/dry-beans-to-canned-calculator.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thehomesteadsops.com/"}, {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://thehomesteadsops.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Dry Beans to Canned Beans Calculator", "item": "https://thehomesteadsops.com/tools/dry-beans-to-canned-calculator.html"}]}, {"@type": "WebApplication", "name": "Dry Beans to Canned Beans Calculator", "url": "https://thehomesteadsops.com/tools/dry-beans-to-canned-calculator.html", "description": "Swap canned beans for dry: how much to cook, soaking and cooking times, when to start for dinner, and water for rice, quinoa and other grains. Free.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much dry beans equals one 15 oz can?", "acceptedAnswer": {"@type": "Answer", "text": "About ⅝ to ⅞ cup of dry beans. A drained 15 oz can holds about 1¾ cups of beans (Nebraska, North Dakota State and Maine Extension), and 1 cup of dry beans cooks up to 2 to 3 cups (Maine Extension). Measure ⅞ cup if you can't come up short, and freeze what's left."}}, {"@type": "Question", "name": "How many cups of cooked beans does a 1 lb bag make?", "acceptedAnswer": {"@type": "Answer", "text": "A 1 lb bag is about 2 cups dry. Nebraska, North Dakota State and Maine Extension all say it makes about 6 cups cooked, which is about 3⅜ cans. Other figures run lower: Colorado State measured 5 to 5½ cups per pound in pressure cooker tests, and North Dakota State's pulse guide gives 2 to 2½ cups per cup dry, or 4 to 5 cups a bag."}}, {"@type": "Question", "name": "Can I cook dry kidney beans in a slow cooker?", "acceptedAnswer": {"@type": "Answer", "text": "Not from dry. Raw and undercooked red kidney beans contain a natural toxin, and slow cookers don't get hot enough to destroy it (Illinois Extension, Health Canada). Illinois Extension says as few as four undercooked beans can make you sick. Soak them at least 5 hours, throw the soaking water away, and boil them briskly in fresh water for 30 minutes (Illinois Extension; Health Canada's minimum is 10 minutes of vigorous boiling). Canned kidney beans are already cooked and safe to use."}}, {"@type": "Question", "name": "Do I have to soak dry beans?", "acceptedAnswer": {"@type": "Answer", "text": "Lentils, split peas and black-eyed peas don't need it (Nebraska, Maine). For other beans cooked on the stove, every guide here soaks first. The fastest way is the quick soak: boil 2 to 3 minutes in 6 cups of water per pound, then let them stand, covered, for an hour. In an electric pressure cooker, Nebraska Extension gives the same times for unsoaked beans that North Dakota State gives after a soak, but always soak red kidney beans."}}, {"@type": "Question", "name": "How long do cooked beans keep?", "acceptedAnswer": {"@type": "Answer", "text": "3 to 4 days in the fridge (Nebraska, Maine) and up to 6 months in the freezer (Maine Extension). Freeze them in 1¾-cup portions and each one replaces a can."}}]}]}</script>
+<style>
+.calc h2.calc-h{margin-top:0;font-size:1.25rem}
+.calc .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 16px}
+.calc .row3 > *{min-width:0}
+.calc .row3[hidden]{display:none}
+.calc .row3 + .row3{margin-top:12px}
+.result small{display:block;color:#7a6a55;font-size:.85rem;line-height:1.35;margin-top:6px}
+.result .warn{background:#fff;border:2px solid #a8322a;border-radius:6px;padding:10px 14px;margin:.8em 0}
+.result .warn strong:first-child{color:#a8322a}
+.result .tl td,.result .tl th{padding:6px 8px;vertical-align:top;text-align:left}
+.result .tl td.d{white-space:nowrap;font-weight:600}
+.result .tl tr.key td{background:#f8e9df}
+.result h3{margin:1em 0 .3em}
+.result .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:.8em 0}
+.result .stats div{background:#fff;border-radius:6px;padding:10px 12px;font-size:.95rem;line-height:1.35}
+.result .stats b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:1.3rem;color:var(--terracotta-dk);line-height:1.3}
+.result .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.result .acts button{font:inherit;font-size:.9rem;padding:7px 12px;border:1px solid var(--terracotta-dk);background:#fff;color:var(--terracotta-dk);border-radius:6px;cursor:pointer}
+.result .acts button:hover{background:#f8e9df}
+.table-scroll{overflow-x:auto}
+.gc td,.gc th{padding:5px 8px}
+.gc td small{color:#7a6a55;white-space:normal;display:inline-block;line-height:1.3}
+.gc th{white-space:normal}
+@media (max-width:600px){.calc .row3{grid-template-columns:1fr 1fr} .calc .row3 > .w2{grid-column:1 / -1} .result .stats{grid-template-columns:1fr} .result .big{font-size:1.4rem} .result .tl td,.result .tl th{font-size:.9rem;padding:5px} .gc{font-size:.92rem} .gc td,.gc th{padding:5px}}
+@media print{header.site,nav,footer.site,#signup-slot,.crumbs,.dek,main > :not(#out1){display:none !important} #out1 .acts{display:none} body{background:#fff}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-inner">
+    <img src="/images/farmer-avatar.png" alt="" class="brand-avatar">
+    <div class="brand-text">
+      <a class="brand" href="/">Homestead Guides</a>
+      <div class="tagline">Free, research-backed how-tos for real backyard homesteaders</div>
+    </div>
+  </div>
+</header>
+<nav class="topnav" aria-label="Topics"><div class="wrap topnav-inner"><a href="/topics/chickens-and-poultry.html">Chickens</a><a href="/topics/goats-sheep-pigs-and-cows.html">Livestock</a><a href="/topics/beekeeping.html">Bees</a><a href="/topics/vegetable-gardening-and-orchard.html">Garden</a><a href="/topics/food-preservation-and-kitchen.html">Preserving</a><a href="/topics/building-and-off-grid.html">Building</a><a href="/tools/" class="on tools">Free Tools</a><a href="/printables.html" class="tools">Printables</a></div></nav>
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/tools/">Free Tools</a> <span class="sep">&rsaquo;</span> <span>Dry Beans to Canned Beans Calculator</span></nav>
+  <h1>Dry Beans to Canned Beans Calculator</h1>
+  <p class="dek">Your recipe says two cans of black beans and you have a bag of dry ones. Pick the bean and the amount to see how much to cook, how much water to use, and what time to start soaking so they are tender by dinner, on the stove or in an electric pressure cooker. A second calculator gives the water, minutes and yield for 21 kinds of rice and grains. Times and amounts come from university extension guides; where the guides disagree, you see both.</p>
+
+  <form class="calc" id="one" onsubmit="return false">
+    <h2 class="calc-h">1. Swap dry beans for canned</h2>
+    <div class="row3">
+      <label class="w2">Bean<select id="bean"><option value="black">Black beans</option><option value="pinto">Pinto beans</option><option value="chickpea">Chickpeas (garbanzo beans)</option><option value="kidney">Red kidney beans</option><option value="navy">Navy beans</option><option value="gnorth">Great Northern beans</option><option value="cranberry">Cranberry beans</option><option value="pink">Pink beans</option><option value="lima">Large lima (butter) beans</option><option value="blackeye">Black-eyed peas</option><option value="wholepea">Whole dry peas</option><option value="splitpea">Split peas</option><option value="lentil">Lentils</option></select></label>
+      <label>Amount<input id="amt" type="number" min="0.25" max="100" step="0.25" value="2" inputmode="decimal"></label>
+      <label>Measured in<select id="unit"><option value="can">cans (15 oz / 398 mL)</option><option value="can19">large cans (19 oz / 540 mL)</option><option value="cooked">cups, cooked</option><option value="dry">cups, dry</option><option value="lb">pounds, dry</option><option value="g">grams, dry</option></select></label>
+    </div>
+    <div class="row3">
+      <label class="w2">Ready to eat by<input id="eat" type="datetime-local"></label>
+      <label>Soak<select id="soak"><option value="night">Overnight (8 hours)</option><option value="quick">Quick soak (1 hour)</option><option value="hot">Hot soak (4 hours)</option></select></label>
+      <label>Cook on<select id="how"><option value="stove">Stovetop</option><option value="press">Electric pressure cooker</option></select></label>
+    </div>
+    <div class="row3" id="elrow" hidden><label class="w2">Your elevation<select id="elev"><option value="0">Below 3,000 ft (900 m)</option><option value="5">3,000 ft (910 m)</option><option value="10">4,000 ft (1,220 m)</option><option value="15">5,000 ft (1,520 m)</option><option value="20">6,000 ft (1,830 m)</option><option value="25">7,000 ft (2,130 m)</option><option value="30">8,000 ft (2,440 m)</option><option value="35">9,000 ft (2,740 m)</option><option value="40">10,000 ft (3,050 m)</option></select></label></div>
+  </form>
+  <div id="out1" aria-live="polite"><noscript><p>Turn on JavaScript to use the calculator. The tables below give the same amounts and times.</p></noscript></div>
+
+  <form class="calc" id="two" onsubmit="return false">
+    <h2 class="calc-h">2. How much water for rice and grains?</h2>
+    <div class="row3">
+      <label class="w2">Rice or grain<select id="grain"><option value="wlong">White rice, long grain</option><option value="wshort">White rice, short or medium grain</option><option value="parb">Parboiled (converted) rice</option><option value="brown">Brown rice, long grain</option><option value="bbas">Brown basmati or jasmine rice</option><option value="blackr">Black rice</option><option value="redr">Red rice</option><option value="wild">Wild rice</option><option value="quinoa">Quinoa</option><option value="soats">Steel-cut oats</option><option value="roats">Rolled oats</option><option value="barley">Hulled barley</option><option value="bulgur">Bulgur</option><option value="couscous">Whole wheat couscous</option><option value="millet">Millet</option><option value="farro">Farro</option><option value="berries">Wheat, rye or spelt berries</option><option value="buckwheat">Buckwheat</option><option value="corn">Cornmeal (polenta)</option><option value="amaranth">Amaranth</option><option value="teff">Teff</option></select></label>
+      <label>Amount<input id="gamt" type="number" min="0.25" max="100" step="0.25" value="4" inputmode="decimal"></label>
+      <label>Measured in<select id="gunit"><option value="cooked">cups, cooked</option><option value="dry">cups, dry</option></select></label>
+    </div>
+  </form>
+  <div id="out2" aria-live="polite"></div>
+
+  <h2>How many dry beans make a can?</h2>
+  <p>One drained 15 oz can is about 1&frac34; cups of beans (Nebraska, North Dakota State and Maine Extension). A cup of dry beans makes 2 to 3 cups cooked, depending on the guide and the bean, so each can works out to about &#8541; to &#8542; cup dry. The weight column uses the larger amount, at 1 lb (454 g) to 2 cups.</p>
+  <div class="table-scroll"><table class="gc"><tr><th>Recipe calls for</th><th>Cups of cooked beans</th><th>Cups of dry beans</th><th>Dry weight, to be sure</th></tr><tr><td>1 can</td><td class="num">1¾</td><td class="num">⅝&ndash;⅞</td><td class="num">7 oz (200 g)</td></tr><tr><td>2 cans</td><td class="num">3½</td><td class="num">1⅛&ndash;1¾</td><td class="num">14 oz (395 g)</td></tr><tr><td>3 cans</td><td class="num">5¼</td><td class="num">1¾&ndash;2⅝</td><td class="num">21 oz (595 g)</td></tr><tr><td>4 cans</td><td class="num">7</td><td class="num">2⅜&ndash;3½</td><td class="num">28 oz (795 g)</td></tr><tr><td>6 cans</td><td class="num">10½</td><td class="num">3½&ndash;5¼</td><td class="num">42 oz (1190 g)</td></tr></table></div>
+
+  <h2>Soaking, cooking times and yield by bean</h2>
+  <p>Simmering times are for soaked beans, except the three kinds that need no soak. Pressure times are for an electric pressure cooker on high, followed by 20 minutes of natural release (North Dakota State, Nebraska). Old beans and hard water can take longer, so cook until a bean mashes easily.</p>
+  <div class="table-scroll"><table class="gc sp"><tr><th>Bean</th><th>Soak?</th><th>Simmer (min)</th><th>High pressure (min)</th><th>Cups cooked from 1 cup dry</th></tr><tr><td>Black beans</td><td>Yes</td><td class="num">60&ndash;90<br><small>UMaine 90&ndash;120</small></td><td class="num">20&ndash;30</td><td class="num">2&ndash;3</td></tr><tr><td>Pinto beans</td><td>Yes</td><td class="num">90&ndash;120</td><td class="num">15&ndash;20</td><td class="num">2&ndash;3</td></tr><tr><td>Chickpeas (garbanzo beans)</td><td>Yes</td><td class="num">90&ndash;120<br><small>UMaine 30&ndash;60</small></td><td class="num">15&ndash;25</td><td class="num">2&ndash;3</td></tr><tr><td>Red kidney beans</td><td>Yes</td><td class="num">90&ndash;120<br><small>UMaine 60&ndash;90 for light red kidney</small></td><td class="num">20&ndash;30</td><td class="num">2&ndash;3</td></tr><tr><td>Navy beans</td><td>Yes</td><td class="num">90&ndash;120</td><td class="num">25&ndash;35</td><td class="num">2&ndash;3</td></tr><tr><td>Great Northern beans</td><td>Yes</td><td class="num">45&ndash;60</td><td class="num">&ndash;</td><td class="num">2&ndash;3</td></tr><tr><td>Cranberry beans</td><td>Yes</td><td class="num">45&ndash;60</td><td class="num">&ndash;</td><td class="num">2&ndash;3</td></tr><tr><td>Pink beans</td><td>Yes</td><td class="num">60</td><td class="num">&ndash;</td><td class="num">2&ndash;3</td></tr><tr><td>Large lima (butter) beans</td><td>Yes</td><td class="num">60&ndash;90</td><td class="num">&ndash;</td><td class="num">2&ndash;3</td></tr><tr><td>Black-eyed peas</td><td>No</td><td class="num">30&ndash;60</td><td class="num">&ndash;</td><td class="num">2&ndash;3</td></tr><tr><td>Whole dry peas</td><td>Yes</td><td class="num">35&ndash;40</td><td class="num">&ndash;</td><td class="num">2</td></tr><tr><td>Split peas</td><td>No</td><td class="num">30&ndash;40</td><td class="num">&ndash;</td><td class="num">2</td></tr><tr><td>Lentils</td><td>No</td><td class="num">15&ndash;20<br><small>UMaine about 60</small></td><td class="num">&ndash;</td><td class="num">2½</td></tr></table></div>
+
+  <div class="callout"><strong>Red kidney beans need a hard boil.</strong> Soak them at least 5 hours, throw out the soaking water, and boil them briskly in fresh water for 30 minutes before you turn the heat down (Illinois Extension; Health Canada's minimum is 10 minutes of vigorous boiling). Never put dry ones in a slow cooker: it doesn't get hot enough to destroy their natural toxin. White kidney (cannellini) beans have about a third as much of it (Illinois), so give them the same treatment.</div>
+
+  <h2>Water, minutes and yield for rice and grains</h2>
+  <p>For 1 cup dry, on the stove: bring the water to a boil, add the grain, cover and simmer on low. Where a second guide gives a different figure, it's in small print.</p>
+  <div class="table-scroll"><table class="gc sp"><tr><th>1 cup dry</th><th>Cups of water</th><th>Minutes</th><th>Makes (cups)</th></tr><tr><td>White rice, long grain<br><small>rest 5&ndash;10 min</small></td><td class="num">1¾&ndash;2</td><td class="num">15&ndash;20</td><td class="num">3</td></tr><tr><td>White rice, short or medium grain<br><small>rest 5&ndash;10 min; Utah State 25&ndash;30 min</small></td><td class="num">1½</td><td class="num">15</td><td class="num">3</td></tr><tr><td>Parboiled (converted) rice<br><small>rest 5&ndash;10 min; Utah State 25&ndash;30 min</small></td><td class="num">2&ndash;2½</td><td class="num">20&ndash;25</td><td class="num">3</td></tr><tr><td>Brown rice, long grain<br><small>rest 5&ndash;10 min; Purdue 45&ndash;50 min, Montana State 50&ndash;55</small></td><td class="num">2¼</td><td class="num">40&ndash;45</td><td class="num">3</td></tr><tr><td>Brown basmati or jasmine rice<br><small>rest 5&ndash;10 min</small></td><td class="num">2</td><td class="num">40&ndash;45</td><td class="num">3</td></tr><tr><td>Black rice<br><small>rest 5&ndash;10 min</small></td><td class="num">1¾&ndash;2</td><td class="num">30&ndash;45</td><td class="num">3</td></tr><tr><td>Red rice<br><small>rest 5&ndash;10 min</small></td><td class="num">2&ndash;3</td><td class="num">20&ndash;45</td><td class="num">3</td></tr><tr><td>Wild rice</td><td class="num">3</td><td class="num">45&ndash;55</td><td class="num">3½</td></tr><tr><td>Quinoa<br><small>rest 5&ndash;10 min</small></td><td class="num">2</td><td class="num">12&ndash;15</td><td class="num">3</td></tr><tr><td>Steel-cut oats<br><small>Oregon State 3 cups, 15&ndash;20 min, makes 3</small></td><td class="num">4</td><td class="num">20</td><td class="num">4</td></tr><tr><td>Rolled oats</td><td class="num">2</td><td class="num">10</td><td class="num">2</td></tr><tr><td>Hulled barley</td><td class="num">3</td><td class="num">45&ndash;60</td><td class="num">3&ndash;3½</td></tr><tr><td>Bulgur</td><td class="num">2</td><td class="num">10&ndash;12</td><td class="num">3</td></tr><tr><td>Whole wheat couscous<br><small>heat off, lid on</small></td><td class="num">2</td><td class="num">10</td><td class="num">3</td></tr><tr><td>Millet<br><small>Oregon State 2 cups, 20 min, makes 3</small></td><td class="num">2½</td><td class="num">25&ndash;35</td><td class="num">3&ndash;4</td></tr><tr><td>Farro<br><small>boil, then drain</small></td><td class="num">8</td><td class="num">30&ndash;40</td><td class="num">2½</td></tr><tr><td>Wheat, rye or spelt berries<br><small>soak overnight first</small></td><td class="num">4</td><td class="num">45&ndash;60</td><td class="num">3</td></tr><tr><td>Buckwheat<br><small>Oregon State 10&ndash;15 min, then rest 5</small></td><td class="num">2</td><td class="num">20</td><td class="num">3&ndash;4</td></tr><tr><td>Cornmeal (polenta)<br><small>Oregon State 20 min</small></td><td class="num">4</td><td class="num">25&ndash;30</td><td class="num">2½</td></tr><tr><td>Amaranth<br><small>Oregon State 25&ndash;30 min</small></td><td class="num">2</td><td class="num">20&ndash;25</td><td class="num">2½&ndash;3½</td></tr><tr><td>Teff<br><small>rest 5 min</small></td><td class="num">1½</td><td class="num">8&ndash;10</td><td class="num">2½</td></tr></table></div>
+
+  <div class="cta-box">
+    <h3>Put the times on the pantry door, and on the jars</h3>
+    <p>The <a href="https://www.etsy.com/listing/4641173118" target="_blank" rel="noopener">Grain &amp; Bean Cooking Chart</a> is a 7-page printable: minutes, water and yield for 16 pantry staples on one wall chart, 8 kinds of rice and 10 more grains, a bean soaking guide, pressure cooker times, a cook-ahead planner, and 16 pantry jar labels with the cooking directions printed on them. To see how long the dry goods and the leftovers keep, add the <a href="https://www.etsy.com/listing/4630083587" target="_blank" rel="noopener">Refrigerator &amp; Pantry Storage Chart</a>; for batches you freeze, the <a href="https://www.etsy.com/listing/4625710706" target="_blank" rel="noopener">Freezer Storage Chart</a>. Or browse every <a href="https://www.etsy.com/shop/TheHomesteadSOPs?section_id=61642023" target="_blank" rel="noopener">kitchen and canning chart</a>.</p>
+    <a class="btn" href="https://www.etsy.com/listing/4641173118" target="_blank" rel="noopener">See the Grain &amp; Bean Cooking Chart &rarr;</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>How much dry beans equals one 15 oz can?</h3>
+  <p>About ⅝ to ⅞ cup of dry beans. A drained 15 oz can holds about 1¾ cups of beans (Nebraska, North Dakota State and Maine Extension), and 1 cup of dry beans cooks up to 2 to 3 cups (Maine Extension). Measure ⅞ cup if you can't come up short, and freeze what's left.</p>
+  <h3>How many cups of cooked beans does a 1 lb bag make?</h3>
+  <p>A 1 lb bag is about 2 cups dry. Nebraska, North Dakota State and Maine Extension all say it makes about 6 cups cooked, which is about 3⅜ cans. Other figures run lower: Colorado State measured 5 to 5½ cups per pound in pressure cooker tests, and North Dakota State's pulse guide gives 2 to 2½ cups per cup dry, or 4 to 5 cups a bag.</p>
+  <h3>Can I cook dry kidney beans in a slow cooker?</h3>
+  <p>Not from dry. Raw and undercooked red kidney beans contain a natural toxin, and slow cookers don't get hot enough to destroy it (Illinois Extension, Health Canada). Illinois Extension says as few as four undercooked beans can make you sick. Soak them at least 5 hours, throw the soaking water away, and boil them briskly in fresh water for 30 minutes (Illinois Extension; Health Canada's minimum is 10 minutes of vigorous boiling). Canned kidney beans are already cooked and safe to use.</p>
+  <h3>Do I have to soak dry beans?</h3>
+  <p>Lentils, split peas and black-eyed peas don't need it (Nebraska, Maine). For other beans cooked on the stove, every guide here soaks first. The fastest way is the quick soak: boil 2 to 3 minutes in 6 cups of water per pound, then let them stand, covered, for an hour. In an electric pressure cooker, Nebraska Extension gives the same times for unsoaked beans that North Dakota State gives after a soak, but always soak red kidney beans.</p>
+  <h3>How long do cooked beans keep?</h3>
+  <p>3 to 4 days in the fridge (Nebraska, Maine) and up to 6 months in the freezer (Maine Extension). Freeze them in 1¾-cup portions and each one replaces a can.</p>
+  <p>Keep reading: <a href="/articles/cooking-dried-beans-from-scratch-beginners-guide.html">how to cook dried beans from scratch</a>, <a href="/articles/pantry-storage-times-shelf-life-beginners-guide.html">how long beans, rice and other pantry staples last</a>, <a href="/articles/kitchen-measurement-conversions-beginners-guide.html">kitchen measurement conversions</a>, <a href="/articles/freezer-storage-times-beginners-guide.html">freezer storage times</a> and <a href="/articles/refrigerator-storage-times-and-leftovers-beginners-guide.html">how long leftovers last in the fridge</a>. Baking bread to go with the soup? Try the <a href="/tools/sourdough-bread-calculator.html">sourdough and bread calculator</a>.</p>
+  <ul class="sources"><li><strong>Sources:</strong></li><li><a href="https://www.ndsu.edu/agriculture/extension/publications/pocket-guide-preparing-pulse-foods" target="_blank" rel="noopener">North Dakota State University Extension, FN2068 A Pocket Guide to Preparing Pulse Foods (J. Garden-Robinson, J. Rachey, 2022)</a></li><li><a href="https://ndsu.edu/agriculture/sites/default/files/2024-08/fn1939.pdf" target="_blank" rel="noopener">North Dakota State University Extension, FN1939 Pressure Cook Dry Beans to Save Money and Time</a></li><li><a href="https://food.unl.edu/article/how-cook-dry-beans-scratch" target="_blank" rel="noopener">University of Nebraska-Lincoln Extension, How to Cook Dry Beans from Scratch</a></li><li><a href="https://extension.umaine.edu/food-health/2021/09/02/how-to-store-and-cook-dried-beans/" target="_blank" rel="noopener">University of Maine Cooperative Extension, How to Store and Cook Dried Beans</a></li><li><a href="https://extension.colostate.edu/resource/cooking-dry-beans/" target="_blank" rel="noopener">Colorado State University Extension, Cooking Dry Beans</a></li><li><a href="https://extension.colostate.edu/resource/adjusting-for-elevation-when-pressure-cooking" target="_blank" rel="noopener">Colorado State University Extension, Adjusting for Elevation When Pressure Cooking</a></li><li><a href="https://extension.colostate.edu/resource/cooking-beans-at-high-elevation-using-an-electric-pressure-cooker-2" target="_blank" rel="noopener">Colorado State University Extension, Cooking Beans at High Elevation Using an Electric Pressure Cooker</a></li><li><a href="https://extension.illinois.edu/blogs/live-well-eat-well/2024-02-29-kidney-beans-and-slow-cookers" target="_blank" rel="noopener">University of Illinois Extension, Kidney Beans and Slow Cookers (L. Peterson, 2024)</a></li><li><a href="https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html" target="_blank" rel="noopener">Health Canada, Lectins in Dry Legumes</a></li><li><a href="https://extension.okstate.edu/county/mcclain/media/docs/educational-lessons/cooking-whole-grains.pdf" target="_blank" rel="noopener">Whole Grains Council (an industry and nutrition group), Cooking &amp; Eating Whole Grains, on the Oklahoma State University Extension site</a></li><li><a href="https://www.foodhero.org/sites/foodhero-prod/files/documents/GrainsInfoSheet_100622.pdf" target="_blank" rel="noopener">Oregon State University Extension, Food Hero: Cook Whole Grains on the Stovetop (2022)</a></li><li><a href="https://extension.purdue.edu/news/county/putnam/2023/09/all-about-cooking-rice.html" target="_blank" rel="noopener">Purdue Extension Putnam County, All About Cooking Rice (2023)</a></li><li><a href="https://food.unl.edu/fnh/cooking-brown-rice" target="_blank" rel="noopener">University of Nebraska-Lincoln, Cooking Brown Rice (rice chart)</a></li><li><a href="https://www.montana.edu/extension/buyeatlivebetter/other_nep_resources/fact_sheets/rice/Factsheet_Rice.pdf" target="_blank" rel="noopener">Montana State University Extension, Rice fact sheet</a></li><li><a href="https://extension.usu.edu/fscreate/files/handout_rice.pdf" target="_blank" rel="noopener">Utah State University Extension, Cooking Rice handout</a></li></ul>
+</main>
+<div id="signup-slot" class="wrap"></div>
+<footer class="site">
+  <div class="wrap">
+    <p class="foot-links"><a href="/">All guides</a> &middot; <a href="/tools/">Free tools</a> &middot; <a href="/free/">Free printables</a> &middot; <a href="/printables.html">All printables</a> &middot; <a href="https://www.etsy.com/shop/TheHomesteadSOPs" target="_blank" rel="noopener">Etsy shop</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    <p>Homestead Guides is an independent resource. Reference data is drawn from university Cooperative Extension and other public sources, linked on each page. Always confirm details for your own climate and animals with your local extension office.</p>
+  </div>
+</footer>
+<script>
+const BEANS = [{"k": "black", "n": "Black beans", "lo": 60, "hi": 90, "soak": 1, "yl": 2, "yh": 3, "wl": 2, "wh": 3, "p": [20, 30], "src": "NDSU, Nebraska", "oth": "UMaine 90&ndash;120"}, {"k": "pinto", "n": "Pinto beans", "lo": 90, "hi": 120, "soak": 1, "yl": 2, "yh": 3, "wl": 2, "wh": 3, "p": [15, 20], "src": "NDSU, Nebraska, UMaine", "oth": ""}, {"k": "chickpea", "n": "Chickpeas (garbanzo beans)", "lo": 90, "hi": 120, "soak": 1, "yl": 2, "yh": 3, "wl": 2, "wh": 3, "p": [15, 25], "src": "NDSU", "oth": "UMaine 30&ndash;60"}, {"k": "kidney", "n": "Red kidney beans", "lo": 90, "hi": 120, "soak": 1, "yl": 2, "yh": 3, "wl": 2, "wh": 3, "p": [20, 30], "src": "NDSU, Nebraska", "oth": "UMaine 60&ndash;90 for light red kidney"}, {"k": "navy", "n": "Navy beans", "lo": 90, "hi": 120, "soak": 1, "yl": 2, "yh": 3, "wl": 2, "wh": 3, "p": [25, 35], "src": "NDSU, Nebraska, UMaine", "oth": ""}, {"k": "gnorth", "n": "Great Northern beans", "lo": 45, "hi": 60, "soak": 1, "yl": 2, "yh": 3, "wl": 2, "wh": 3, "p": null, "src": "NDSU, Nebraska, UMaine", "oth": ""}, {"k": "cranberry", "n": "Cranberry beans", "lo": 45, "hi": 60, "soak": 1, "yl": 2, "yh": 3, "wl": 2, "wh": 3, "p": null, "src": "NDSU, UMaine", "oth": ""}, {"k": "pink", "n": "Pink beans", "lo": 60, "hi": 60, "soak": 1, "yl": 2, "yh": 3, "wl": 2, "wh": 3, "p": null, "src": "NDSU", "oth": ""}, {"k": "lima", "n": "Large lima (butter) beans", "lo": 60, "hi": 90, "soak": 1, "yl": 2, "yh": 3, "wl": 3, "wh": 3, "p": null, "src": "UMaine", "oth": ""}, {"k": "blackeye", "n": "Black-eyed peas", "lo": 30, "hi": 60, "soak": 0, "yl": 2, "yh": 3, "wl": 3, "wh": 3, "p": null, "src": "UMaine", "oth": ""}, {"k": "wholepea", "n": "Whole dry peas", "lo": 35, "hi": 40, "soak": 1, "yl": 2, "yh": 2, "wl": 2, "wh": 2, "p": null, "src": "NDSU", "oth": ""}, {"k": "splitpea", "n": "Split peas", "lo": 30, "hi": 40, "soak": 0, "yl": 2, "yh": 2, "wl": 2, "wh": 2, "p": null, "src": "NDSU", "oth": ""}, {"k": "lentil", "n": "Lentils", "lo": 15, "hi": 20, "soak": 0, "yl": 2.5, "yh": 2.5, "wl": 2.5, "wh": 2.5, "p": null, "src": "NDSU", "oth": "UMaine about 60"}];
+const GR = [{"k": "wlong", "n": "White rice, long grain", "wl": 1.75, "wh": 2, "lo": 15, "hi": 20, "yl": 3, "yh": 3, "src": "Montana State, Purdue", "note": "rest", "oth": ""}, {"k": "wshort", "n": "White rice, short or medium grain", "wl": 1.5, "wh": 1.5, "lo": 15, "hi": 15, "yl": 3, "yh": 3, "src": "Purdue", "note": "rest", "oth": "Utah State 25&ndash;30 min"}, {"k": "parb", "n": "Parboiled (converted) rice", "wl": 2, "wh": 2.5, "lo": 20, "hi": 25, "yl": 3, "yh": 3, "src": "Purdue, Nebraska", "note": "rest", "oth": "Utah State 25&ndash;30 min"}, {"k": "brown", "n": "Brown rice, long grain", "wl": 2.25, "wh": 2.25, "lo": 40, "hi": 45, "yl": 3, "yh": 3, "src": "Utah State", "note": "rest", "oth": "Purdue 45&ndash;50 min, Montana State 50&ndash;55"}, {"k": "bbas", "n": "Brown basmati or jasmine rice", "wl": 2, "wh": 2, "lo": 40, "hi": 45, "yl": 3, "yh": 3, "src": "Utah State", "note": "rest", "oth": ""}, {"k": "blackr", "n": "Black rice", "wl": 1.75, "wh": 2, "lo": 30, "hi": 45, "yl": 3, "yh": 3, "src": "Utah State", "note": "rest", "oth": ""}, {"k": "redr", "n": "Red rice", "wl": 2, "wh": 3, "lo": 20, "hi": 45, "yl": 3, "yh": 3, "src": "Utah State", "note": "rest", "oth": ""}, {"k": "wild", "n": "Wild rice", "wl": 3, "wh": 3, "lo": 45, "hi": 55, "yl": 3.5, "yh": 3.5, "src": "Whole Grains Council", "note": "", "oth": ""}, {"k": "quinoa", "n": "Quinoa", "wl": 2, "wh": 2, "lo": 12, "hi": 15, "yl": 3, "yh": 3, "src": "Whole Grains Council, Oregon State", "note": "rest", "oth": ""}, {"k": "soats", "n": "Steel-cut oats", "wl": 4, "wh": 4, "lo": 20, "hi": 20, "yl": 4, "yh": 4, "src": "Whole Grains Council", "note": "", "oth": "Oregon State 3 cups, 15&ndash;20 min, makes 3"}, {"k": "roats", "n": "Rolled oats", "wl": 2, "wh": 2, "lo": 10, "hi": 10, "yl": 2, "yh": 2, "src": "Oregon State", "note": "", "oth": ""}, {"k": "barley", "n": "Hulled barley", "wl": 3, "wh": 3, "lo": 45, "hi": 60, "yl": 3, "yh": 3.5, "src": "Whole Grains Council, Oregon State", "note": "", "oth": ""}, {"k": "bulgur", "n": "Bulgur", "wl": 2, "wh": 2, "lo": 10, "hi": 12, "yl": 3, "yh": 3, "src": "Whole Grains Council, Oregon State", "note": "", "oth": ""}, {"k": "couscous", "n": "Whole wheat couscous", "wl": 2, "wh": 2, "lo": 10, "hi": 10, "yl": 3, "yh": 3, "src": "Whole Grains Council, Oregon State", "note": "off", "oth": ""}, {"k": "millet", "n": "Millet", "wl": 2.5, "wh": 2.5, "lo": 25, "hi": 35, "yl": 3, "yh": 4, "src": "Whole Grains Council", "note": "", "oth": "Oregon State 2 cups, 20 min, makes 3"}, {"k": "farro", "n": "Farro", "wl": 8, "wh": 8, "lo": 30, "hi": 40, "yl": 2.5, "yh": 2.5, "src": "Oregon State", "note": "drain", "oth": ""}, {"k": "berries", "n": "Wheat, rye or spelt berries", "wl": 4, "wh": 4, "lo": 45, "hi": 60, "yl": 3, "yh": 3, "src": "Whole Grains Council", "note": "soak", "oth": ""}, {"k": "buckwheat", "n": "Buckwheat", "wl": 2, "wh": 2, "lo": 20, "hi": 20, "yl": 3, "yh": 4, "src": "Whole Grains Council", "note": "", "oth": "Oregon State 10&ndash;15 min, then rest 5"}, {"k": "corn", "n": "Cornmeal (polenta)", "wl": 4, "wh": 4, "lo": 25, "hi": 30, "yl": 2.5, "yh": 2.5, "src": "Whole Grains Council", "note": "", "oth": "Oregon State 20 min"}, {"k": "amaranth", "n": "Amaranth", "wl": 2, "wh": 2, "lo": 20, "hi": 25, "yl": 2.5, "yh": 3.5, "src": "Whole Grains Council", "note": "", "oth": "Oregon State 25&ndash;30 min"}, {"k": "teff", "n": "Teff", "wl": 1.5, "wh": 1.5, "lo": 8, "hi": 10, "yl": 2.5, "yh": 2.5, "src": "Oregon State", "note": "rest5", "oth": ""}];
+const CAN = 1.75, CAN19 = 2.25, G_CUP = 227, L_CUP = 0.2366;
+const $ = id => document.getElementById(id);
+const F8 = ['', '&#8539;', '&frac14;', '&#8540;', '&frac12;', '&#8541;', '&frac34;', '&#8542;'];
+function fr(x) { const n = Math.round(x * 8 + 1e-9), w = Math.floor(n / 8), f = F8[n % 8]; return (w || !f ? w : '') + f; }
+function rg(a, b) { return fr(a) === fr(b) ? fr(a) : fr(a) + ' to ' + fr(b); }
+function cups(a, b) { b = b === undefined ? a : b; return rg(a, b) + (b > 1.0625 ? ' cups' : ' cup'); }
+function mins(a, b) { return a === b ? a + ' minutes' : a + '&ndash;' + b + ' minutes'; }
+function wt(c) { const g = c * G_CUP; return (c >= 2 ? (Math.round(c * 5) / 10) + ' lb' : Math.round(c * 8) + ' oz') + ' / ' + Math.round(g / 5) * 5 + ' g'; }
+function lit(a, b) { const f = x => (x * L_CUP).toFixed(1); return f(a) === f(b) ? f(a) + ' L' : f(a) + '&ndash;' + f(b) + ' L'; }
+function water(a, b) { return cups(a, b) + ' (' + lit(a, b) + ')'; }
+function pl(n) { return Math.abs(n - 1) < 1e-9 ? '' : 's'; }
+function num(v) { const x = parseFloat(v); return isFinite(x) && x > 0 ? x : null; }
+function addm(d, m) { return new Date(d.getTime() + m * 6e4); }
+function clock(d) { return d.toLocaleTimeString('en-US', {hour: 'numeric', minute: '2-digit'}); }
+function when(d) { return d.toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'}) + ', ' + clock(d); }
+function loc(d) { const p = n => String(n).padStart(2, '0'); return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + 'T' + p(d.getHours()) + ':' + p(d.getMinutes()); }
+function low(s) { return s.charAt(0).toLowerCase() + s.slice(1); }
+function bname(b) { return b.k === 'gnorth' ? b.n : low(b.n).replace(/ \(.*\)/, ''); }
+function convert(b, v, u) {
+  if (u === 'can' || u === 'can19' || u === 'cooked') {
+    const need = v * (u === 'can' ? CAN : u === 'can19' ? CAN19 : 1);
+    const dry = Math.ceil(need / b.yl * 8 - 1e-9) / 8;
+    return {need, dry, least: need / b.yh};
+  }
+  return {need: null, dry: u === 'dry' ? v : u === 'lb' ? v * 2 : v / G_CUP};
+}
+// every step as minutes before the meal; timing uses the LONG end of each guide's range
+function plan(b, how, soak, pct) {
+  const S = [], kid = b.k === 'kidney', press = how === 'press' && b.p;
+  if (kid && soak === 'quick') soak = 'hot';
+  let t;
+  if (press) {
+    const a = Math.ceil(b.p[0] * (100 + pct) / 100 - 1e-9), z = Math.ceil(b.p[1] * (100 + pct) / 100 - 1e-9);
+    S.push([20, 'Turn the cooker off and leave it alone', 'Natural release for 20 minutes (North Dakota State, Nebraska), then open it. Not tender? Cook 10 more minutes on high.']);
+    t = 20 + z; S.push([t, 'High pressure for ' + mins(a, z), 'Timed from when the cooker reaches pressure.' + (pct ? ' That includes ' + pct + '% extra for your elevation (Colorado State).' : ''), 1]);
+    t += 30; S.push([t, (b.soak ? 'Drain, rinse, and load the cooker' : 'Load the cooker'), 'Fresh water to about 2 inches above the beans. Never fill past half, counting the beans and water. A tablespoon of oil keeps the foam down. We allow 30 minutes to load it and come up to pressure.']);
+  } else {
+    if (b.hi > b.lo) S.push([b.hi - b.lo, 'Start checking', 'Some batches are tender by now. Done means a bean mashes easily. Add tomatoes, vinegar, lemon or wine only after the beans are soft.']);
+    t = b.hi; S.push([t, 'Simmer for ' + mins(b.lo, b.hi), 'Keep it at a gentle simmer and top up the water so the beans stay covered.', 1]);
+    if (kid) { t += 30; S.push([t, 'Boil hard for 30 minutes', 'Briskly, in fresh water, before you turn it down (Illinois Extension). This destroys the natural toxin in red kidney beans.', 1]); }
+    t += 20; S.push([t, (b.soak ? 'Drain, rinse, and start them in fresh water' : 'Sort, rinse, and put them on'), 'We allow 20 minutes to bring the pot to a boil.']);
+  }
+  if (b.soak) {
+    if (soak === 'night') { t += 480; S.push([t, 'Start soaking', 'Cold water, covered, in the fridge for 8 hours or overnight (Nebraska).', 1]); }
+    else {
+      const h = soak === 'quick' ? 60 : kid ? 300 : 240;
+      t += h; S.push([t, 'Heat off, lid on, and let them stand ' + (h / 60) + ' hour' + (h > 60 ? 's' : ''), h > 240 ? 'Red kidney beans need at least 5 hours. Move the pot to the fridge by the 4-hour mark (North Dakota State).' : h === 240 ? 'Longer is fine, up to 24 hours, as long as they go in the fridge after 4 (North Dakota State).' : 'At least an hour.']);
+      t += 20; S.push([t, 'Boil the beans for 2&ndash;3 minutes', 'We allow 20 minutes to bring the pot to a boil.', 1]);
+    }
+  }
+  return {S: S.reverse(), total: t, soak, press: !!press};
+}
+function calc1() {
+  const b = BEANS.find(x => x.k === $('bean').value), v = num($('amt').value), u = $('unit').value;
+  const how = $('how').value, pct = +$('elev').value;
+  $('elrow').hidden = how !== 'press';
+  $('soak').disabled = !b.soak;
+  const O = $('out1');
+  if (!v) { O.innerHTML = '<div class="result"><p>Enter how much you need.</p></div>'; return; }
+  const c = convert(b, v, u), d = c.dry, P = plan(b, how, $('soak').value, pct), nm = bname(b);
+  const mk0 = d * b.yl, mk1 = d * b.yh;
+  let h = '<div class="result">';
+  if (c.need) {
+    h += '<p class="big">Cook ' + cups(d) + ' of dry ' + nm + '</p><p>That is about ' + wt(d) + ', and it makes ' + cups(mk0, mk1) + ' cooked. Your recipe needs ' + cups(c.need) + (u === 'can' ? ' (a drained can holds about 1&frac34;)' : u === 'can19' ? ' (we count 2&frac14; per large can, scaled up from the 15 oz size)' : '') + '.';
+    if (b.yh > b.yl) h += ' The guides differ on how much beans swell, so this uses the low figure and you won&rsquo;t run short. If yours usually triple, ' + cups(c.least) + ' dry is enough.';
+    h += '</p>';
+  } else {
+    h += '<p class="big">' + cups(d) + ' dry makes ' + cups(mk0, mk1) + ' cooked</p><p>That replaces about ' + rg(mk0 / CAN, mk1 / CAN) + ' can' + (mk1 / CAN > 1.0625 ? 's' : '') + ' (15 oz, drained). Dry weight: about ' + wt(d) + '.</p>';
+  }
+  const sw = P.soak === 'quick' ? 3 : 5;
+  h += '<div class="stats">' + (b.soak ? '<div><b>' + cups(d * sw) + '</b>water to soak in (' + lit(d * sw, d * sw) + '), then drain it off</div>' : '<div><b>No soak</b>rinse and cook</div>')
+    + '<div><b>' + cups(d * b.wl, d * b.wh) + '</b>fresh water to cook in (' + lit(d * b.wl, d * b.wh) + ')</div>'
+    + '<div><b>' + (P.press ? mins(Math.ceil(b.p[0] * (100 + pct) / 100 - 1e-9), Math.ceil(b.p[1] * (100 + pct) / 100 - 1e-9)) : mins(b.lo, b.hi)) + '</b>' + (P.press ? 'at high pressure, plus 20 to release' : 'at a simmer' + (b.oth ? ' (' + b.oth + ')' : '')) + '</div></div>';
+  if (b.k === 'kidney') h += '<div class="warn"><strong>Red kidney beans:</strong> soak at least 5 hours, throw out the soaking water, and never start them in a slow cooker (Illinois Extension, Health Canada).' + ($('soak').value === 'quick' ? ' A 1-hour quick soak is too short for them, so the plan below uses a 5-hour hot soak.' : '') + (P.press ? ' The pressure times are North Dakota State&rsquo;s and Nebraska&rsquo;s.' : '') + '</div>';
+  if (how === 'press' && !b.p) h += '<p><strong>Stovetop times shown:</strong> the extension guides we use give no pressure cooker time for ' + nm + '.</p>';
+  if (P.press && d > 2) h += '<p>The guides&rsquo; pressure times are for 1 lb (2 cups) of dry beans. For ' + cups(d) + ', check the half-full line and cook in batches if you need to.</p>';
+  const eat = $('eat').value ? new Date($('eat').value) : null;
+  if (eat && !isNaN(eat)) {
+    const st = addm(eat, -P.total), hr = st.getHours();
+    h += '<h3>Start ' + when(st) + '</h3>';
+    if (st < new Date()) h += '<p><strong>That start time has already passed.</strong> ' + (b.soak && P.soak !== 'quick' && b.k !== 'kidney' ? 'Try the quick soak, a later meal, or lentils, which need no soak.' : 'Pick a later meal, or lentils, which need no soak and simmer in 15&ndash;20 minutes.') + '</p>';
+    else if (b.soak && (hr >= 22 || hr < 6)) h += '<p>That&rsquo;s the middle of the night, so ' + (P.soak === 'night' ? 'put them in the fridge to soak before bed.' : 'switch to the overnight soak and start them before bed.') + '</p>';
+    h += '<div class="table-scroll"><table class="tl"><tr><th>When</th><th>What to do</th></tr>';
+    P.S.forEach(s => { h += '<tr' + (s[3] ? ' class="key"' : '') + '><td class="d">' + (addm(eat, -s[0]).toDateString() === eat.toDateString() ? clock(addm(eat, -s[0])) : when(addm(eat, -s[0])).replace(/, (\S+ [AP]M)$/, '<br>$1')) + '</td><td><strong>' + s[1] + '.</strong> ' + s[2] + '</td></tr>'; });
+    h += '<tr><td class="d">' + clock(eat) + '</td><td><strong>Ready.</strong> Leftovers keep 3&ndash;4 days in the fridge or 6 months in the freezer; a 1&frac34;-cup portion replaces a can.</td></tr></table></div>';
+  }
+  h += '<div class="acts"><button type="button" onclick="window.print()">Print this plan</button><button type="button" id="cp">Copy a link to this plan</button></div>';
+  h += '<small>The plan uses the long end of the cooking range shown, so the beans may be ready early; turn off the heat and reheat them when you need them. ' + (P.press ? '' : 'Beans simmer more slowly at high elevation. ') + 'Old beans can take longer still, so start those earlier.</small></div>';
+  O.innerHTML = h;
+  $('cp').addEventListener('click', share);
+  try { const q = new URL(location.href); [['b', 'bean'], ['n', 'amt'], ['u', 'unit'], ['s', 'soak'], ['c', 'how'], ['e', 'elev'], ['t', 'eat']].forEach(([k, id]) => q.searchParams.set(k, $(id).value)); window._link = q.toString(); } catch (e) {}
+}
+function share(ev) {
+  const b = ev.currentTarget, t = window._link || location.href, done = () => { b.textContent = 'Link copied'; setTimeout(() => b.textContent = 'Copy a link to this plan', 2000); };
+  const fall = () => { const i = document.createElement('input'); i.value = t; i.readOnly = true; i.style.width = '100%'; b.parentNode.appendChild(i); i.select(); };
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, fall); else fall();
+}
+function calc2() {
+  const g = GR.find(x => x.k === $('grain').value), v = num($('gamt').value), O = $('out2');
+  if (!v) { O.innerHTML = '<div class="result"><p>Enter how much you need.</p></div>'; return; }
+  const want = $('gunit').value === 'cooked', d = want ? Math.ceil(v / g.yl * 8 - 1e-9) / 8 : v;
+  let h = '<div class="result"><p class="big">' + cups(d) + ' dry + ' + cups(d * g.wl, d * g.wh) + ' water</p>';
+  h += '<p>Makes about ' + cups(d * g.yl, d * g.yh) + ' cooked. Water: ' + lit(d * g.wl, d * g.wh) + '. ';
+  if (g.note === 'off') h += 'Boil the water, stir in the couscous, take it off the heat and leave the lid on for ' + mins(g.lo, g.hi) + '.';
+  else if (g.note === 'drain') h += 'Boil it like pasta for ' + mins(g.lo, g.hi) + ', then drain.';
+  else h += (g.note === 'soak' ? 'Soak the berries overnight first. ' : '') + 'Bring to a boil, cover, and simmer on low for ' + mins(g.lo, g.hi) + (g.note === 'rest' ? ', then rest it off the heat, lid on, for 5&ndash;10 minutes' : g.note === 'rest5' ? ', then rest 5 minutes' : '') + '.';
+  h += '</p><small>From ' + g.src + (g.oth ? '. Other guides: ' + g.oth : '') + '. Still firm? Add a little water and keep going. In a wide or very full pot, start checking early. Cooked grains keep 3&ndash;4 days in the fridge or about 3 months frozen (Oregon State).</small></div>';
+  O.innerHTML = h;
+}
+(function init() {
+  const d = new Date(); d.setDate(d.getDate() + 1); d.setHours(18, 0, 0, 0); $('eat').value = loc(d);
+  try { const q = new URL(location.href).searchParams; [['b', 'bean'], ['u', 'unit'], ['s', 'soak'], ['c', 'how'], ['e', 'elev']].forEach(([k, id]) => { const v = q.get(k); if (v !== null && [...$(id).options].some(o => o.value === v)) $(id).value = v; });
+    if (num(q.get('n'))) $('amt').value = num(q.get('n')); if (/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(q.get('t') || '')) $('eat').value = q.get('t'); } catch (e) {}
+  ['bean', 'amt', 'unit', 'eat', 'soak', 'how', 'elev'].forEach(id => $(id).addEventListener('input', calc1));
+  ['grain', 'gamt', 'gunit'].forEach(id => $(id).addEventListener('input', calc2));
+  calc1(); calc2();
+})();
+</script>
+<script src="/signup.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "75e7aeb0c8584f6683b40a43ce9f6621"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
