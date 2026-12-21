@@ -5,8 +5,26 @@
     <link>https://thehomesteadsops.com/</link>
     <description>Free, research-backed homesteading how-tos for backyard homesteaders, sourced from university extension research.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:31:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:31:00 +0000</lastBuildDate>
     <atom:link href="https://thehomesteadsops.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Roasting Vegetables: Oven Times &amp; Temps Chart</title>
+      <link>https://thehomesteadsops.com/articles/roasting-vegetables-times-and-temperatures-beginners-guide.html</link>
+      <guid isPermaLink="true">https://thehomesteadsops.com/articles/roasting-vegetables-times-and-temperatures-beginners-guide.html</guid>
+      <pubDate>Sun, 20 Dec 2026 18:31:00 +0000</pubDate>
+      <description>How to roast vegetables: why 425°F, cutting, oil and spacing, a roasting time chart for 20 vegetables, mixed sheet pans, troubleshooting and leftovers.</description>
+      <enclosure url="https://thehomesteadsops.com/images/articles/roasting-vegetables-times-and-temperatures-beginners-guide.jpg" length="214870" type="image/jpeg"/>
+      <media:content url="https://thehomesteadsops.com/images/articles/roasting-vegetables-times-and-temperatures-beginners-guide.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>Requeening a Beehive: Queen Problems &amp; New Queens</title>
+      <link>https://thehomesteadsops.com/articles/requeening-a-beehive-queen-problems-beginners-guide.html</link>
+      <guid isPermaLink="true">https://thehomesteadsops.com/articles/requeening-a-beehive-queen-problems-beginners-guide.html</guid>
+      <pubDate>Sun, 20 Dec 2026 18:30:00 +0000</pubDate>
+      <description>How to tell if your queen is failing or gone, when to requeen, buying a queen, candy-cage and push-in introduction step by step, and fixing laying workers.</description>
+      <enclosure url="https://thehomesteadsops.com/images/articles/requeening-a-beehive-queen-problems-beginners-guide.jpg" length="281806" type="image/jpeg"/>
+      <media:content url="https://thehomesteadsops.com/images/articles/requeening-a-beehive-queen-problems-beginners-guide.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
     <item>
       <title>Worm Composting: Bin Setup, Bedding &amp; Feeding Guide</title>
       <link>https://thehomesteadsops.com/articles/worm-composting-vermicomposting-beginners-guide.html</link>
