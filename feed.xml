@@ -5,8 +5,17 @@
     <link>https://thehomesteadsops.com/</link>
     <description>Free, research-backed homesteading how-tos for backyard homesteaders, sourced from university extension research.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:30:00 +0000</lastBuildDate>
     <atom:link href="https://thehomesteadsops.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Testing Well Water: What to Test, When &amp; How to Read It</title>
+      <link>https://thehomesteadsops.com/articles/testing-private-well-water-beginners-guide.html</link>
+      <guid isPermaLink="true">https://thehomesteadsops.com/articles/testing-private-well-water-beginners-guide.html</guid>
+      <pubDate>Wed, 23 Dec 2026 18:30:00 +0000</pubDate>
+      <description>How often to test a private well, which tests to order, taking a clean sample, reading the report, and what to do about coliform or high nitrate.</description>
+      <enclosure url="https://thehomesteadsops.com/images/articles/testing-private-well-water-beginners-guide.jpg" length="222445" type="image/jpeg"/>
+      <media:content url="https://thehomesteadsops.com/images/articles/testing-private-well-water-beginners-guide.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
     <item>
       <title>Egg-Bound Hens: Signs, First Aid &amp; Prevention</title>
       <link>https://thehomesteadsops.com/articles/egg-bound-hens-beginners-guide.html</link>
