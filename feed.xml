@@ -5,8 +5,17 @@
     <link>https://thehomesteadsops.com/</link>
     <description>Free, research-backed homesteading how-tos for backyard homesteaders, sourced from university extension research.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:30:00 +0000</lastBuildDate>
     <atom:link href="https://thehomesteadsops.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Septic Tank Care: How Often to Pump &amp; What Not to Flush</title>
+      <link>https://thehomesteadsops.com/articles/septic-system-care-and-pumping-beginners-guide.html</link>
+      <guid isPermaLink="true">https://thehomesteadsops.com/articles/septic-system-care-and-pumping-beginners-guide.html</guid>
+      <pubDate>Thu, 24 Dec 2026 18:30:00 +0000</pubDate>
+      <description>How often to pump a septic tank, what a good pump-out includes, what never to flush, protecting the drainfield, winter freeze-ups and signs of failure.</description>
+      <enclosure url="https://thehomesteadsops.com/images/articles/septic-system-care-and-pumping-beginners-guide.jpg" length="263847" type="image/jpeg"/>
+      <media:content url="https://thehomesteadsops.com/images/articles/septic-system-care-and-pumping-beginners-guide.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
     <item>
       <title>Testing Well Water: What to Test, When &amp; How to Read It</title>
       <link>https://thehomesteadsops.com/articles/testing-private-well-water-beginners-guide.html</link>
