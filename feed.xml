@@ -5,8 +5,17 @@
     <link>https://thehomesteadsops.com/</link>
     <description>Free, research-backed homesteading how-tos for backyard homesteaders, sourced from university extension research.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:30:00 +0000</lastBuildDate>
     <atom:link href="https://thehomesteadsops.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bug Hotel: How to Build One, Hole Sizes &amp; Placement</title>
+      <link>https://thehomesteadsops.com/articles/building-a-bug-hotel-beginners-guide.html</link>
+      <guid isPermaLink="true">https://thehomesteadsops.com/articles/building-a-bug-hotel-beginners-guide.html</guid>
+      <pubDate>Fri, 01 Jan 2027 18:30:00 +0000</pubDate>
+      <description>Hole sizes and depths for native bee blocks, which guests really move in (and which don’t), where to mount it, stings, and yearly cleaning.</description>
+      <enclosure url="https://thehomesteadsops.com/images/articles/building-a-bug-hotel-beginners-guide.jpg" length="298613" type="image/jpeg"/>
+      <media:content url="https://thehomesteadsops.com/images/articles/building-a-bug-hotel-beginners-guide.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
     <item>
       <title>Wood Duck Box: Hole Size, Height, Guards &amp; Placement</title>
       <link>https://thehomesteadsops.com/articles/building-a-wood-duck-box-beginners-guide.html</link>
