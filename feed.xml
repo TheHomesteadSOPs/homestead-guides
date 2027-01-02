@@ -5,8 +5,17 @@
     <link>https://thehomesteadsops.com/</link>
     <description>Free, research-backed homesteading how-tos for backyard homesteaders, sourced from university extension research.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 18:30:00 +0000</lastBuildDate>
     <atom:link href="https://thehomesteadsops.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Duck House: Size, Ventilation, Bedding &amp; Predators</title>
+      <link>https://thehomesteadsops.com/articles/building-a-duck-house-beginners-guide.html</link>
+      <guid isPermaLink="true">https://thehomesteadsops.com/articles/building-a-duck-house-beginners-guide.html</guid>
+      <pubDate>Sat, 02 Jan 2027 18:30:00 +0000</pubDate>
+      <description>Square feet per duck from six guides, where to put the vents, bedding depth and cleaning, ramps, floor nests, water and predator-proofing the house and run.</description>
+      <enclosure url="https://thehomesteadsops.com/images/articles/building-a-duck-house-beginners-guide.jpg" length="295601" type="image/jpeg"/>
+      <media:content url="https://thehomesteadsops.com/images/articles/building-a-duck-house-beginners-guide.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
     <item>
       <title>Bug Hotel: How to Build One, Hole Sizes &amp; Placement</title>
       <link>https://thehomesteadsops.com/articles/building-a-bug-hotel-beginners-guide.html</link>
